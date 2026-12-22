@@ -20,7 +20,7 @@ neoForge {
         client { client() }
         server { server(); programArgument '--nogui' }
         smokeServer { type = 'gameTestServer'; gameDirectory = project.file('run-server'); systemProperty 'neoforge.enabledGameTestNamespaces', 'echosmoke' }
-        smokeClient { client(); gameDirectory = project.file('run-client'); systemProperty 'echosmoke.run', 'true'; programArguments.addAll '--width', '1280', '--height', '720' }
+        smokeClient { client(); gameDirectory = project.file('run-client'); systemProperty 'echosmoke.run', 'true'; systemProperty 'echosmoke.movie', System.getenv('MOVIE') ?: ''; programArguments.addAll '--width', '1280', '--height', '720' }
     }
     mods {
         echocinematic { sourceSet sourceSets.main }

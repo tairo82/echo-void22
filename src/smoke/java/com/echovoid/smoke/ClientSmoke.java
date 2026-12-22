@@ -53,6 +53,16 @@ public class ClientSmoke {
         wait("world", 6000, () -> mc.player != null && mc.screen == null, () -> { });
         pause(100);
         run(() -> { home = mc.player.position(); LOG.info("SMOKE home {}", home); });
+        String movie = System.getProperty("echosmoke.movie", "");
+        if (!movie.isEmpty()) {
+            cmd("cinematic record " + movie);
+            wait("record starts", 400, () -> ClientSession.current != null && ClientSession.current.recording(), () -> { });
+            wait("record ends", 20000, () -> ClientSession.current == null, () -> { });
+            pause(20);
+            wait("mp4", 6000, () -> com.echovoid.cinematic.client.ClientData.notice.startsWith("Видео готово"), () -> { });
+            run(() -> { LOG.info("SMOKE notice {}", com.echovoid.cinematic.client.ClientData.notice); LOG.info(failed ? "SMOKE FAILED" : "SMOKE OK"); mc.stop(); });
+            return;
+        }
         scene("rift_awakening", 20, 150, 270, 370, 455, 560, 640, 780);
         restored("rift_awakening");
         scene("two_voices", 60, 150, 250, 340);
