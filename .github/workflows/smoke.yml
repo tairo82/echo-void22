@@ -35,5 +35,9 @@ jobs:
           grep -hE 'SMOKE|echocinematic.*(ERROR|WARN)|/(ERROR|FATAL)\]' run-client/logs/latest.log | cut -c1-300 | head -150 || true
           cat run-client/crash-reports/*.txt 2>/dev/null | head -120 || true
           for f in run-client/cinematics/*.mp4; do ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration -of compact "$f"; ffmpeg -v error -y -ss 5 -i "$f" -frames:v 1 run-client/smoke/zz_video.png; done || true
-          for f in run-client/smoke/*.png; do ffmpeg -v error -y -i "$f" -vf scale=800:-1 -q:v 6 "$f.jpg"; echo "IMG $(basename $f .png) $(base64 -w0 $f.jpg)"; done || true
+          for f in run-client/smoke/*.png; do
+            n=$(basename $f .png)
+            ffmpeg -v error -y -i "$f" -vf scale=880:-1 -q:v 5 -update 1 "/tmp/$n.jpg"
+            base64 -w 3000 "/tmp/$n.jpg" | sed "s/^/IMG $n /"
+          done
       - run: grep -q 'SMOKE OK' run-client/logs/latest.log
