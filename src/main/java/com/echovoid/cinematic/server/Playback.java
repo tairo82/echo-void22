@@ -175,7 +175,7 @@ public final class Playback implements StoryContext {
         ActorState s = sampler.sample(actor, tick);
         double x = origin.x + s.pos.x(), y = origin.y + s.pos.y(), z = origin.z + s.pos.z();
         if (s.ground) y = ground(x, y, z);
-        npc.applyState(s, x, y, z, tick);
+        npc.applyState(s, x, y + s.lift, z, tick);
     }
 
     /** Поверхность под ногами в пределах шага вверх и трёх блоков вниз; если её нет — высота из сценария. */

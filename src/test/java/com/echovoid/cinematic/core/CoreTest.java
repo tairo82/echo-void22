@@ -95,7 +95,10 @@ public class CoreTest {
         near(a.sample("a", 50).pos, 0, 0, 5);
         assertTrue(a.sample("a", 50).moving);
         assertEquals(0, a.sample("a", 50).yaw, 1e-3);
-        near(a.sample("a", 110).pos, 2, 2, 10);
+        near(a.sample("a", 110).pos, 2, 0, 10);
+        assertEquals(2, a.sample("a", 110).lift, 1e-9);
+        assertEquals(0, a.sample("a", 125).lift, 0);
+        near(a.position("a", 110), 2, 2, 10);
         near(a.sample("a", 125).pos, 4, 0, 10);
         assertEquals("sit", a.sample("a", 170).animation);
         assertEquals("", a.sample("a", 185).animation);

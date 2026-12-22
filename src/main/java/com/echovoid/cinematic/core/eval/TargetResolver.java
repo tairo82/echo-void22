@@ -9,6 +9,9 @@ public interface TargetResolver {
     float yaw(String actor, double t);
     float pitch(String actor, double t);
 
+    /** Отодвигает камеру от препятствия между целью и камерой. */
+    default Vec3d clear(Vec3d from, Vec3d camera) { return camera; }
+
     static TargetResolver of(ActorSampler sampler) {
         return new TargetResolver() {
             @Override public Vec3d feet(String a, double t) { return sampler.position(a, t); }

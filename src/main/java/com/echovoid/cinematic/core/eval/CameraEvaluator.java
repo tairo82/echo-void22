@@ -72,6 +72,7 @@ public final class CameraEvaluator {
                 double r = Math.toRadians(targets.yaw(target, t));
                 // Базис NPC: вперёд = (-sin, cos), вправо = (-cos, -sin).
                 pos = feet.add(-Math.cos(r) * off.x() + Math.sin(r) * off.z(), off.y(), -Math.sin(r) * off.x() - Math.cos(r) * off.z());
+                if (c.bool("collide")) pos = targets.clear(feet.add(0, ActorSampler.EYE, 0), pos);
             }
             case "orbit" -> {
                 Vec3d center = feet != null ? feet : c.vec("lookAt", Vec3d.ZERO);
@@ -79,6 +80,7 @@ public final class CameraEvaluator {
                 double a = Math.toRadians(c.num("startAngle") + c.num("sweep") * e);
                 pos = center.add(Math.sin(a) * r, c.num("height"), -Math.cos(a) * r);
                 look = feet != null ? feet.add(0, 1.4, 0) : center;
+                if (c.bool("collide")) pos = targets.clear(look, pos);
                 aim = true;
             }
             case "first_person" -> {

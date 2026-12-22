@@ -18,6 +18,7 @@ public enum ClipType {
         num("roll", 0, "Наклон камеры"), num("speed", 1, "Скорость прохождения пути"),
         of("easing", "ease_in_out", "Кривая движения", "linear", "ease_in", "ease_out", "ease_in_out", "cubic_bezier"),
         json("bezier", "[x1,y1,x2,y2] для cubic_bezier"), bool("smooth", true, "Сглаживать путь"),
+        bool("collide", true, "Не давать follow и orbit заезжать внутрь блоков"),
         num("shake", 0, "Сила дрожания"), num("shakeSpeed", 1, "Частота дрожания"),
         num("dof", 0, "Сила глубины резкости 0..1"), num("focus", 0, "Дистанция фокуса (0 — до цели)"),
         num("blend", 0, "Плавный переход от предыдущей камеры, тиков")),

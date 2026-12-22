@@ -25,6 +25,7 @@
 | `easing` | `ease_in_out` | Кривая движения: `linear`, `ease_in`, `ease_out`, `ease_in_out`, `cubic_bezier` |
 | `bezier` | — | [x1,y1,x2,y2] для cubic_bezier |
 | `smooth` | `true` | Сглаживать путь |
+| `collide` | `true` | Не давать follow и orbit заезжать внутрь блоков |
 | `shake` | `0` | Сила дрожания |
 | `shakeSpeed` | `1` | Частота дрожания |
 | `dof` | `0` | Сила глубины резкости 0..1 |
