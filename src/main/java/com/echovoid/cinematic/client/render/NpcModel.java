@@ -18,6 +18,8 @@ public final class NpcModel extends PlayerModel<CinematicNpc> {
         rightArmPose = npc.getItemInHand(InteractionHand.MAIN_HAND).isEmpty() ? HumanoidModel.ArmPose.EMPTY : HumanoidModel.ArmPose.ITEM;
         leftArmPose = npc.getItemInHand(InteractionHand.OFF_HAND).isEmpty() ? HumanoidModel.ArmPose.EMPTY : HumanoidModel.ArmPose.ITEM;
         crouching = false;
+        // Ванильная модель сбрасывает не все углы; без этого добавочные наклоны копились бы из кадра в кадр.
+        for (ModelPart p : new ModelPart[] {head, body, rightArm, leftArm, rightLeg, leftLeg}) p.resetPose();
         super.setupAnim(npc, limbSwing, limbAmount, age, headYaw, headPitch);
 
         float partial = age - npc.tickCount;

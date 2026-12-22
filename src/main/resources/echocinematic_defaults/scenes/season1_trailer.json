@@ -3,6 +3,11 @@
  "title": "Трейлер: первый сезон",
  "duration": 1400,
  "absolute": true,
+ "anchor": [
+  0,
+  212,
+  42
+ ],
  "lockPlayers": true,
  "hideHud": true,
  "skippable": true,
@@ -13,11 +18,11 @@
    "skin": "echocinematic:textures/npc/noa.png",
    "slim": true,
    "pos": [
-    -2,
+    -3.6,
     212,
-    8
+    7.4
    ],
-   "yaw": 180,
+   "yaw": -120,
    "scale": 0.72,
    "nameColor": "#C4B5FD"
   },
@@ -99,11 +104,11 @@
    "skin": "echocinematic:textures/npc/villager_b.png",
    "slim": true,
    "pos": [
-    -4.2,
+    -2.2,
     212,
-    9.2
+    8.8
    ],
-   "yaw": 180,
+   "yaw": -120,
    "scale": 0.68
   },
   {
@@ -2717,6 +2722,7 @@
     77.6
    ],
    "yaw": 180,
+   "hidden": true,
    "emotion": "thoughtful"
   },
   {
@@ -2730,6 +2736,7 @@
     77.6
    ],
    "yaw": 180,
+   "hidden": true,
    "emotion": "sad"
   },
   {
@@ -2743,6 +2750,7 @@
     77.6
    ],
    "yaw": 180,
+   "hidden": true,
    "emotion": "neutral"
   },
   {
@@ -2756,6 +2764,7 @@
     77.6
    ],
    "yaw": 180,
+   "hidden": true,
    "emotion": "happy"
   },
   {
@@ -2769,6 +2778,7 @@
     77.6
    ],
    "yaw": 180,
+   "hidden": true,
    "emotion": "neutral"
   },
   {
@@ -2782,6 +2792,7 @@
     77.6
    ],
    "yaw": 180,
+   "hidden": true,
    "emotion": "scared"
   },
   {
@@ -2850,7 +2861,7 @@
    "pos": [
     -0.6,
     212,
-    100
+    94
    ],
    "yaw": 180,
    "hidden": true
@@ -2971,13 +2982,22 @@
    "id": "fade_9",
    "type": "fade",
    "start": 0,
+   "duration": 18,
+   "params": {
+    "mode": "hold"
+   }
+  },
+  {
+   "id": "fade_10",
+   "type": "fade",
+   "start": 18,
    "duration": 24,
    "params": {
     "mode": "in"
    }
   },
   {
-   "id": "time_10",
+   "id": "time_11",
    "type": "time",
    "start": 0,
    "duration": 150,
@@ -2987,7 +3007,7 @@
    }
   },
   {
-   "id": "fog_11",
+   "id": "fog_12",
    "type": "fog",
    "start": 0,
    "duration": 150,
@@ -3000,7 +3020,7 @@
    }
   },
   {
-   "id": "camera_12",
+   "id": "camera_13",
    "type": "camera",
    "start": 0,
    "duration": 80,
@@ -3008,28 +3028,28 @@
     "mode": "cinematic",
     "points": [
      [
-      -4.6,
-      212.9,
-      14.2
+      -10.4,
+      213.0,
+      9.6
      ],
      [
-      -3.4,
-      213.0,
-      12.2
+      -8.6,
+      213.15,
+      8.8
      ]
     ],
-    "fov": 62,
+    "fov": 66,
     "easing": "linear",
     "lookAt": [
-     -1.8,
-     217.6,
-     3
+     5,
+     218.2,
+     -1
     ],
-    "fovTo": 56
+    "fovTo": 60
    }
   },
   {
-   "id": "camera_13",
+   "id": "camera_14",
    "type": "camera",
    "start": 80,
    "duration": 70,
@@ -3057,7 +3077,7 @@
    }
   },
   {
-   "id": "color_grade_14",
+   "id": "color_grade_15",
    "type": "color_grade",
    "start": 0,
    "duration": 150,
@@ -3070,7 +3090,7 @@
    }
   },
   {
-   "id": "vignette_15",
+   "id": "vignette_16",
    "type": "vignette",
    "start": 0,
    "duration": 1220,
@@ -3081,7 +3101,7 @@
    }
   },
   {
-   "id": "action_16",
+   "id": "action_17",
    "type": "action",
    "start": 0,
    "duration": 80,
@@ -3096,7 +3116,7 @@
    }
   },
   {
-   "id": "action_17",
+   "id": "action_18",
    "type": "action",
    "start": 6,
    "duration": 64,
@@ -3107,7 +3127,7 @@
    }
   },
   {
-   "id": "action_18",
+   "id": "action_19",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3118,7 +3138,7 @@
    }
   },
   {
-   "id": "action_19",
+   "id": "action_20",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3133,7 +3153,7 @@
    }
   },
   {
-   "id": "action_20",
+   "id": "action_21",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3150,7 +3170,7 @@
    }
   },
   {
-   "id": "action_21",
+   "id": "action_22",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3167,7 +3187,7 @@
    }
   },
   {
-   "id": "action_22",
+   "id": "action_23",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3182,7 +3202,7 @@
    }
   },
   {
-   "id": "action_23",
+   "id": "action_24",
    "type": "action",
    "start": 20,
    "duration": 90,
@@ -3192,10 +3212,10 @@
    }
   },
   {
-   "id": "title_24",
+   "id": "title_25",
    "type": "title",
-   "start": 18,
-   "duration": 58,
+   "start": 28,
+   "duration": 50,
    "params": {
     "text": "Долина. Последнее утро.",
     "subtitle": "",
@@ -3208,7 +3228,7 @@
    }
   },
   {
-   "id": "title_25",
+   "id": "title_26",
    "type": "title",
    "start": 88,
    "duration": 60,
@@ -3224,7 +3244,7 @@
    }
   },
   {
-   "id": "time_26",
+   "id": "time_27",
    "type": "time",
    "start": 150,
    "duration": 112,
@@ -3234,7 +3254,7 @@
    }
   },
   {
-   "id": "fog_27",
+   "id": "fog_28",
    "type": "fog",
    "start": 150,
    "duration": 112,
@@ -3247,7 +3267,7 @@
    }
   },
   {
-   "id": "camera_28",
+   "id": "camera_29",
    "type": "camera",
    "start": 150,
    "duration": 112,
@@ -3255,14 +3275,14 @@
     "mode": "cinematic",
     "points": [
      [
-      -6.5,
-      219.5,
-      7
+      -9.2,
+      220.2,
+      2.2
      ],
      [
-      -10.8,
-      217,
-      0.4
+      -11.2,
+      216.5,
+      -0.8
      ],
      [
       -12.4,
@@ -3287,7 +3307,7 @@
    }
   },
   {
-   "id": "light_29",
+   "id": "light_30",
    "type": "light",
    "start": 150,
    "duration": 112,
@@ -3301,7 +3321,7 @@
    }
   },
   {
-   "id": "glow_30",
+   "id": "glow_31",
    "type": "glow",
    "start": 150,
    "duration": 112,
@@ -3317,7 +3337,7 @@
    }
   },
   {
-   "id": "glow_31",
+   "id": "glow_32",
    "type": "glow",
    "start": 226,
    "duration": 36,
@@ -3333,7 +3353,7 @@
    }
   },
   {
-   "id": "particles_32",
+   "id": "particles_33",
    "type": "particles",
    "start": 150,
    "duration": 112,
@@ -3353,7 +3373,7 @@
    }
   },
   {
-   "id": "title_33",
+   "id": "title_34",
    "type": "title",
    "start": 160,
    "duration": 56,
@@ -3370,7 +3390,7 @@
    }
   },
   {
-   "id": "title_34",
+   "id": "title_35",
    "type": "title",
    "start": 229,
    "duration": 32,
@@ -3386,7 +3406,7 @@
    }
   },
   {
-   "id": "shake_35",
+   "id": "shake_36",
    "type": "shake",
    "start": 228,
    "duration": 34,
@@ -3397,7 +3417,7 @@
    }
   },
   {
-   "id": "distort_36",
+   "id": "distort_37",
    "type": "distort",
    "start": 228,
    "duration": 34,
@@ -3409,7 +3429,7 @@
    }
   },
   {
-   "id": "time_37",
+   "id": "time_38",
    "type": "time",
    "start": 262,
    "duration": 158,
@@ -3419,7 +3439,7 @@
    }
   },
   {
-   "id": "action_38",
+   "id": "action_39",
    "type": "action",
    "start": 250,
    "duration": 1,
@@ -3437,7 +3457,7 @@
    }
   },
   {
-   "id": "action_39",
+   "id": "action_40",
    "type": "action",
    "start": 256,
    "duration": 164,
@@ -3448,7 +3468,7 @@
    }
   },
   {
-   "id": "action_40",
+   "id": "action_41",
    "type": "action",
    "start": 256,
    "duration": 164,
@@ -3459,7 +3479,7 @@
    }
   },
   {
-   "id": "camera_41",
+   "id": "camera_42",
    "type": "camera",
    "start": 262,
    "duration": 68,
@@ -3489,7 +3509,7 @@
    }
   },
   {
-   "id": "camera_42",
+   "id": "camera_43",
    "type": "camera",
    "start": 330,
    "duration": 90,
@@ -3518,7 +3538,7 @@
    }
   },
   {
-   "id": "light_43",
+   "id": "light_44",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3532,7 +3552,7 @@
    }
   },
   {
-   "id": "light_44",
+   "id": "light_45",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3546,7 +3566,7 @@
    }
   },
   {
-   "id": "light_45",
+   "id": "light_46",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3560,7 +3580,7 @@
    }
   },
   {
-   "id": "light_46",
+   "id": "light_47",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3574,7 +3594,7 @@
    }
   },
   {
-   "id": "light_47",
+   "id": "light_48",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3588,7 +3608,7 @@
    }
   },
   {
-   "id": "light_48",
+   "id": "light_49",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3602,7 +3622,7 @@
    }
   },
   {
-   "id": "light_49",
+   "id": "light_50",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3616,7 +3636,7 @@
    }
   },
   {
-   "id": "glow_50",
+   "id": "glow_51",
    "type": "glow",
    "start": 262,
    "duration": 158,
@@ -3632,7 +3652,7 @@
    }
   },
   {
-   "id": "particles_51",
+   "id": "particles_52",
    "type": "particles",
    "start": 262,
    "duration": 158,
@@ -3651,19 +3671,19 @@
    }
   },
   {
-   "id": "exposure_52",
+   "id": "exposure_53",
    "type": "exposure",
    "start": 262,
    "duration": 158,
    "params": {
-    "brightness": 1.25,
+    "brightness": 1.6,
     "tint": "#E8DCFF",
     "fadeIn": 0,
     "fadeOut": 0
    }
   },
   {
-   "id": "title_53",
+   "id": "title_54",
    "type": "title",
    "start": 272,
    "duration": 54,
@@ -3679,7 +3699,7 @@
    }
   },
   {
-   "id": "title_54",
+   "id": "title_55",
    "type": "title",
    "start": 342,
    "duration": 74,
@@ -3695,7 +3715,7 @@
    }
   },
   {
-   "id": "fade_55",
+   "id": "fade_56",
    "type": "fade",
    "start": 420,
    "duration": 25,
@@ -3704,7 +3724,7 @@
    }
   },
   {
-   "id": "title_56",
+   "id": "title_57",
    "type": "title",
    "start": 421,
    "duration": 24,
@@ -3720,7 +3740,7 @@
    }
   },
   {
-   "id": "action_57",
+   "id": "action_58",
    "type": "action",
    "start": 430,
    "duration": 1,
@@ -3730,7 +3750,7 @@
    }
   },
   {
-   "id": "action_58",
+   "id": "action_59",
    "type": "action",
    "start": 430,
    "duration": 1,
@@ -3740,17 +3760,17 @@
    }
   },
   {
-   "id": "time_59",
+   "id": "time_60",
    "type": "time",
    "start": 445,
    "duration": 93,
    "params": {
-    "from": 13700,
-    "to": 14300
+    "from": 17600,
+    "to": 18000
    }
   },
   {
-   "id": "fog_60",
+   "id": "fog_61",
    "type": "fog",
    "start": 445,
    "duration": 93,
@@ -3763,7 +3783,19 @@
    }
   },
   {
-   "id": "flash_61",
+   "id": "exposure_62",
+   "type": "exposure",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "brightness": 1.45,
+    "tint": "#E6DCFF",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "flash_63",
    "type": "flash",
    "start": 445,
    "duration": 16,
@@ -3773,7 +3805,7 @@
    }
   },
   {
-   "id": "camera_62",
+   "id": "camera_64",
    "type": "camera",
    "start": 445,
    "duration": 45,
@@ -3781,29 +3813,29 @@
     "mode": "cinematic",
     "points": [
      [
-      8,
+      4.2,
       213.5,
-      14.5
+      8.2
      ],
      [
-      6.5,
-      213.9,
-      13
+      3.2,
+      213.8,
+      7.4
      ]
     ],
-    "fov": 68,
+    "fov": 70,
     "easing": "linear",
     "shake": 2.2,
     "shakeSpeed": 1.8,
     "lookAt": [
      -13,
-     222,
+     221.5,
      -4
     ]
    }
   },
   {
-   "id": "camera_63",
+   "id": "camera_65",
    "type": "camera",
    "start": 490,
    "duration": 48,
@@ -3811,14 +3843,14 @@
     "mode": "cinematic",
     "points": [
      [
-      27,
-      236,
-      28
+      26,
+      232,
+      14
      ],
      [
-      34,
-      245,
-      34
+      33,
+      241,
+      19
      ]
     ],
     "fov": 62,
@@ -3826,14 +3858,14 @@
     "shake": 1.4,
     "lookAt": [
      -10,
-     216,
-     -3
+     217,
+     -4
     ],
     "fovTo": 72
    }
   },
   {
-   "id": "rift_64",
+   "id": "rift_66",
    "type": "rift",
    "start": 445,
    "duration": 93,
@@ -3851,7 +3883,7 @@
    }
   },
   {
-   "id": "wave_65",
+   "id": "wave_67",
    "type": "wave",
    "start": 446,
    "duration": 34,
@@ -3867,7 +3899,7 @@
    }
   },
   {
-   "id": "wave_66",
+   "id": "wave_68",
    "type": "wave",
    "start": 490,
    "duration": 38,
@@ -3883,7 +3915,7 @@
    }
   },
   {
-   "id": "glow_67",
+   "id": "glow_69",
    "type": "glow",
    "start": 445,
    "duration": 93,
@@ -3899,7 +3931,7 @@
    }
   },
   {
-   "id": "distort_68",
+   "id": "distort_70",
    "type": "distort",
    "start": 445,
    "duration": 93,
@@ -3912,7 +3944,7 @@
    }
   },
   {
-   "id": "light_69",
+   "id": "light_71",
    "type": "light",
    "start": 445,
    "duration": 93,
@@ -3926,7 +3958,7 @@
    }
   },
   {
-   "id": "light_70",
+   "id": "light_72",
    "type": "light",
    "start": 445,
    "duration": 93,
@@ -3940,7 +3972,7 @@
    }
   },
   {
-   "id": "light_71",
+   "id": "light_73",
    "type": "light",
    "start": 445,
    "duration": 93,
@@ -3954,7 +3986,7 @@
    }
   },
   {
-   "id": "smoke_72",
+   "id": "smoke_74",
    "type": "smoke",
    "start": 446,
    "duration": 84,
@@ -3970,7 +4002,7 @@
    }
   },
   {
-   "id": "particles_73",
+   "id": "particles_75",
    "type": "particles",
    "start": 445,
    "duration": 93,
@@ -3989,7 +4021,7 @@
    }
   },
   {
-   "id": "action_74",
+   "id": "action_76",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4006,7 +4038,7 @@
    }
   },
   {
-   "id": "action_75",
+   "id": "action_77",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4015,15 +4047,15 @@
     "action": "run",
     "points": [
      [
-      9,
+      4,
       212,
-      17
+      8
      ]
     ]
    }
   },
   {
-   "id": "action_76",
+   "id": "action_78",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4040,7 +4072,7 @@
    }
   },
   {
-   "id": "action_77",
+   "id": "action_79",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4049,15 +4081,15 @@
     "action": "run",
     "points": [
      [
-      5,
+      3,
       212,
-      19
+      5
      ]
     ]
    }
   },
   {
-   "id": "action_78",
+   "id": "action_80",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4074,7 +4106,7 @@
    }
   },
   {
-   "id": "action_79",
+   "id": "action_81",
    "type": "action",
    "start": 447,
    "duration": 91,
@@ -4085,7 +4117,7 @@
    }
   },
   {
-   "id": "action_80",
+   "id": "action_82",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4102,7 +4134,7 @@
    }
   },
   {
-   "id": "action_81",
+   "id": "action_83",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4111,15 +4143,15 @@
     "action": "run",
     "points": [
      [
-      1,
+      7,
       212,
-      20
+      7
      ]
     ]
    }
   },
   {
-   "id": "action_82",
+   "id": "action_84",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4136,7 +4168,7 @@
    }
   },
   {
-   "id": "action_83",
+   "id": "action_85",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4145,15 +4177,15 @@
     "action": "run",
     "points": [
      [
-      16,
+      9,
       212,
-      6
+      4
      ]
     ]
    }
   },
   {
-   "id": "action_84",
+   "id": "action_86",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4170,7 +4202,7 @@
    }
   },
   {
-   "id": "action_85",
+   "id": "action_87",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4179,15 +4211,15 @@
     "action": "run",
     "points": [
      [
-      -2,
+      1,
       212,
-      20
+      7
      ]
     ]
    }
   },
   {
-   "id": "flash_86",
+   "id": "flash_88",
    "type": "flash",
    "start": 486,
    "duration": 14,
@@ -4197,7 +4229,7 @@
    }
   },
   {
-   "id": "fade_87",
+   "id": "fade_89",
    "type": "fade",
    "start": 524,
    "duration": 12,
@@ -4206,7 +4238,7 @@
    }
   },
   {
-   "id": "title_88",
+   "id": "title_90",
    "type": "title",
    "start": 541,
    "duration": 33,
@@ -4222,7 +4254,7 @@
    }
   },
   {
-   "id": "action_89",
+   "id": "action_91",
    "type": "action",
    "start": 536,
    "duration": 1,
@@ -4232,7 +4264,7 @@
    }
   },
   {
-   "id": "fade_90",
+   "id": "fade_92",
    "type": "fade",
    "start": 575,
    "duration": 17,
@@ -4241,35 +4273,35 @@
    }
   },
   {
-   "id": "time_91",
+   "id": "time_93",
    "type": "time",
    "start": 575,
    "duration": 391,
    "params": {
-    "from": 22950,
-    "to": 23500
+    "from": 23150,
+    "to": 23700
    }
   },
   {
-   "id": "fog_92",
+   "id": "fog_94",
    "type": "fog",
    "start": 575,
    "duration": 210,
    "params": {
-    "color": "#F0B8A0",
-    "near": 55,
-    "far": 170,
+    "color": "#E8C0B4",
+    "near": 60,
+    "far": 190,
     "fadeIn": 0,
     "fadeOut": 0
    }
   },
   {
-   "id": "color_grade_93",
+   "id": "color_grade_95",
    "type": "color_grade",
    "start": 575,
    "duration": 210,
    "params": {
-    "saturation": 1.15,
+    "saturation": 1.0,
     "contrast": 1.05,
     "tint": "#FFEBDD",
     "fadeIn": 0,
@@ -4277,7 +4309,7 @@
    }
   },
   {
-   "id": "camera_94",
+   "id": "camera_96",
    "type": "camera",
    "start": 575,
    "duration": 115,
@@ -4311,7 +4343,7 @@
    }
   },
   {
-   "id": "camera_95",
+   "id": "camera_97",
    "type": "camera",
    "start": 690,
    "duration": 95,
@@ -4344,7 +4376,7 @@
    }
   },
   {
-   "id": "title_96",
+   "id": "title_98",
    "type": "title",
    "start": 604,
    "duration": 80,
@@ -4360,7 +4392,18 @@
    }
   },
   {
-   "id": "light_97",
+   "id": "exposure_99",
+   "type": "exposure",
+   "start": 575,
+   "duration": 210,
+   "params": {
+    "brightness": 1.15,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "light_100",
    "type": "light",
    "start": 575,
    "duration": 645,
@@ -4374,7 +4417,7 @@
    }
   },
   {
-   "id": "action_98",
+   "id": "action_101",
    "type": "action",
    "start": 560,
    "duration": 1,
@@ -4392,7 +4435,7 @@
    }
   },
   {
-   "id": "action_99",
+   "id": "action_102",
    "type": "action",
    "start": 560,
    "duration": 1,
@@ -4410,7 +4453,7 @@
    }
   },
   {
-   "id": "action_100",
+   "id": "action_103",
    "type": "action",
    "start": 560,
    "duration": 1,
@@ -4428,7 +4471,137 @@
    }
   },
   {
-   "id": "camera_101",
+   "id": "action_104",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "thorn",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_105",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "thorn",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_106",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "mira",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_107",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "mira",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_108",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "grom",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_109",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "grom",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_110",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "casimir",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_111",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "casimir",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_112",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "whisper",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_113",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "whisper",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_114",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "lev",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_115",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "lev",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_116",
+   "type": "action",
+   "start": 962,
+   "duration": 1,
+   "params": {
+    "actor": "v_*",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "camera_117",
    "type": "camera",
    "start": 785,
    "duration": 30,
@@ -4446,19 +4619,19 @@
       74.1
      ]
     ],
-    "fov": 46,
+    "fov": 44,
     "easing": "linear",
     "dof": 0.3,
     "lookAt": [
      0,
-     213.5,
+     213.22,
      77.6
     ],
-    "fovTo": 42
+    "fovTo": 40
    }
   },
   {
-   "id": "title_102",
+   "id": "title_118",
    "type": "title",
    "start": 787,
    "duration": 28,
@@ -4466,7 +4639,7 @@
     "text": "Елена Торн",
     "subtitle": "вирусолог",
     "scale": 2,
-    "y": 0.72,
+    "y": 0.77,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4474,7 +4647,7 @@
    }
   },
   {
-   "id": "flash_103",
+   "id": "flash_119",
    "type": "flash",
    "start": 785,
    "duration": 6,
@@ -4484,7 +4657,7 @@
    }
   },
   {
-   "id": "light_104",
+   "id": "light_120",
    "type": "light",
    "start": 779,
    "duration": 37,
@@ -4498,7 +4671,7 @@
    }
   },
   {
-   "id": "camera_105",
+   "id": "camera_121",
    "type": "camera",
    "start": 815,
    "duration": 30,
@@ -4516,19 +4689,19 @@
       74.1
      ]
     ],
-    "fov": 46,
+    "fov": 44,
     "easing": "linear",
     "dof": 0.3,
     "lookAt": [
      14,
-     213.5,
+     213.22,
      77.6
     ],
-    "fovTo": 42
+    "fovTo": 40
    }
   },
   {
-   "id": "title_106",
+   "id": "title_122",
    "type": "title",
    "start": 817,
    "duration": 28,
@@ -4536,7 +4709,7 @@
     "text": "Мира Сокол",
     "subtitle": "та, что выжила",
     "scale": 2,
-    "y": 0.72,
+    "y": 0.77,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4544,7 +4717,7 @@
    }
   },
   {
-   "id": "flash_107",
+   "id": "flash_123",
    "type": "flash",
    "start": 815,
    "duration": 6,
@@ -4554,7 +4727,7 @@
    }
   },
   {
-   "id": "light_108",
+   "id": "light_124",
    "type": "light",
    "start": 809,
    "duration": 37,
@@ -4568,7 +4741,7 @@
    }
   },
   {
-   "id": "camera_109",
+   "id": "camera_125",
    "type": "camera",
    "start": 845,
    "duration": 30,
@@ -4586,19 +4759,19 @@
       74.1
      ]
     ],
-    "fov": 46,
+    "fov": 44,
     "easing": "linear",
     "dof": 0.3,
     "lookAt": [
      28,
-     213.5,
+     213.22,
      77.6
     ],
-    "fovTo": 42
+    "fovTo": 40
    }
   },
   {
-   "id": "title_110",
+   "id": "title_126",
    "type": "title",
    "start": 847,
    "duration": 28,
@@ -4606,7 +4779,7 @@
     "text": "Виктор Гром",
     "subtitle": "начальник охраны",
     "scale": 2,
-    "y": 0.72,
+    "y": 0.77,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4614,7 +4787,7 @@
    }
   },
   {
-   "id": "flash_111",
+   "id": "flash_127",
    "type": "flash",
    "start": 845,
    "duration": 6,
@@ -4624,7 +4797,7 @@
    }
   },
   {
-   "id": "light_112",
+   "id": "light_128",
    "type": "light",
    "start": 839,
    "duration": 37,
@@ -4638,7 +4811,7 @@
    }
   },
   {
-   "id": "camera_113",
+   "id": "camera_129",
    "type": "camera",
    "start": 875,
    "duration": 30,
@@ -4656,19 +4829,19 @@
       74.1
      ]
     ],
-    "fov": 46,
+    "fov": 44,
     "easing": "linear",
     "dof": 0.3,
     "lookAt": [
      42,
-     213.5,
+     213.22,
      77.6
     ],
-    "fovTo": 42
+    "fovTo": 40
    }
   },
   {
-   "id": "title_114",
+   "id": "title_130",
    "type": "title",
    "start": 877,
    "duration": 28,
@@ -4676,7 +4849,7 @@
     "text": "Казимир «Ржавый»",
     "subtitle": "сборщик",
     "scale": 2,
-    "y": 0.72,
+    "y": 0.77,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4684,7 +4857,7 @@
    }
   },
   {
-   "id": "flash_115",
+   "id": "flash_131",
    "type": "flash",
    "start": 875,
    "duration": 6,
@@ -4694,7 +4867,7 @@
    }
   },
   {
-   "id": "light_116",
+   "id": "light_132",
    "type": "light",
    "start": 869,
    "duration": 37,
@@ -4708,7 +4881,7 @@
    }
   },
   {
-   "id": "camera_117",
+   "id": "camera_133",
    "type": "camera",
    "start": 905,
    "duration": 30,
@@ -4726,19 +4899,19 @@
       74.1
      ]
     ],
-    "fov": 46,
+    "fov": 44,
     "easing": "linear",
     "dof": 0.3,
     "lookAt": [
      56,
-     213.5,
+     213.22,
      77.6
     ],
-    "fovTo": 42
+    "fovTo": 40
    }
   },
   {
-   "id": "title_118",
+   "id": "title_134",
    "type": "title",
    "start": 907,
    "duration": 28,
@@ -4746,7 +4919,7 @@
     "text": "Шёпот",
     "subtitle": "тот, кто вернулся",
     "scale": 2,
-    "y": 0.72,
+    "y": 0.77,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4754,7 +4927,7 @@
    }
   },
   {
-   "id": "flash_119",
+   "id": "flash_135",
    "type": "flash",
    "start": 905,
    "duration": 6,
@@ -4764,7 +4937,7 @@
    }
   },
   {
-   "id": "light_120",
+   "id": "light_136",
    "type": "light",
    "start": 899,
    "duration": 37,
@@ -4778,7 +4951,7 @@
    }
   },
   {
-   "id": "camera_121",
+   "id": "camera_137",
    "type": "camera",
    "start": 935,
    "duration": 30,
@@ -4796,19 +4969,19 @@
       74.1
      ]
     ],
-    "fov": 46,
+    "fov": 44,
     "easing": "linear",
     "dof": 0.3,
     "lookAt": [
      70,
-     213.5,
+     213.22,
      77.6
     ],
-    "fovTo": 42
+    "fovTo": 40
    }
   },
   {
-   "id": "title_122",
+   "id": "title_138",
    "type": "title",
    "start": 937,
    "duration": 28,
@@ -4816,7 +4989,7 @@
     "text": "Лев Орлов",
     "subtitle": "медик",
     "scale": 2,
-    "y": 0.72,
+    "y": 0.77,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4824,7 +4997,7 @@
    }
   },
   {
-   "id": "flash_123",
+   "id": "flash_139",
    "type": "flash",
    "start": 935,
    "duration": 6,
@@ -4834,7 +5007,7 @@
    }
   },
   {
-   "id": "light_124",
+   "id": "light_140",
    "type": "light",
    "start": 929,
    "duration": 37,
@@ -4848,7 +5021,7 @@
    }
   },
   {
-   "id": "action_125",
+   "id": "action_141",
    "type": "action",
    "start": 785,
    "duration": 35,
@@ -4859,7 +5032,7 @@
    }
   },
   {
-   "id": "action_126",
+   "id": "action_142",
    "type": "action",
    "start": 810,
    "duration": 40,
@@ -4867,14 +5040,14 @@
     "actor": "mira",
     "action": "look",
     "at": [
-     17,
-     217,
+     12.6,
+     215.6,
      72
     ]
    }
   },
   {
-   "id": "action_127",
+   "id": "action_143",
    "type": "action",
    "start": 843,
    "duration": 37,
@@ -4885,7 +5058,7 @@
    }
   },
   {
-   "id": "action_128",
+   "id": "action_144",
    "type": "action",
    "start": 872,
    "duration": 38,
@@ -4896,7 +5069,7 @@
    }
   },
   {
-   "id": "action_129",
+   "id": "action_145",
    "type": "action",
    "start": 900,
    "duration": 35,
@@ -4911,7 +5084,7 @@
    }
   },
   {
-   "id": "action_130",
+   "id": "action_146",
    "type": "action",
    "start": 932,
    "duration": 38,
@@ -4922,7 +5095,7 @@
    }
   },
   {
-   "id": "glow_131",
+   "id": "glow_147",
    "type": "glow",
    "start": 905,
    "duration": 30,
@@ -4938,7 +5111,7 @@
    }
   },
   {
-   "id": "color_grade_132",
+   "id": "color_grade_148",
    "type": "color_grade",
    "start": 785,
    "duration": 181,
@@ -4951,7 +5124,7 @@
    }
   },
   {
-   "id": "time_133",
+   "id": "time_149",
    "type": "time",
    "start": 966,
    "duration": 90,
@@ -4961,7 +5134,7 @@
    }
   },
   {
-   "id": "fog_134",
+   "id": "fog_150",
    "type": "fog",
    "start": 965,
    "duration": 90,
@@ -4974,7 +5147,7 @@
    }
   },
   {
-   "id": "action_135",
+   "id": "action_151",
    "type": "action",
    "start": 955,
    "duration": 1,
@@ -4984,7 +5157,7 @@
    }
   },
   {
-   "id": "action_136",
+   "id": "action_152",
    "type": "action",
    "start": 955,
    "duration": 1,
@@ -4994,7 +5167,7 @@
    }
   },
   {
-   "id": "rift_137",
+   "id": "rift_153",
    "type": "rift",
    "start": 960,
    "duration": 95,
@@ -5012,7 +5185,7 @@
    }
   },
   {
-   "id": "flash_138",
+   "id": "flash_154",
    "type": "flash",
    "start": 965,
    "duration": 8,
@@ -5022,7 +5195,7 @@
    }
   },
   {
-   "id": "light_139",
+   "id": "light_155",
    "type": "light",
    "start": 955,
    "duration": 100,
@@ -5036,7 +5209,7 @@
    }
   },
   {
-   "id": "light_140",
+   "id": "light_156",
    "type": "light",
    "start": 955,
    "duration": 100,
@@ -5050,7 +5223,7 @@
    }
   },
   {
-   "id": "light_141",
+   "id": "light_157",
    "type": "light",
    "start": 955,
    "duration": 100,
@@ -5064,7 +5237,7 @@
    }
   },
   {
-   "id": "distort_142",
+   "id": "distort_158",
    "type": "distort",
    "start": 965,
    "duration": 90,
@@ -5077,7 +5250,7 @@
    }
   },
   {
-   "id": "particles_143",
+   "id": "particles_159",
    "type": "particles",
    "start": 965,
    "duration": 90,
@@ -5096,7 +5269,7 @@
    }
   },
   {
-   "id": "camera_144",
+   "id": "camera_160",
    "type": "camera",
    "start": 965,
    "duration": 45,
@@ -5104,28 +5277,28 @@
     "mode": "cinematic",
     "points": [
      [
-      1.6,
-      213.0,
-      14
+      0.7,
+      214.9,
+      15.5
      ],
      [
-      1.1,
-      213.2,
-      11.8
+      0.5,
+      214.5,
+      12.6
      ]
     ],
-    "fov": 60,
+    "fov": 58,
     "easing": "linear",
     "shake": 0.6,
     "lookAt": [
      0.4,
-     214.0,
+     213.7,
      1
     ]
    }
   },
   {
-   "id": "camera_145",
+   "id": "camera_161",
    "type": "camera",
    "start": 1010,
    "duration": 45,
@@ -5133,29 +5306,29 @@
     "mode": "cinematic",
     "points": [
      [
-      -2.2,
-      212.7,
-      5.4
+      -3.3,
+      212.9,
+      2.4
      ],
      [
-      -1.6,
-      213.0,
-      5.9
+      -3.0,
+      213.15,
+      3.4
      ]
     ],
-    "fov": 66,
+    "fov": 70,
     "easing": "linear",
     "shake": 1.2,
     "shakeSpeed": 1.6,
     "lookAt": [
-     0.6,
-     214.0,
-     1.6
+     1.2,
+     213.75,
+     3.1
     ]
    }
   },
   {
-   "id": "action_146",
+   "id": "action_162",
    "type": "action",
    "start": 962,
    "duration": 23,
@@ -5166,7 +5339,7 @@
    }
   },
   {
-   "id": "action_147",
+   "id": "action_163",
    "type": "action",
    "start": 985,
    "duration": 15,
@@ -5183,7 +5356,7 @@
    }
   },
   {
-   "id": "action_148",
+   "id": "action_164",
    "type": "action",
    "start": 1000,
    "duration": 55,
@@ -5194,7 +5367,7 @@
    }
   },
   {
-   "id": "action_149",
+   "id": "action_165",
    "type": "action",
    "start": 968,
    "duration": 32,
@@ -5212,7 +5385,7 @@
    }
   },
   {
-   "id": "action_150",
+   "id": "action_166",
    "type": "action",
    "start": 1002,
    "duration": 53,
@@ -5223,7 +5396,7 @@
    }
   },
   {
-   "id": "action_151",
+   "id": "action_167",
    "type": "action",
    "start": 968,
    "duration": 32,
@@ -5241,7 +5414,7 @@
    }
   },
   {
-   "id": "action_152",
+   "id": "action_168",
    "type": "action",
    "start": 1002,
    "duration": 53,
@@ -5252,7 +5425,7 @@
    }
   },
   {
-   "id": "action_153",
+   "id": "action_169",
    "type": "action",
    "start": 968,
    "duration": 32,
@@ -5270,7 +5443,7 @@
    }
   },
   {
-   "id": "action_154",
+   "id": "action_170",
    "type": "action",
    "start": 1002,
    "duration": 53,
@@ -5281,7 +5454,7 @@
    }
   },
   {
-   "id": "wave_155",
+   "id": "wave_171",
    "type": "wave",
    "start": 1012,
    "duration": 24,
@@ -5296,7 +5469,7 @@
    }
   },
   {
-   "id": "sound_156",
+   "id": "sound_172",
    "type": "sound",
    "start": 1000,
    "duration": 10,
@@ -5306,7 +5479,7 @@
    }
   },
   {
-   "id": "sound_157",
+   "id": "sound_173",
    "type": "sound",
    "start": 1012,
    "duration": 18,
@@ -5316,7 +5489,7 @@
    }
   },
   {
-   "id": "title_158",
+   "id": "title_174",
    "type": "title",
    "start": 974,
    "duration": 76,
@@ -5332,7 +5505,7 @@
    }
   },
   {
-   "id": "action_159",
+   "id": "action_175",
    "type": "action",
    "start": 1050,
    "duration": 1,
@@ -5342,7 +5515,7 @@
    }
   },
   {
-   "id": "time_160",
+   "id": "time_176",
    "type": "time",
    "start": 1055,
    "duration": 75,
@@ -5352,7 +5525,7 @@
    }
   },
   {
-   "id": "fog_161",
+   "id": "fog_177",
    "type": "fog",
    "start": 1055,
    "duration": 75,
@@ -5365,7 +5538,7 @@
    }
   },
   {
-   "id": "camera_162",
+   "id": "camera_178",
    "type": "camera",
    "start": 1055,
    "duration": 75,
@@ -5394,7 +5567,7 @@
    }
   },
   {
-   "id": "color_grade_163",
+   "id": "color_grade_179",
    "type": "color_grade",
    "start": 1055,
    "duration": 75,
@@ -5407,18 +5580,18 @@
    }
   },
   {
-   "id": "exposure_164",
+   "id": "exposure_180",
    "type": "exposure",
    "start": 1055,
    "duration": 75,
    "params": {
-    "brightness": 1.35,
+    "brightness": 1.7,
     "fadeIn": 0,
     "fadeOut": 0
    }
   },
   {
-   "id": "particles_165",
+   "id": "particles_181",
    "type": "particles",
    "start": 1055,
    "duration": 75,
@@ -5436,7 +5609,7 @@
    }
   },
   {
-   "id": "fade_166",
+   "id": "fade_182",
    "type": "fade",
    "start": 1055,
    "duration": 8,
@@ -5445,7 +5618,7 @@
    }
   },
   {
-   "id": "title_167",
+   "id": "title_183",
    "type": "title",
    "start": 1066,
    "duration": 61,
@@ -5461,7 +5634,7 @@
    }
   },
   {
-   "id": "action_168",
+   "id": "action_184",
    "type": "action",
    "start": 1124,
    "duration": 1,
@@ -5479,7 +5652,7 @@
    }
   },
   {
-   "id": "action_169",
+   "id": "action_185",
    "type": "action",
    "start": 1125,
    "duration": 1,
@@ -5489,23 +5662,22 @@
    }
   },
   {
-   "id": "action_170",
+   "id": "action_186",
    "type": "action",
-   "start": 1184,
-   "duration": 36,
+   "start": 1176,
+   "duration": 24,
    "params": {
     "actor": "noa",
-    "action": "look",
+    "action": "turn",
     "at": [
-     1.6,
-     213.6,
+     1.8,
+     213.4,
      9.6
-    ],
-    "hold": true
+    ]
    }
   },
   {
-   "id": "time_171",
+   "id": "time_187",
    "type": "time",
    "start": 1130,
    "duration": 270,
@@ -5515,7 +5687,7 @@
    }
   },
   {
-   "id": "fog_172",
+   "id": "fog_188",
    "type": "fog",
    "start": 1130,
    "duration": 90,
@@ -5528,7 +5700,7 @@
    }
   },
   {
-   "id": "camera_173",
+   "id": "camera_189",
    "type": "camera",
    "start": 1130,
    "duration": 90,
@@ -5558,7 +5730,7 @@
    }
   },
   {
-   "id": "fade_174",
+   "id": "fade_190",
    "type": "fade",
    "start": 1130,
    "duration": 12,
@@ -5568,7 +5740,7 @@
    }
   },
   {
-   "id": "particles_175",
+   "id": "particles_191",
    "type": "particles",
    "start": 1130,
    "duration": 90,
@@ -5587,7 +5759,7 @@
    }
   },
   {
-   "id": "dialogue_176",
+   "id": "dialogue_192",
    "type": "dialogue",
    "start": 1142,
    "duration": 76,
@@ -5600,7 +5772,7 @@
    }
   },
   {
-   "id": "fade_177",
+   "id": "fade_193",
    "type": "fade",
    "start": 1220,
    "duration": 4,
@@ -5609,7 +5781,7 @@
    }
   },
   {
-   "id": "title_178",
+   "id": "title_194",
    "type": "title",
    "start": 1223,
    "duration": 26,
@@ -5625,7 +5797,7 @@
    }
   },
   {
-   "id": "flash_179",
+   "id": "flash_195",
    "type": "flash",
    "start": 1250,
    "duration": 12,
@@ -5635,7 +5807,7 @@
    }
   },
   {
-   "id": "image_180",
+   "id": "image_196",
    "type": "image",
    "start": 1250,
    "duration": 146,
@@ -5650,7 +5822,7 @@
    }
   },
   {
-   "id": "title_181",
+   "id": "title_197",
    "type": "title",
    "start": 1272,
    "duration": 120,

@@ -45,6 +45,7 @@ public final class SceneParser {
         scene.duration = Math.max(1, (int) Json.num(o, "duration", 200));
         scene.absolute = Json.bool(o, "absolute", false);
         scene.originOffset = Json.vec(o.get("originOffset"), scene.originOffset);
+        scene.anchor = Json.vec(o.get("anchor"), null);
         scene.lockPlayers = Json.bool(o, "lockPlayers", true);
         scene.hideHud = Json.bool(o, "hideHud", true);
         scene.skippable = Json.bool(o, "skippable", true);

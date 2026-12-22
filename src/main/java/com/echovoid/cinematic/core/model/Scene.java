@@ -13,6 +13,8 @@ public final class Scene {
     public boolean absolute;
     /** Смещение начала координат от точки запуска. */
     public Vec3d originOffset = Vec3d.ZERO;
+    /** Где физически стоят зрители (в координатах сцены). null — первый NPC или начало сцены. */
+    public Vec3d anchor;
     public boolean lockPlayers = true;
     public boolean hideHud = true;
     public boolean skippable = true;
@@ -48,6 +50,7 @@ public final class Scene {
         o.addProperty("duration", duration);
         o.addProperty("absolute", absolute);
         o.add("originOffset", Json.vec(originOffset));
+        if (anchor != null) o.add("anchor", Json.vec(anchor));
         o.addProperty("lockPlayers", lockPlayers);
         o.addProperty("hideHud", hideHud);
         o.addProperty("skippable", skippable);

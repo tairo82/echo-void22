@@ -66,6 +66,7 @@ public final class Playback implements StoryContext {
 
     /** Точка, где физически стоят зрители: первый NPC или начало сцены. */
     private Vec3 anchor() {
+        if (scene.anchor != null) return origin.add(scene.anchor.x(), scene.anchor.y(), scene.anchor.z());
         if (scene.absolute && !scene.actors.isEmpty()) {
             var p = scene.actors.get(0).pos;
             return new Vec3(p.x(), p.y(), p.z());
