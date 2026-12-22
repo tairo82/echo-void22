@@ -14,8 +14,8 @@ repositories { mavenCentral() }
 sourceSets { smoke }
 
 neoForge {
-    addModdingDependenciesTo(sourceSets.smoke)
     version = neo_version
+    addModdingDependenciesTo(sourceSets.smoke)
     runs {
         client { client() }
         server { server(); programArgument '--nogui' }
