@@ -1,0 +1,26 @@
+{
+  "ambient.hum": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "echocinematic:hum",
+        "stream": true
+      }
+    ]
+  },
+  "rift.open": {
+    "category": "ambient",
+    "sounds": [
+      "echocinematic:rift_open"
+    ]
+  },
+  "music.theme": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "echocinematic:theme",
+        "stream": true
+      }
+    ]
+  }
+}

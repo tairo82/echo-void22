@@ -1,0 +1,300 @@
+{
+  "scene": "battle",
+  "title": "Постановочное сражение",
+  "duration": 360,
+  "actors": [
+    {
+      "id": "wanderer",
+      "name": "Странник",
+      "skin": "echocinematic:textures/npc/wanderer.png",
+      "pos": [
+        -6,
+        0,
+        0
+      ],
+      "yaw": -90,
+      "mainHand": "minecraft:diamond_sword"
+    },
+    {
+      "id": "guardian",
+      "name": "Хранитель Разлома",
+      "nameColor": "#F87171",
+      "skin": "echocinematic:textures/npc/guardian.png",
+      "pos": [
+        6,
+        0,
+        0
+      ],
+      "yaw": 90,
+      "mainHand": "minecraft:netherite_axe",
+      "emotion": "angry"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "bars",
+      "type": "letterbox",
+      "start": 0,
+      "duration": 360,
+      "params": {}
+    },
+    {
+      "id": "cam_run",
+      "type": "camera",
+      "start": 0,
+      "duration": 60,
+      "params": {
+        "mode": "tracking",
+        "points": [
+          [
+            -7,
+            1.4,
+            -6
+          ],
+          [
+            0,
+            1.6,
+            -6.5
+          ]
+        ],
+        "target": "wanderer",
+        "fov": 62,
+        "easing": "linear"
+      }
+    },
+    {
+      "id": "w_run",
+      "type": "action",
+      "start": 0,
+      "duration": 55,
+      "params": {
+        "actor": "wanderer",
+        "action": "run",
+        "points": [
+          [
+            -3,
+            0,
+            0.8
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "easing": "ease_in"
+      }
+    },
+    {
+      "id": "g_walk",
+      "type": "action",
+      "start": 10,
+      "duration": 45,
+      "params": {
+        "actor": "guardian",
+        "action": "walk",
+        "points": [
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cam_orbit",
+      "type": "camera",
+      "start": 60,
+      "duration": 150,
+      "params": {
+        "mode": "orbit",
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ],
+        "radius": 5.5,
+        "radiusTo": 4,
+        "height": 1.6,
+        "startAngle": 20,
+        "sweep": 160,
+        "fov": 60,
+        "easing": "linear",
+        "blend": 12
+      }
+    },
+    {
+      "id": "w_attack",
+      "type": "action",
+      "start": 62,
+      "duration": 48,
+      "params": {
+        "actor": "wanderer",
+        "action": "attack",
+        "target": "guardian"
+      }
+    },
+    {
+      "id": "g_attack",
+      "type": "action",
+      "start": 112,
+      "duration": 34,
+      "params": {
+        "actor": "guardian",
+        "action": "attack",
+        "target": "wanderer"
+      }
+    },
+    {
+      "id": "hit1",
+      "type": "sound",
+      "start": 70,
+      "duration": 10,
+      "params": {
+        "sound": "minecraft:entity.player.attack.strong",
+        "actor": "guardian"
+      }
+    },
+    {
+      "id": "hit2",
+      "type": "sound",
+      "start": 120,
+      "duration": 10,
+      "params": {
+        "sound": "minecraft:entity.player.attack.crit",
+        "actor": "wanderer"
+      }
+    },
+    {
+      "id": "w_jump",
+      "type": "action",
+      "start": 150,
+      "duration": 24,
+      "params": {
+        "actor": "wanderer",
+        "action": "jump",
+        "points": [
+          [
+            -0.8,
+            0,
+            -1.6
+          ]
+        ],
+        "height": 2.2
+      }
+    },
+    {
+      "id": "w_final",
+      "type": "action",
+      "start": 176,
+      "duration": 32,
+      "params": {
+        "actor": "wanderer",
+        "action": "attack",
+        "target": "guardian"
+      }
+    },
+    {
+      "id": "impact",
+      "type": "flash",
+      "start": 184,
+      "duration": 8,
+      "params": {
+        "color": "#22D3EE",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "impact_wave",
+      "type": "wave",
+      "start": 184,
+      "duration": 26,
+      "params": {
+        "at": [
+          0.5,
+          0.2,
+          0
+        ],
+        "radius": 9
+      }
+    },
+    {
+      "id": "impact_shake",
+      "type": "shake",
+      "start": 184,
+      "duration": 20,
+      "params": {
+        "intensity": 2
+      }
+    },
+    {
+      "id": "cam_fall",
+      "type": "camera",
+      "start": 210,
+      "duration": 150,
+      "params": {
+        "mode": "cinematic",
+        "points": [
+          [
+            3,
+            0.6,
+            -3.5
+          ],
+          [
+            2.4,
+            1.2,
+            -4.6
+          ]
+        ],
+        "target": "guardian",
+        "fov": 52,
+        "dof": 0.3
+      }
+    },
+    {
+      "id": "g_death",
+      "type": "action",
+      "start": 212,
+      "duration": 40,
+      "params": {
+        "actor": "guardian",
+        "action": "death"
+      }
+    },
+    {
+      "id": "w_look",
+      "type": "action",
+      "start": 215,
+      "duration": 130,
+      "params": {
+        "actor": "wanderer",
+        "action": "look",
+        "at": [
+          1,
+          0.3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "line",
+      "type": "dialogue",
+      "start": 255,
+      "duration": 80,
+      "params": {
+        "actor": "wanderer",
+        "text": "Это был не страж. Это было предупреждение."
+      }
+    },
+    {
+      "id": "out",
+      "type": "fade",
+      "start": 335,
+      "duration": 25,
+      "params": {
+        "mode": "out"
+      }
+    }
+  ]
+}

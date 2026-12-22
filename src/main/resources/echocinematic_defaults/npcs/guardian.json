@@ -1,0 +1,20 @@
+{
+  "id": "guardian",
+  "name": "Хранитель Разлома",
+  "nameColor": "#F87171",
+  "skin": "echocinematic:textures/npc/guardian.png",
+  "slim": false,
+  "showName": true,
+  "personality": {
+    "temperament": "grim",
+    "description": "Страж границы, забывший, что именно охраняет.",
+    "energy": 0.4,
+    "sociability": 0.1,
+    "courage": 1
+  },
+  "behavior": "idle",
+  "route": [],
+  "lines": [
+    "Дальше дороги нет."
+  ]
+}

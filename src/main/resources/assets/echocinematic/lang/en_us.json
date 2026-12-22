@@ -1,0 +1,9 @@
+{
+  "key.categories.echocinematic": "Echo Cinematic Engine",
+  "key.echocinematic.director": "Open Cinematic Director",
+  "key.echocinematic.skip": "Skip scene",
+  "key.echocinematic.point": "Place point (free camera)",
+  "entity.echocinematic.npc": "NPC",
+  "echocinematic.skip": "%s to skip",
+  "echocinematic.freecam": "%s: add point (%s) · WASD: fly · Q/E: roll · Z/X: zoom · Esc: done"
+}

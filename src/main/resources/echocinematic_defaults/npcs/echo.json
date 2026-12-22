@@ -1,0 +1,21 @@
+{
+  "id": "echo",
+  "name": "Эхо",
+  "nameColor": "#C084FC",
+  "skin": "echocinematic:textures/npc/echo.png",
+  "slim": true,
+  "showName": true,
+  "personality": {
+    "temperament": "mysterious",
+    "description": "Голос, оставшийся после исчезнувших.",
+    "energy": 0.6,
+    "sociability": 0.7,
+    "courage": 0.5
+  },
+  "behavior": "idle",
+  "route": [],
+  "lines": [
+    "Ты слышишь меня? Значит, и ты уже немного эхо.",
+    "Я повторяю лишь то, что вы боитесь сказать."
+  ]
+}

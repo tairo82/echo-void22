@@ -1,0 +1,571 @@
+{
+  "scene": "rift_awakening",
+  "title": "Пробуждение Разлома",
+  "duration": 900,
+  "originOffset": [
+    0,
+    60,
+    0
+  ],
+  "actors": [
+    {
+      "id": "wanderer",
+      "name": "Странник",
+      "nameColor": "#22D3EE",
+      "skin": "echocinematic:textures/npc/wanderer.png",
+      "pos": [
+        0,
+        0,
+        -5
+      ],
+      "yaw": 0,
+      "personality": {
+        "temperament": "calm",
+        "description": "Последний, кто помнит мир до Пустоты.",
+        "energy": 0.3,
+        "sociability": 0.3,
+        "courage": 0.8
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "id": "fade_start",
+      "type": "fade",
+      "start": 0,
+      "duration": 40,
+      "params": {
+        "mode": "in"
+      }
+    },
+    {
+      "id": "bars",
+      "type": "letterbox",
+      "start": 0,
+      "duration": 640,
+      "params": {
+        "size": 0.12,
+        "fadeIn": 1
+      }
+    },
+    {
+      "id": "evening",
+      "type": "time",
+      "start": 0,
+      "duration": 400,
+      "params": {
+        "from": 12600,
+        "to": 14200
+      }
+    },
+    {
+      "id": "island",
+      "type": "mirage",
+      "start": 0,
+      "duration": 900,
+      "params": {
+        "shape": "island",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": 10,
+        "block": "minecraft:grass_block",
+        "accent": "minecraft:stone"
+      }
+    },
+    {
+      "id": "cam_pull_out",
+      "type": "camera",
+      "start": 0,
+      "duration": 170,
+      "params": {
+        "mode": "cinematic",
+        "points": [
+          [
+            1.2,
+            1.9,
+            -2.4
+          ],
+          [
+            4,
+            3.6,
+            3
+          ],
+          [
+            9,
+            8,
+            12
+          ]
+        ],
+        "target": "wanderer",
+        "fov": 55,
+        "fovTo": 68,
+        "dof": 0.25,
+        "easing": "ease_in_out"
+      }
+    },
+    {
+      "id": "wind",
+      "type": "sound",
+      "start": 0,
+      "duration": 260,
+      "params": {
+        "sound": "minecraft:item.elytra.flying",
+        "volume": 0.25,
+        "pitch": 0.6,
+        "fadeIn": 40,
+        "fadeOut": 60,
+        "loop": true
+      }
+    },
+    {
+      "id": "fog",
+      "type": "fog",
+      "start": 90,
+      "duration": 560,
+      "params": {
+        "color": "#2A1B4A",
+        "near": 6,
+        "far": 85,
+        "fadeIn": 110,
+        "fadeOut": 1
+      }
+    },
+    {
+      "id": "vignette",
+      "type": "vignette",
+      "start": 90,
+      "duration": 560,
+      "params": {
+        "intensity": 0.55,
+        "fadeIn": 60,
+        "fadeOut": 1
+      }
+    },
+    {
+      "id": "structure",
+      "type": "mirage",
+      "start": 150,
+      "duration": 750,
+      "params": {
+        "shape": "monolith",
+        "at": [
+          0,
+          -14,
+          58
+        ],
+        "size": 16,
+        "block": "minecraft:obsidian",
+        "accent": "minecraft:crying_obsidian"
+      }
+    },
+    {
+      "id": "cam_structure",
+      "type": "camera",
+      "start": 170,
+      "duration": 120,
+      "params": {
+        "mode": "cinematic",
+        "points": [
+          [
+            -2.2,
+            2.6,
+            -10.5
+          ],
+          [
+            -1.4,
+            2.3,
+            -8.8
+          ]
+        ],
+        "lookAt": [
+          0,
+          12,
+          58
+        ],
+        "fov": 60,
+        "fovTo": 48,
+        "easing": "linear"
+      }
+    },
+    {
+      "id": "look_up",
+      "type": "action",
+      "start": 200,
+      "duration": 200,
+      "params": {
+        "actor": "wanderer",
+        "action": "look",
+        "at": [
+          0,
+          22,
+          58
+        ]
+      }
+    },
+    {
+      "id": "hum",
+      "type": "sound",
+      "start": 230,
+      "duration": 430,
+      "params": {
+        "sound": "echocinematic:ambient.hum",
+        "volume": 0.9,
+        "fadeIn": 90,
+        "fadeOut": 40,
+        "loop": true
+      }
+    },
+    {
+      "id": "cam_sky",
+      "type": "camera",
+      "start": 290,
+      "duration": 110,
+      "params": {
+        "mode": "cinematic",
+        "points": [
+          [
+            3.4,
+            0.7,
+            -8.2
+          ],
+          [
+            2.6,
+            0.6,
+            -8.6
+          ]
+        ],
+        "lookAt": [
+          0,
+          16,
+          24
+        ],
+        "fov": 78,
+        "shake": 0.25,
+        "easing": "linear"
+      }
+    },
+    {
+      "id": "sky_distort",
+      "type": "distort",
+      "start": 290,
+      "duration": 360,
+      "params": {
+        "intensity": 0.85,
+        "chromatic": 0.35,
+        "skyOnly": true,
+        "fadeIn": 90,
+        "fadeOut": 1
+      }
+    },
+    {
+      "id": "grade",
+      "type": "color_grade",
+      "start": 290,
+      "duration": 360,
+      "params": {
+        "saturation": 0.75,
+        "contrast": 1.15,
+        "tint": "#C9B8FF",
+        "fadeIn": 80,
+        "fadeOut": 1
+      }
+    },
+    {
+      "id": "storm",
+      "type": "weather",
+      "start": 290,
+      "duration": 360,
+      "params": {
+        "rain": 0.0,
+        "thunder": 0.6,
+        "fadeIn": 60,
+        "fadeOut": 1
+      }
+    },
+    {
+      "id": "scared",
+      "type": "emotion",
+      "start": 330,
+      "duration": 200,
+      "params": {
+        "actor": "wanderer",
+        "emotion": "scared"
+      }
+    },
+    {
+      "id": "rift",
+      "type": "rift",
+      "start": 400,
+      "duration": 500,
+      "params": {
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "height": 5.5,
+        "width": 1.7,
+        "color": "#8B5CF6",
+        "core": "#22D3EE",
+        "fadeIn": 45
+      }
+    },
+    {
+      "id": "rift_sound",
+      "type": "sound",
+      "start": 396,
+      "duration": 90,
+      "params": {
+        "sound": "echocinematic:rift.open",
+        "volume": 1,
+        "at": [
+          0,
+          2,
+          0
+        ],
+        "range": 48
+      }
+    },
+    {
+      "id": "rift_flash",
+      "type": "flash",
+      "start": 404,
+      "duration": 14,
+      "params": {
+        "color": "#C4B5FD",
+        "intensity": 0.85
+      }
+    },
+    {
+      "id": "rift_wave",
+      "type": "wave",
+      "start": 404,
+      "duration": 36,
+      "params": {
+        "at": [
+          0,
+          0.3,
+          0
+        ],
+        "radius": 16,
+        "height": 1.1,
+        "color": "#22D3EE"
+      }
+    },
+    {
+      "id": "rift_glow",
+      "type": "glow",
+      "start": 400,
+      "duration": 60,
+      "params": {
+        "at": [
+          0,
+          2.6,
+          0
+        ],
+        "size": 7,
+        "color": "#8B5CF6"
+      }
+    },
+    {
+      "id": "rift_shake",
+      "type": "shake",
+      "start": 400,
+      "duration": 60,
+      "params": {
+        "intensity": 2.4,
+        "speed": 2.2,
+        "fadeOut": 45
+      }
+    },
+    {
+      "id": "rift_light",
+      "type": "light",
+      "start": 410,
+      "duration": 490,
+      "params": {
+        "at": [
+          0,
+          2,
+          0
+        ],
+        "level": 14
+      }
+    },
+    {
+      "id": "rift_particles",
+      "type": "particles",
+      "start": 400,
+      "duration": 250,
+      "params": {
+        "particle": "minecraft:reverse_portal",
+        "shape": "column",
+        "at": [
+          0,
+          0.2,
+          0
+        ],
+        "size": 1.4,
+        "height": 5,
+        "count": 8,
+        "speed": 0.04
+      }
+    },
+    {
+      "id": "rift_smoke",
+      "type": "smoke",
+      "start": 410,
+      "duration": 240,
+      "params": {
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": 3,
+        "count": 1,
+        "rise": 0.03
+      }
+    },
+    {
+      "id": "recoil",
+      "type": "action",
+      "start": 404,
+      "duration": 40,
+      "params": {
+        "actor": "wanderer",
+        "action": "custom",
+        "animation": "recoil"
+      }
+    },
+    {
+      "id": "stare",
+      "type": "action",
+      "start": 444,
+      "duration": 456,
+      "params": {
+        "actor": "wanderer",
+        "action": "look",
+        "at": [
+          0,
+          3,
+          0
+        ],
+        "hold": true
+      }
+    },
+    {
+      "id": "cam_rift",
+      "type": "camera",
+      "start": 400,
+      "duration": 60,
+      "params": {
+        "mode": "static",
+        "points": [
+          [
+            6.5,
+            2.2,
+            -9.5
+          ]
+        ],
+        "lookAt": [
+          0,
+          2.4,
+          0
+        ],
+        "fov": 68
+      }
+    },
+    {
+      "id": "cam_push",
+      "type": "camera",
+      "start": 460,
+      "duration": 190,
+      "params": {
+        "mode": "cinematic",
+        "points": [
+          [
+            4.2,
+            3.2,
+            -12
+          ],
+          [
+            1.6,
+            2.7,
+            -8
+          ],
+          [
+            0.4,
+            2.5,
+            -3.2
+          ]
+        ],
+        "lookAt": [
+          0,
+          2.6,
+          0
+        ],
+        "fov": 62,
+        "fovTo": 46,
+        "dof": 0.35,
+        "shake": 0.15,
+        "easing": "ease_in_out"
+      }
+    },
+    {
+      "id": "question",
+      "type": "title",
+      "start": 510,
+      "duration": 130,
+      "params": {
+        "text": "Ты действительно думал, что это конец?",
+        "style": "glitch",
+        "scale": 2,
+        "color": "#E9E3FF",
+        "y": 0.72,
+        "fadeIn": 20,
+        "fadeOut": 20
+      }
+    },
+    {
+      "id": "fade_end",
+      "type": "fade",
+      "start": 590,
+      "duration": 60,
+      "params": {
+        "mode": "out",
+        "easing": "ease_in"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "music",
+      "start": 650,
+      "duration": 250,
+      "params": {
+        "sound": "echocinematic:music.theme",
+        "volume": 1,
+        "fadeIn": 0,
+        "fadeOut": 40
+      }
+    },
+    {
+      "id": "logo",
+      "type": "image",
+      "start": 680,
+      "duration": 200,
+      "params": {
+        "texture": "echocinematic:textures/gui/logo.png",
+        "width": 0.62,
+        "aspect": 4,
+        "y": 0.5,
+        "zoom": 0.06,
+        "fadeIn": 40,
+        "fadeOut": 40
+      }
+    }
+  ]
+}

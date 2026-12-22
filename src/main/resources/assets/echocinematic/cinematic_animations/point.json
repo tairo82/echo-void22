@@ -1,0 +1,26 @@
+{
+ "length": 10,
+ "loop": false,
+ "additive": false,
+ "bones": {
+  "right_arm": [
+   {
+    "t": 0,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "t": 10,
+    "rot": [
+     -90,
+     -4,
+     0
+    ],
+    "ease": "ease_out"
+   }
+  ]
+ }
+}

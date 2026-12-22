@@ -1,0 +1,194 @@
+{
+  "scene": "two_voices",
+  "title": "Диалог с разными концовками",
+  "duration": 420,
+  "actors": [
+    {
+      "id": "wanderer",
+      "name": "Странник",
+      "skin": "echocinematic:textures/npc/wanderer.png",
+      "pos": [
+        -6,
+        0,
+        0
+      ],
+      "yaw": -90
+    },
+    {
+      "id": "echo",
+      "name": "Эхо",
+      "nameColor": "#C084FC",
+      "skin": "echocinematic:textures/npc/echo.png",
+      "slim": true,
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "yaw": 90
+    }
+  ],
+  "events": [
+    {
+      "parallel": [
+        {
+          "type": "camera",
+          "id": "wide",
+          "mode": "cinematic",
+          "points": [
+            [
+              -3,
+              2.4,
+              -7
+            ],
+            [
+              -1,
+              2.1,
+              -5.5
+            ]
+          ],
+          "lookAt": [
+            -0.5,
+            1.3,
+            0
+          ],
+          "duration": 100
+        },
+        {
+          "type": "action",
+          "actor": "wanderer",
+          "action": "walk",
+          "points": [
+            [
+              -3,
+              0,
+              0.6
+            ],
+            [
+              -0.6,
+              0,
+              0
+            ]
+          ],
+          "yaw": -90,
+          "easing": "ease_in_out",
+          "duration": 80
+        },
+        {
+          "type": "action",
+          "actor": "echo",
+          "action": "turn",
+          "target": "wanderer",
+          "duration": 30
+        }
+      ]
+    },
+    {
+      "parallel": [
+        {
+          "type": "camera",
+          "mode": "follow",
+          "target": "wanderer",
+          "offset": [
+            0.8,
+            1.8,
+            2.2
+          ],
+          "duration": 90,
+          "fov": 55
+        },
+        {
+          "type": "dialogue",
+          "actor": "wanderer",
+          "lookAt": "echo",
+          "text": "Ты обещала, что Разлом закрыт навсегда.",
+          "duration": 85
+        }
+      ]
+    },
+    {
+      "parallel": [
+        {
+          "type": "camera",
+          "mode": "follow",
+          "target": "echo",
+          "offset": [
+            -0.8,
+            1.8,
+            2.2
+          ],
+          "duration": 100,
+          "fov": 55
+        },
+        {
+          "type": "dialogue",
+          "actor": "echo",
+          "lookAt": "wanderer",
+          "text": "Я обещала, что закрою его. Но не сказала, с какой стороны.",
+          "duration": 95
+        },
+        {
+          "type": "emotion",
+          "actor": "wanderer",
+          "emotion": "surprised",
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "delay": 10
+    },
+    {
+      "parallel": [
+        {
+          "type": "camera",
+          "mode": "orbit",
+          "lookAt": [
+            0.7,
+            1.2,
+            0
+          ],
+          "radius": 5,
+          "height": 2.4,
+          "startAngle": -40,
+          "sweep": 80,
+          "duration": 110,
+          "easing": "linear"
+        },
+        {
+          "sequence": [
+            {
+              "type": "action",
+              "actor": "wanderer",
+              "action": "custom",
+              "animation": "shake_head",
+              "duration": 28
+            },
+            {
+              "type": "action",
+              "actor": "echo",
+              "action": "custom",
+              "animation": "bow",
+              "duration": 40
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    {
+      "scene": "battle",
+      "conditions": [
+        {
+          "type": "flag",
+          "key": "wanderer_trusts_echo",
+          "equals": "false"
+        }
+      ]
+    },
+    {
+      "scene": "echo_intro"
+    }
+  ]
+}

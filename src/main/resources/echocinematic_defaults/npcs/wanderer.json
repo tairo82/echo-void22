@@ -1,0 +1,21 @@
+{
+  "id": "wanderer",
+  "name": "Странник",
+  "nameColor": "#22D3EE",
+  "skin": "echocinematic:textures/npc/wanderer.png",
+  "slim": false,
+  "showName": true,
+  "personality": {
+    "temperament": "calm",
+    "description": "Последний, кто помнит мир до Пустоты.",
+    "energy": 0.3,
+    "sociability": 0.4,
+    "courage": 0.8
+  },
+  "behavior": "wander",
+  "route": [],
+  "lines": [
+    "Раньше здесь был город. Потом — тишина.",
+    "Не смотри в Разлом слишком долго. Он запоминает лица."
+  ]
+}

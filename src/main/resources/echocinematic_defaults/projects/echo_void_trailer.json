@@ -1,0 +1,8 @@
+{
+  "project": "echo_void_trailer",
+  "title": "Трейлер «Эхо Пустоты»",
+  "scenes": [
+    "echo_intro",
+    "rift_awakening"
+  ]
+}

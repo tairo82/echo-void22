@@ -1,0 +1,100 @@
+{
+  "scene": "echo_intro",
+  "title": "Интро персонажа (короткая запись)",
+  "duration": 300,
+  "camera": {
+    "type": "cinematic",
+    "points": [
+      [
+        4,
+        2,
+        6
+      ],
+      [
+        0,
+        2.2,
+        5
+      ],
+      [
+        -4,
+        3,
+        6
+      ]
+    ],
+    "target": "echo",
+    "easing": "ease_in_out"
+  },
+  "actors": [
+    {
+      "id": "echo",
+      "name": "Эхо",
+      "nameColor": "#C084FC",
+      "skin": "echocinematic:textures/npc/echo.png",
+      "slim": true,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "personality": {
+        "temperament": "mysterious",
+        "energy": 0.6
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "start": 40,
+      "duration": 90,
+      "actor": "echo",
+      "text": "Я — то, что осталось от вашего голоса, когда мир замолчал."
+    },
+    {
+      "start": 150,
+      "duration": 100,
+      "actor": "echo",
+      "text": "И я помню каждого из вас.",
+      "gesture": "cast"
+    }
+  ],
+  "sounds": [
+    {
+      "start": 0,
+      "duration": 280,
+      "sound": "echocinematic:ambient.hum",
+      "volume": 0.4,
+      "fadeIn": 40,
+      "fadeOut": 40,
+      "loop": true
+    }
+  ],
+  "effects": [
+    {
+      "type": "fade",
+      "mode": "in",
+      "start": 0,
+      "duration": 25
+    },
+    {
+      "type": "letterbox",
+      "start": 0,
+      "duration": 300
+    },
+    {
+      "type": "particles",
+      "start": 20,
+      "duration": 250,
+      "particle": "minecraft:witch",
+      "shape": "ring",
+      "actor": "echo",
+      "size": 1.2,
+      "count": 2
+    },
+    {
+      "type": "fade",
+      "mode": "out",
+      "start": 275,
+      "duration": 25
+    }
+  ]
+}

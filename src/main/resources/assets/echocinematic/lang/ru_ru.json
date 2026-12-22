@@ -1,0 +1,9 @@
+{
+  "key.categories.echocinematic": "Echo Cinematic Engine",
+  "key.echocinematic.director": "Открыть Cinematic Director",
+  "key.echocinematic.skip": "Пропустить сцену",
+  "key.echocinematic.point": "Поставить точку (свободная камера)",
+  "entity.echocinematic.npc": "NPC",
+  "echocinematic.skip": "%s — пропустить",
+  "echocinematic.freecam": "%s — поставить точку (%s) · WASD — полёт · Q/E — наклон · Z/X — зум · Esc — готово"
+}
