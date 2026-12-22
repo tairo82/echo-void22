@@ -46,7 +46,7 @@
    "pos": [
     3,
     212,
-    5
+    2.6
    ],
    "yaw": 90
   },
@@ -80,9 +80,9 @@
    "skin": "echocinematic:textures/npc/villager_e.png",
    "slim": true,
    "pos": [
-    1.5,
+    4.2,
     212,
-    9.5
+    6.6
    ],
    "yaw": 160
   },
@@ -104,11 +104,11 @@
    "skin": "echocinematic:textures/npc/villager_b.png",
    "slim": true,
    "pos": [
-    0.7,
+    2.2,
     212,
-    7.6
+    8.2
    ],
-   "yaw": -110,
+   "yaw": -120,
    "scale": 0.68
   },
   {
@@ -2907,7 +2907,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 536,
+   "duration": 482,
    "params": {
     "shape": "model",
     "model": "echocinematic:s1_valley",
@@ -2920,6 +2920,21 @@
   },
   {
    "id": "mirage_5",
+   "type": "mirage",
+   "start": 447,
+   "duration": 90,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:s1_valley_broken",
+    "at": [
+     0,
+     212,
+     85
+    ]
+   }
+  },
+  {
+   "id": "mirage_6",
    "type": "mirage",
    "start": 130,
    "duration": 316,
@@ -2934,7 +2949,7 @@
    }
   },
   {
-   "id": "mirage_6",
+   "id": "mirage_7",
    "type": "mirage",
    "start": 538,
    "duration": 862,
@@ -2949,7 +2964,7 @@
    }
   },
   {
-   "id": "mirage_7",
+   "id": "mirage_8",
    "type": "mirage",
    "start": 560,
    "duration": 406,
@@ -2964,7 +2979,7 @@
    }
   },
   {
-   "id": "mirage_8",
+   "id": "mirage_9",
    "type": "mirage",
    "start": 972,
    "duration": 160,
@@ -2979,7 +2994,7 @@
    }
   },
   {
-   "id": "fade_9",
+   "id": "fade_10",
    "type": "fade",
    "start": 0,
    "duration": 18,
@@ -2988,7 +3003,7 @@
    }
   },
   {
-   "id": "fade_10",
+   "id": "fade_11",
    "type": "fade",
    "start": 18,
    "duration": 24,
@@ -2997,7 +3012,7 @@
    }
   },
   {
-   "id": "time_11",
+   "id": "time_12",
    "type": "time",
    "start": 0,
    "duration": 150,
@@ -3007,7 +3022,7 @@
    }
   },
   {
-   "id": "fog_12",
+   "id": "fog_13",
    "type": "fog",
    "start": 0,
    "duration": 150,
@@ -3020,7 +3035,7 @@
    }
   },
   {
-   "id": "camera_13",
+   "id": "camera_14",
    "type": "camera",
    "start": 0,
    "duration": 80,
@@ -3049,7 +3064,7 @@
    }
   },
   {
-   "id": "camera_14",
+   "id": "camera_15",
    "type": "camera",
    "start": 80,
    "duration": 70,
@@ -3077,7 +3092,7 @@
    }
   },
   {
-   "id": "color_grade_15",
+   "id": "color_grade_16",
    "type": "color_grade",
    "start": 0,
    "duration": 150,
@@ -3090,7 +3105,7 @@
    }
   },
   {
-   "id": "vignette_16",
+   "id": "vignette_17",
    "type": "vignette",
    "start": 0,
    "duration": 1220,
@@ -3101,7 +3116,7 @@
    }
   },
   {
-   "id": "action_17",
+   "id": "action_18",
    "type": "action",
    "start": 0,
    "duration": 80,
@@ -3116,7 +3131,7 @@
    }
   },
   {
-   "id": "action_18",
+   "id": "action_19",
    "type": "action",
    "start": 6,
    "duration": 64,
@@ -3127,7 +3142,7 @@
    }
   },
   {
-   "id": "action_19",
+   "id": "action_20",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3138,7 +3153,7 @@
    }
   },
   {
-   "id": "action_20",
+   "id": "action_21",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3153,7 +3168,7 @@
    }
   },
   {
-   "id": "action_21",
+   "id": "action_22",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3170,7 +3185,7 @@
    }
   },
   {
-   "id": "action_22",
+   "id": "action_23",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3181,13 +3196,13 @@
      [
       -7,
       212,
-      6
+      2.6
      ]
     ]
    }
   },
   {
-   "id": "action_23",
+   "id": "action_24",
    "type": "action",
    "start": 0,
    "duration": 150,
@@ -3202,7 +3217,7 @@
    }
   },
   {
-   "id": "action_24",
+   "id": "action_25",
    "type": "action",
    "start": 20,
    "duration": 90,
@@ -3212,15 +3227,15 @@
    }
   },
   {
-   "id": "title_25",
+   "id": "title_26",
    "type": "title",
    "start": 28,
    "duration": 50,
    "params": {
     "text": "Долина. Последнее утро.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -3228,15 +3243,15 @@
    }
   },
   {
-   "id": "title_26",
+   "id": "title_27",
    "type": "title",
    "start": 88,
    "duration": 60,
    "params": {
     "text": "Праздник змеев перенесли на воскресенье.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -3244,7 +3259,7 @@
    }
   },
   {
-   "id": "time_27",
+   "id": "time_28",
    "type": "time",
    "start": 150,
    "duration": 112,
@@ -3254,7 +3269,7 @@
    }
   },
   {
-   "id": "fog_28",
+   "id": "fog_29",
    "type": "fog",
    "start": 150,
    "duration": 112,
@@ -3267,7 +3282,7 @@
    }
   },
   {
-   "id": "camera_29",
+   "id": "camera_30",
    "type": "camera",
    "start": 150,
    "duration": 112,
@@ -3307,7 +3322,7 @@
    }
   },
   {
-   "id": "light_30",
+   "id": "light_31",
    "type": "light",
    "start": 150,
    "duration": 112,
@@ -3321,7 +3336,7 @@
    }
   },
   {
-   "id": "glow_31",
+   "id": "glow_32",
    "type": "glow",
    "start": 150,
    "duration": 112,
@@ -3337,7 +3352,7 @@
    }
   },
   {
-   "id": "glow_32",
+   "id": "glow_33",
    "type": "glow",
    "start": 226,
    "duration": 36,
@@ -3353,7 +3368,7 @@
    }
   },
   {
-   "id": "particles_33",
+   "id": "particles_34",
    "type": "particles",
    "start": 150,
    "duration": 112,
@@ -3373,7 +3388,7 @@
    }
   },
   {
-   "id": "title_34",
+   "id": "title_35",
    "type": "title",
    "start": 160,
    "duration": 56,
@@ -3390,7 +3405,7 @@
    }
   },
   {
-   "id": "title_35",
+   "id": "title_36",
    "type": "title",
    "start": 229,
    "duration": 32,
@@ -3406,7 +3421,7 @@
    }
   },
   {
-   "id": "shake_36",
+   "id": "shake_37",
    "type": "shake",
    "start": 228,
    "duration": 34,
@@ -3417,7 +3432,7 @@
    }
   },
   {
-   "id": "distort_37",
+   "id": "distort_38",
    "type": "distort",
    "start": 228,
    "duration": 34,
@@ -3429,7 +3444,7 @@
    }
   },
   {
-   "id": "time_38",
+   "id": "time_39",
    "type": "time",
    "start": 262,
    "duration": 158,
@@ -3439,7 +3454,7 @@
    }
   },
   {
-   "id": "action_39",
+   "id": "action_40",
    "type": "action",
    "start": 250,
    "duration": 1,
@@ -3457,7 +3472,7 @@
    }
   },
   {
-   "id": "action_40",
+   "id": "action_41",
    "type": "action",
    "start": 256,
    "duration": 164,
@@ -3468,7 +3483,7 @@
    }
   },
   {
-   "id": "action_41",
+   "id": "action_42",
    "type": "action",
    "start": 256,
    "duration": 164,
@@ -3479,7 +3494,7 @@
    }
   },
   {
-   "id": "camera_42",
+   "id": "camera_43",
    "type": "camera",
    "start": 262,
    "duration": 68,
@@ -3509,7 +3524,7 @@
    }
   },
   {
-   "id": "camera_43",
+   "id": "camera_44",
    "type": "camera",
    "start": 330,
    "duration": 90,
@@ -3538,7 +3553,7 @@
    }
   },
   {
-   "id": "light_44",
+   "id": "light_45",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3547,20 +3562,6 @@
      -10,
      216,
      84
-    ],
-    "level": 15
-   }
-  },
-  {
-   "id": "light_45",
-   "type": "light",
-   "start": 250,
-   "duration": 170,
-   "params": {
-    "at": [
-     -10,
-     217,
-     89
     ],
     "level": 15
    }
@@ -3573,8 +3574,8 @@
    "params": {
     "at": [
      -10,
-     220,
-     94
+     217,
+     89
     ],
     "level": 15
    }
@@ -3587,6 +3588,20 @@
    "params": {
     "at": [
      -10,
+     220,
+     94
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_48",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     -10,
      222,
      99
     ],
@@ -3594,7 +3609,7 @@
    }
   },
   {
-   "id": "light_48",
+   "id": "light_49",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3608,7 +3623,7 @@
    }
   },
   {
-   "id": "light_49",
+   "id": "light_50",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3617,20 +3632,6 @@
      -3,
      216,
      84
-    ],
-    "level": 15
-   }
-  },
-  {
-   "id": "light_50",
-   "type": "light",
-   "start": 250,
-   "duration": 170,
-   "params": {
-    "at": [
-     -3,
-     217,
-     89
     ],
     "level": 15
    }
@@ -3643,8 +3644,8 @@
    "params": {
     "at": [
      -3,
-     220,
-     94
+     217,
+     89
     ],
     "level": 15
    }
@@ -3657,6 +3658,20 @@
    "params": {
     "at": [
      -3,
+     220,
+     94
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_53",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     -3,
      222,
      99
     ],
@@ -3664,7 +3679,7 @@
    }
   },
   {
-   "id": "light_53",
+   "id": "light_54",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3678,7 +3693,7 @@
    }
   },
   {
-   "id": "light_54",
+   "id": "light_55",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3687,20 +3702,6 @@
      4,
      216,
      84
-    ],
-    "level": 15
-   }
-  },
-  {
-   "id": "light_55",
-   "type": "light",
-   "start": 250,
-   "duration": 170,
-   "params": {
-    "at": [
-     4,
-     217,
-     89
     ],
     "level": 15
    }
@@ -3713,6 +3714,20 @@
    "params": {
     "at": [
      4,
+     217,
+     89
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_57",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     4,
      220,
      94
     ],
@@ -3720,7 +3735,7 @@
    }
   },
   {
-   "id": "light_57",
+   "id": "light_58",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3734,7 +3749,7 @@
    }
   },
   {
-   "id": "light_58",
+   "id": "light_59",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3748,7 +3763,7 @@
    }
   },
   {
-   "id": "light_59",
+   "id": "light_60",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3762,7 +3777,7 @@
    }
   },
   {
-   "id": "light_60",
+   "id": "light_61",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3776,7 +3791,7 @@
    }
   },
   {
-   "id": "light_61",
+   "id": "light_62",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3790,7 +3805,7 @@
    }
   },
   {
-   "id": "light_62",
+   "id": "light_63",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3804,7 +3819,7 @@
    }
   },
   {
-   "id": "light_63",
+   "id": "light_64",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3818,7 +3833,7 @@
    }
   },
   {
-   "id": "light_64",
+   "id": "light_65",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3832,7 +3847,7 @@
    }
   },
   {
-   "id": "light_65",
+   "id": "light_66",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3846,7 +3861,7 @@
    }
   },
   {
-   "id": "light_66",
+   "id": "light_67",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3860,7 +3875,7 @@
    }
   },
   {
-   "id": "light_67",
+   "id": "light_68",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3874,7 +3889,7 @@
    }
   },
   {
-   "id": "light_68",
+   "id": "light_69",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3888,7 +3903,7 @@
    }
   },
   {
-   "id": "light_69",
+   "id": "light_70",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3902,7 +3917,7 @@
    }
   },
   {
-   "id": "light_70",
+   "id": "light_71",
    "type": "light",
    "start": 250,
    "duration": 170,
@@ -3916,7 +3931,7 @@
    }
   },
   {
-   "id": "glow_71",
+   "id": "glow_72",
    "type": "glow",
    "start": 262,
    "duration": 158,
@@ -3932,7 +3947,7 @@
    }
   },
   {
-   "id": "particles_72",
+   "id": "particles_73",
    "type": "particles",
    "start": 262,
    "duration": 158,
@@ -3951,7 +3966,7 @@
    }
   },
   {
-   "id": "exposure_73",
+   "id": "exposure_74",
    "type": "exposure",
    "start": 262,
    "duration": 158,
@@ -3963,15 +3978,15 @@
    }
   },
   {
-   "id": "title_74",
+   "id": "title_75",
    "type": "title",
    "start": 272,
    "duration": 54,
    "params": {
     "text": "Ноа. Одиннадцать лет. Первый голос.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -3979,15 +3994,15 @@
    }
   },
   {
-   "id": "title_75",
+   "id": "title_76",
    "type": "title",
    "start": 342,
    "duration": 74,
    "params": {
     "text": "Двести человек сделали один вдох.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -3995,7 +4010,7 @@
    }
   },
   {
-   "id": "fade_76",
+   "id": "fade_77",
    "type": "fade",
    "start": 420,
    "duration": 25,
@@ -4004,7 +4019,7 @@
    }
   },
   {
-   "id": "title_77",
+   "id": "title_78",
    "type": "title",
    "start": 421,
    "duration": 24,
@@ -4020,7 +4035,7 @@
    }
   },
   {
-   "id": "action_78",
+   "id": "action_79",
    "type": "action",
    "start": 430,
    "duration": 1,
@@ -4030,7 +4045,7 @@
    }
   },
   {
-   "id": "action_79",
+   "id": "action_80",
    "type": "action",
    "start": 430,
    "duration": 1,
@@ -4040,7 +4055,7 @@
    }
   },
   {
-   "id": "time_80",
+   "id": "time_81",
    "type": "time",
    "start": 445,
    "duration": 93,
@@ -4050,7 +4065,7 @@
    }
   },
   {
-   "id": "fog_81",
+   "id": "fog_82",
    "type": "fog",
    "start": 445,
    "duration": 93,
@@ -4063,19 +4078,19 @@
    }
   },
   {
-   "id": "exposure_82",
+   "id": "exposure_83",
    "type": "exposure",
    "start": 445,
    "duration": 93,
    "params": {
-    "brightness": 1.45,
-    "tint": "#E6DCFF",
+    "brightness": 1.65,
+    "tint": "#EDE4FF",
     "fadeIn": 0,
     "fadeOut": 0
    }
   },
   {
-   "id": "flash_83",
+   "id": "flash_84",
    "type": "flash",
    "start": 445,
    "duration": 16,
@@ -4085,10 +4100,10 @@
    }
   },
   {
-   "id": "camera_84",
+   "id": "camera_85",
    "type": "camera",
    "start": 445,
-   "duration": 45,
+   "duration": 37,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -4115,40 +4130,195 @@
    }
   },
   {
-   "id": "camera_85",
+   "id": "camera_86",
    "type": "camera",
-   "start": 490,
-   "duration": 48,
+   "start": 482,
+   "duration": 56,
    "params": {
     "mode": "cinematic",
     "points": [
      [
-      26,
-      232,
-      14
+      30,
+      221,
+      111
      ],
      [
-      33,
-      241,
-      19
+      38,
+      231,
+      117
      ]
     ],
-    "fov": 62,
-    "easing": "linear",
-    "shake": 1.4,
+    "fov": 66,
+    "easing": "ease_out",
+    "shake": 1.5,
     "lookAt": [
-     -10,
+     -6,
      217,
-     -4
+     83
     ],
-    "fovTo": 72
+    "fovTo": 74
    }
   },
   {
-   "id": "rift_86",
+   "id": "rift_87",
+   "type": "rift",
+   "start": 482,
+   "duration": 56,
+   "params": {
+    "at": [
+     -14,
+     190,
+     81
+    ],
+    "height": 70,
+    "width": 15,
+    "color": "#8B5CF6",
+    "core": "#22D3EE",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "glow_88",
+   "type": "glow",
+   "start": 482,
+   "duration": 56,
+   "params": {
+    "at": [
+     -14,
+     222,
+     81
+    ],
+    "size": 40,
+    "color": "#8B5CF6",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "wave_89",
+   "type": "wave",
+   "start": 484,
+   "duration": 46,
+   "params": {
+    "at": [
+     -14,
+     214,
+     81
+    ],
+    "radius": 70,
+    "height": 6,
+    "color": "#22D3EE"
+   }
+  },
+  {
+   "id": "particles_90",
+   "type": "particles",
+   "start": 482,
+   "duration": 56,
+   "params": {
+    "particle": "minecraft:reverse_portal",
+    "shape": "column",
+    "at": [
+     -14,
+     202,
+     81
+    ],
+    "size": 9,
+    "height": 50,
+    "count": 18,
+    "speed": 0.1
+   }
+  },
+  {
+   "id": "smoke_91",
+   "type": "smoke",
+   "start": 484,
+   "duration": 51,
+   "params": {
+    "at": [
+     -14,
+     206,
+     81
+    ],
+    "size": 16,
+    "count": 2,
+    "rise": 0.1
+   }
+  },
+  {
+   "id": "light_92",
+   "type": "light",
+   "start": 480,
+   "duration": 58,
+   "params": {
+    "at": [
+     8,
+     226,
+     90
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_93",
+   "type": "light",
+   "start": 480,
+   "duration": 58,
+   "params": {
+    "at": [
+     -20,
+     232,
+     100
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_94",
+   "type": "light",
+   "start": 480,
+   "duration": 58,
+   "params": {
+    "at": [
+     18,
+     224,
+     70
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_95",
+   "type": "light",
+   "start": 480,
+   "duration": 58,
+   "params": {
+    "at": [
+     -4,
+     230,
+     62
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_96",
+   "type": "light",
+   "start": 480,
+   "duration": 58,
+   "params": {
+    "at": [
+     24,
+     226,
+     98
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "rift_97",
    "type": "rift",
    "start": 445,
-   "duration": 93,
+   "duration": 38,
    "params": {
     "at": [
      -14,
@@ -4163,7 +4333,7 @@
    }
   },
   {
-   "id": "wave_87",
+   "id": "wave_98",
    "type": "wave",
    "start": 446,
    "duration": 34,
@@ -4179,26 +4349,10 @@
    }
   },
   {
-   "id": "wave_88",
-   "type": "wave",
-   "start": 490,
-   "duration": 38,
-   "params": {
-    "at": [
-     -14,
-     212.6,
-     -4
-    ],
-    "radius": 60,
-    "height": 5,
-    "color": "#A78BFA"
-   }
-  },
-  {
-   "id": "glow_89",
+   "id": "glow_99",
    "type": "glow",
    "start": 445,
-   "duration": 93,
+   "duration": 38,
    "params": {
     "at": [
      -14,
@@ -4211,7 +4365,7 @@
    }
   },
   {
-   "id": "distort_90",
+   "id": "distort_100",
    "type": "distort",
    "start": 445,
    "duration": 93,
@@ -4224,7 +4378,7 @@
    }
   },
   {
-   "id": "light_91",
+   "id": "light_101",
    "type": "light",
    "start": 445,
    "duration": 93,
@@ -4238,7 +4392,7 @@
    }
   },
   {
-   "id": "light_92",
+   "id": "light_102",
    "type": "light",
    "start": 445,
    "duration": 93,
@@ -4252,7 +4406,7 @@
    }
   },
   {
-   "id": "light_93",
+   "id": "light_103",
    "type": "light",
    "start": 445,
    "duration": 93,
@@ -4266,10 +4420,10 @@
    }
   },
   {
-   "id": "smoke_94",
+   "id": "smoke_104",
    "type": "smoke",
    "start": 446,
-   "duration": 84,
+   "duration": 34,
    "params": {
     "at": [
      -14,
@@ -4282,10 +4436,10 @@
    }
   },
   {
-   "id": "particles_95",
+   "id": "particles_105",
    "type": "particles",
    "start": 445,
-   "duration": 93,
+   "duration": 37,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "column",
@@ -4301,7 +4455,7 @@
    }
   },
   {
-   "id": "action_96",
+   "id": "action_106",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4318,7 +4472,7 @@
    }
   },
   {
-   "id": "action_97",
+   "id": "action_107",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4335,7 +4489,7 @@
    }
   },
   {
-   "id": "action_98",
+   "id": "action_108",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4352,7 +4506,7 @@
    }
   },
   {
-   "id": "action_99",
+   "id": "action_109",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4369,7 +4523,7 @@
    }
   },
   {
-   "id": "action_100",
+   "id": "action_110",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4386,7 +4540,7 @@
    }
   },
   {
-   "id": "action_101",
+   "id": "action_111",
    "type": "action",
    "start": 447,
    "duration": 91,
@@ -4397,7 +4551,7 @@
    }
   },
   {
-   "id": "action_102",
+   "id": "action_112",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4414,7 +4568,7 @@
    }
   },
   {
-   "id": "action_103",
+   "id": "action_113",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4431,7 +4585,7 @@
    }
   },
   {
-   "id": "action_104",
+   "id": "action_114",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4448,7 +4602,7 @@
    }
   },
   {
-   "id": "action_105",
+   "id": "action_115",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4465,7 +4619,7 @@
    }
   },
   {
-   "id": "action_106",
+   "id": "action_116",
    "type": "action",
    "start": 440,
    "duration": 1,
@@ -4482,7 +4636,7 @@
    }
   },
   {
-   "id": "action_107",
+   "id": "action_117",
    "type": "action",
    "start": 447,
    "duration": 73,
@@ -4499,9 +4653,9 @@
    }
   },
   {
-   "id": "flash_108",
+   "id": "flash_118",
    "type": "flash",
-   "start": 486,
+   "start": 480,
    "duration": 14,
    "params": {
     "color": "#FFFFFF",
@@ -4509,7 +4663,7 @@
    }
   },
   {
-   "id": "fade_109",
+   "id": "fade_119",
    "type": "fade",
    "start": 524,
    "duration": 12,
@@ -4518,14 +4672,14 @@
    }
   },
   {
-   "id": "title_110",
+   "id": "title_120",
    "type": "title",
    "start": 541,
    "duration": 33,
    "params": {
     "text": "Воскресенья не было.",
     "subtitle": "",
-    "scale": 2,
+    "scale": 2.2,
     "y": 0.5,
     "style": "fade",
     "color": "#F4F0FF",
@@ -4534,9 +4688,9 @@
    }
   },
   {
-   "id": "action_111",
+   "id": "action_121",
    "type": "action",
-   "start": 536,
+   "start": 481,
    "duration": 1,
    "params": {
     "actor": "v_*",
@@ -4544,7 +4698,7 @@
    }
   },
   {
-   "id": "fade_112",
+   "id": "fade_122",
    "type": "fade",
    "start": 575,
    "duration": 17,
@@ -4553,7 +4707,7 @@
    }
   },
   {
-   "id": "time_113",
+   "id": "time_123",
    "type": "time",
    "start": 575,
    "duration": 391,
@@ -4563,7 +4717,7 @@
    }
   },
   {
-   "id": "fog_114",
+   "id": "fog_124",
    "type": "fog",
    "start": 575,
    "duration": 210,
@@ -4576,7 +4730,7 @@
    }
   },
   {
-   "id": "color_grade_115",
+   "id": "color_grade_125",
    "type": "color_grade",
    "start": 575,
    "duration": 210,
@@ -4589,7 +4743,7 @@
    }
   },
   {
-   "id": "camera_116",
+   "id": "camera_126",
    "type": "camera",
    "start": 575,
    "duration": 115,
@@ -4623,7 +4777,7 @@
    }
   },
   {
-   "id": "camera_117",
+   "id": "camera_127",
    "type": "camera",
    "start": 690,
    "duration": 95,
@@ -4656,15 +4810,15 @@
    }
   },
   {
-   "id": "title_118",
+   "id": "title_128",
    "type": "title",
    "start": 604,
    "duration": 80,
    "params": {
     "text": "Но всё, что пело, осталось в небе.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -4672,7 +4826,7 @@
    }
   },
   {
-   "id": "exposure_119",
+   "id": "exposure_129",
    "type": "exposure",
    "start": 575,
    "duration": 210,
@@ -4683,7 +4837,7 @@
    }
   },
   {
-   "id": "light_120",
+   "id": "light_130",
    "type": "light",
    "start": 575,
    "duration": 645,
@@ -4697,7 +4851,7 @@
    }
   },
   {
-   "id": "action_121",
+   "id": "action_131",
    "type": "action",
    "start": 560,
    "duration": 1,
@@ -4715,7 +4869,7 @@
    }
   },
   {
-   "id": "action_122",
+   "id": "action_132",
    "type": "action",
    "start": 560,
    "duration": 1,
@@ -4733,7 +4887,7 @@
    }
   },
   {
-   "id": "action_123",
+   "id": "action_133",
    "type": "action",
    "start": 560,
    "duration": 1,
@@ -4751,112 +4905,12 @@
    }
   },
   {
-   "id": "action_124",
-   "type": "action",
-   "start": 772,
-   "duration": 1,
-   "params": {
-    "actor": "thorn",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_125",
-   "type": "action",
-   "start": 966,
-   "duration": 1,
-   "params": {
-    "actor": "thorn",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "action_126",
-   "type": "action",
-   "start": 772,
-   "duration": 1,
-   "params": {
-    "actor": "mira",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_127",
-   "type": "action",
-   "start": 966,
-   "duration": 1,
-   "params": {
-    "actor": "mira",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "action_128",
-   "type": "action",
-   "start": 772,
-   "duration": 1,
-   "params": {
-    "actor": "grom",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_129",
-   "type": "action",
-   "start": 966,
-   "duration": 1,
-   "params": {
-    "actor": "grom",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "action_130",
-   "type": "action",
-   "start": 772,
-   "duration": 1,
-   "params": {
-    "actor": "casimir",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_131",
-   "type": "action",
-   "start": 966,
-   "duration": 1,
-   "params": {
-    "actor": "casimir",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "action_132",
-   "type": "action",
-   "start": 772,
-   "duration": 1,
-   "params": {
-    "actor": "whisper",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_133",
-   "type": "action",
-   "start": 966,
-   "duration": 1,
-   "params": {
-    "actor": "whisper",
-    "action": "vanish"
-   }
-  },
-  {
    "id": "action_134",
    "type": "action",
    "start": 772,
    "duration": 1,
    "params": {
-    "actor": "lev",
+    "actor": "thorn",
     "action": "appear"
    }
   },
@@ -4866,12 +4920,112 @@
    "start": 966,
    "duration": 1,
    "params": {
-    "actor": "lev",
+    "actor": "thorn",
     "action": "vanish"
    }
   },
   {
    "id": "action_136",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "mira",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_137",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "mira",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_138",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "grom",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_139",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "grom",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_140",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "casimir",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_141",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "casimir",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_142",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "whisper",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_143",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "whisper",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_144",
+   "type": "action",
+   "start": 772,
+   "duration": 1,
+   "params": {
+    "actor": "lev",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_145",
+   "type": "action",
+   "start": 966,
+   "duration": 1,
+   "params": {
+    "actor": "lev",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_146",
    "type": "action",
    "start": 962,
    "duration": 1,
@@ -4881,7 +5035,7 @@
    }
   },
   {
-   "id": "camera_137",
+   "id": "camera_147",
    "type": "camera",
    "start": 785,
    "duration": 30,
@@ -4911,15 +5065,15 @@
    }
   },
   {
-   "id": "title_138",
+   "id": "title_148",
    "type": "title",
    "start": 787,
    "duration": 28,
    "params": {
     "text": "Елена Торн",
     "subtitle": "вирусолог",
-    "scale": 2,
-    "y": 0.77,
+    "scale": 1.5,
+    "y": 0.908,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4927,7 +5081,7 @@
    }
   },
   {
-   "id": "flash_139",
+   "id": "flash_149",
    "type": "flash",
    "start": 785,
    "duration": 6,
@@ -4937,7 +5091,7 @@
    }
   },
   {
-   "id": "light_140",
+   "id": "light_150",
    "type": "light",
    "start": 779,
    "duration": 37,
@@ -4951,7 +5105,7 @@
    }
   },
   {
-   "id": "camera_141",
+   "id": "camera_151",
    "type": "camera",
    "start": 815,
    "duration": 30,
@@ -4981,15 +5135,15 @@
    }
   },
   {
-   "id": "title_142",
+   "id": "title_152",
    "type": "title",
    "start": 817,
    "duration": 28,
    "params": {
     "text": "Мира Сокол",
     "subtitle": "та, что выжила",
-    "scale": 2,
-    "y": 0.77,
+    "scale": 1.5,
+    "y": 0.908,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -4997,7 +5151,7 @@
    }
   },
   {
-   "id": "flash_143",
+   "id": "flash_153",
    "type": "flash",
    "start": 815,
    "duration": 6,
@@ -5007,7 +5161,7 @@
    }
   },
   {
-   "id": "light_144",
+   "id": "light_154",
    "type": "light",
    "start": 809,
    "duration": 37,
@@ -5021,7 +5175,7 @@
    }
   },
   {
-   "id": "camera_145",
+   "id": "camera_155",
    "type": "camera",
    "start": 845,
    "duration": 30,
@@ -5051,15 +5205,15 @@
    }
   },
   {
-   "id": "title_146",
+   "id": "title_156",
    "type": "title",
    "start": 847,
    "duration": 28,
    "params": {
     "text": "Виктор Гром",
     "subtitle": "начальник охраны",
-    "scale": 2,
-    "y": 0.77,
+    "scale": 1.5,
+    "y": 0.908,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -5067,7 +5221,7 @@
    }
   },
   {
-   "id": "flash_147",
+   "id": "flash_157",
    "type": "flash",
    "start": 845,
    "duration": 6,
@@ -5077,7 +5231,7 @@
    }
   },
   {
-   "id": "light_148",
+   "id": "light_158",
    "type": "light",
    "start": 839,
    "duration": 37,
@@ -5091,7 +5245,7 @@
    }
   },
   {
-   "id": "camera_149",
+   "id": "camera_159",
    "type": "camera",
    "start": 875,
    "duration": 30,
@@ -5121,15 +5275,15 @@
    }
   },
   {
-   "id": "title_150",
+   "id": "title_160",
    "type": "title",
    "start": 877,
    "duration": 28,
    "params": {
     "text": "Казимир «Ржавый»",
     "subtitle": "сборщик",
-    "scale": 2,
-    "y": 0.77,
+    "scale": 1.5,
+    "y": 0.908,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -5137,7 +5291,7 @@
    }
   },
   {
-   "id": "flash_151",
+   "id": "flash_161",
    "type": "flash",
    "start": 875,
    "duration": 6,
@@ -5147,7 +5301,7 @@
    }
   },
   {
-   "id": "light_152",
+   "id": "light_162",
    "type": "light",
    "start": 869,
    "duration": 37,
@@ -5161,7 +5315,7 @@
    }
   },
   {
-   "id": "camera_153",
+   "id": "camera_163",
    "type": "camera",
    "start": 905,
    "duration": 30,
@@ -5191,15 +5345,15 @@
    }
   },
   {
-   "id": "title_154",
+   "id": "title_164",
    "type": "title",
    "start": 907,
    "duration": 28,
    "params": {
     "text": "Шёпот",
     "subtitle": "тот, кто вернулся",
-    "scale": 2,
-    "y": 0.77,
+    "scale": 1.5,
+    "y": 0.908,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -5207,7 +5361,7 @@
    }
   },
   {
-   "id": "flash_155",
+   "id": "flash_165",
    "type": "flash",
    "start": 905,
    "duration": 6,
@@ -5217,7 +5371,7 @@
    }
   },
   {
-   "id": "light_156",
+   "id": "light_166",
    "type": "light",
    "start": 899,
    "duration": 37,
@@ -5231,7 +5385,7 @@
    }
   },
   {
-   "id": "camera_157",
+   "id": "camera_167",
    "type": "camera",
    "start": 935,
    "duration": 30,
@@ -5261,15 +5415,15 @@
    }
   },
   {
-   "id": "title_158",
+   "id": "title_168",
    "type": "title",
    "start": 937,
    "duration": 28,
    "params": {
     "text": "Лев Орлов",
     "subtitle": "медик",
-    "scale": 2,
-    "y": 0.77,
+    "scale": 1.5,
+    "y": 0.908,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 3,
@@ -5277,7 +5431,7 @@
    }
   },
   {
-   "id": "flash_159",
+   "id": "flash_169",
    "type": "flash",
    "start": 935,
    "duration": 6,
@@ -5287,7 +5441,7 @@
    }
   },
   {
-   "id": "light_160",
+   "id": "light_170",
    "type": "light",
    "start": 929,
    "duration": 37,
@@ -5301,7 +5455,7 @@
    }
   },
   {
-   "id": "action_161",
+   "id": "action_171",
    "type": "action",
    "start": 785,
    "duration": 35,
@@ -5312,7 +5466,7 @@
    }
   },
   {
-   "id": "action_162",
+   "id": "action_172",
    "type": "action",
    "start": 810,
    "duration": 40,
@@ -5327,7 +5481,7 @@
    }
   },
   {
-   "id": "action_163",
+   "id": "action_173",
    "type": "action",
    "start": 843,
    "duration": 37,
@@ -5338,7 +5492,7 @@
    }
   },
   {
-   "id": "action_164",
+   "id": "action_174",
    "type": "action",
    "start": 872,
    "duration": 38,
@@ -5349,7 +5503,7 @@
    }
   },
   {
-   "id": "action_165",
+   "id": "action_175",
    "type": "action",
    "start": 900,
    "duration": 35,
@@ -5364,7 +5518,7 @@
    }
   },
   {
-   "id": "action_166",
+   "id": "action_176",
    "type": "action",
    "start": 932,
    "duration": 38,
@@ -5375,7 +5529,7 @@
    }
   },
   {
-   "id": "glow_167",
+   "id": "glow_177",
    "type": "glow",
    "start": 905,
    "duration": 30,
@@ -5391,7 +5545,7 @@
    }
   },
   {
-   "id": "color_grade_168",
+   "id": "color_grade_178",
    "type": "color_grade",
    "start": 785,
    "duration": 181,
@@ -5404,7 +5558,7 @@
    }
   },
   {
-   "id": "time_169",
+   "id": "time_179",
    "type": "time",
    "start": 966,
    "duration": 90,
@@ -5414,7 +5568,7 @@
    }
   },
   {
-   "id": "fog_170",
+   "id": "fog_180",
    "type": "fog",
    "start": 965,
    "duration": 90,
@@ -5427,7 +5581,7 @@
    }
   },
   {
-   "id": "action_171",
+   "id": "action_181",
    "type": "action",
    "start": 955,
    "duration": 1,
@@ -5437,7 +5591,7 @@
    }
   },
   {
-   "id": "action_172",
+   "id": "action_182",
    "type": "action",
    "start": 955,
    "duration": 1,
@@ -5447,7 +5601,7 @@
    }
   },
   {
-   "id": "rift_173",
+   "id": "rift_183",
    "type": "rift",
    "start": 960,
    "duration": 95,
@@ -5465,7 +5619,7 @@
    }
   },
   {
-   "id": "flash_174",
+   "id": "flash_184",
    "type": "flash",
    "start": 965,
    "duration": 8,
@@ -5475,7 +5629,21 @@
    }
   },
   {
-   "id": "light_175",
+   "id": "light_185",
+   "type": "light",
+   "start": 955,
+   "duration": 100,
+   "params": {
+    "at": [
+     -1.5,
+     214,
+     3.5
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_186",
    "type": "light",
    "start": 955,
    "duration": 100,
@@ -5489,7 +5657,7 @@
    }
   },
   {
-   "id": "light_176",
+   "id": "light_187",
    "type": "light",
    "start": 955,
    "duration": 100,
@@ -5503,7 +5671,7 @@
    }
   },
   {
-   "id": "light_177",
+   "id": "light_188",
    "type": "light",
    "start": 955,
    "duration": 100,
@@ -5517,7 +5685,7 @@
    }
   },
   {
-   "id": "distort_178",
+   "id": "distort_189",
    "type": "distort",
    "start": 965,
    "duration": 90,
@@ -5530,7 +5698,7 @@
    }
   },
   {
-   "id": "particles_179",
+   "id": "particles_190",
    "type": "particles",
    "start": 965,
    "duration": 90,
@@ -5549,7 +5717,7 @@
    }
   },
   {
-   "id": "camera_180",
+   "id": "camera_191",
    "type": "camera",
    "start": 965,
    "duration": 45,
@@ -5578,7 +5746,7 @@
    }
   },
   {
-   "id": "camera_181",
+   "id": "camera_192",
    "type": "camera",
    "start": 1010,
    "duration": 45,
@@ -5608,7 +5776,7 @@
    }
   },
   {
-   "id": "action_182",
+   "id": "action_193",
    "type": "action",
    "start": 962,
    "duration": 23,
@@ -5619,7 +5787,7 @@
    }
   },
   {
-   "id": "action_183",
+   "id": "action_194",
    "type": "action",
    "start": 985,
    "duration": 15,
@@ -5636,7 +5804,7 @@
    }
   },
   {
-   "id": "action_184",
+   "id": "action_195",
    "type": "action",
    "start": 1000,
    "duration": 55,
@@ -5647,7 +5815,7 @@
    }
   },
   {
-   "id": "action_185",
+   "id": "action_196",
    "type": "action",
    "start": 968,
    "duration": 32,
@@ -5665,7 +5833,7 @@
    }
   },
   {
-   "id": "action_186",
+   "id": "action_197",
    "type": "action",
    "start": 1002,
    "duration": 53,
@@ -5676,7 +5844,7 @@
    }
   },
   {
-   "id": "action_187",
+   "id": "action_198",
    "type": "action",
    "start": 968,
    "duration": 32,
@@ -5694,7 +5862,7 @@
    }
   },
   {
-   "id": "action_188",
+   "id": "action_199",
    "type": "action",
    "start": 1002,
    "duration": 53,
@@ -5705,7 +5873,7 @@
    }
   },
   {
-   "id": "action_189",
+   "id": "action_200",
    "type": "action",
    "start": 968,
    "duration": 32,
@@ -5723,7 +5891,7 @@
    }
   },
   {
-   "id": "action_190",
+   "id": "action_201",
    "type": "action",
    "start": 1002,
    "duration": 53,
@@ -5734,7 +5902,7 @@
    }
   },
   {
-   "id": "wave_191",
+   "id": "wave_202",
    "type": "wave",
    "start": 1012,
    "duration": 24,
@@ -5749,7 +5917,7 @@
    }
   },
   {
-   "id": "sound_192",
+   "id": "sound_203",
    "type": "sound",
    "start": 1000,
    "duration": 10,
@@ -5759,7 +5927,7 @@
    }
   },
   {
-   "id": "sound_193",
+   "id": "sound_204",
    "type": "sound",
    "start": 1012,
    "duration": 18,
@@ -5769,15 +5937,15 @@
    }
   },
   {
-   "id": "title_194",
+   "id": "title_205",
    "type": "title",
    "start": 974,
    "duration": 76,
    "params": {
     "text": "Там, где рвётся песня, открываются Разломы.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -5785,7 +5953,7 @@
    }
   },
   {
-   "id": "action_195",
+   "id": "action_206",
    "type": "action",
    "start": 1050,
    "duration": 1,
@@ -5795,7 +5963,7 @@
    }
   },
   {
-   "id": "action_196",
+   "id": "action_207",
    "type": "action",
    "start": 1130,
    "duration": 1,
@@ -5805,7 +5973,7 @@
    }
   },
   {
-   "id": "time_197",
+   "id": "time_208",
    "type": "time",
    "start": 1055,
    "duration": 75,
@@ -5815,7 +5983,7 @@
    }
   },
   {
-   "id": "fog_198",
+   "id": "fog_209",
    "type": "fog",
    "start": 1055,
    "duration": 75,
@@ -5828,7 +5996,7 @@
    }
   },
   {
-   "id": "camera_199",
+   "id": "camera_210",
    "type": "camera",
    "start": 1055,
    "duration": 75,
@@ -5857,7 +6025,7 @@
    }
   },
   {
-   "id": "color_grade_200",
+   "id": "color_grade_211",
    "type": "color_grade",
    "start": 1055,
    "duration": 75,
@@ -5870,7 +6038,7 @@
    }
   },
   {
-   "id": "exposure_201",
+   "id": "exposure_212",
    "type": "exposure",
    "start": 1055,
    "duration": 75,
@@ -5881,7 +6049,7 @@
    }
   },
   {
-   "id": "particles_202",
+   "id": "particles_213",
    "type": "particles",
    "start": 1055,
    "duration": 75,
@@ -5899,7 +6067,7 @@
    }
   },
   {
-   "id": "fade_203",
+   "id": "fade_214",
    "type": "fade",
    "start": 1055,
    "duration": 8,
@@ -5908,15 +6076,15 @@
    }
   },
   {
-   "id": "title_204",
+   "id": "title_215",
    "type": "title",
    "start": 1066,
    "duration": 61,
    "params": {
     "text": "Под облаками нет дна.",
     "subtitle": "",
-    "scale": 2,
-    "y": 0.76,
+    "scale": 1.5,
+    "y": 0.943,
     "style": "fade",
     "color": "#F4F0FF",
     "fadeIn": 8,
@@ -5924,7 +6092,7 @@
    }
   },
   {
-   "id": "action_205",
+   "id": "action_216",
    "type": "action",
    "start": 1124,
    "duration": 1,
@@ -5942,7 +6110,7 @@
    }
   },
   {
-   "id": "action_206",
+   "id": "action_217",
    "type": "action",
    "start": 1125,
    "duration": 1,
@@ -5952,7 +6120,7 @@
    }
   },
   {
-   "id": "action_207",
+   "id": "action_218",
    "type": "action",
    "start": 1176,
    "duration": 24,
@@ -5967,7 +6135,7 @@
    }
   },
   {
-   "id": "time_208",
+   "id": "time_219",
    "type": "time",
    "start": 1130,
    "duration": 270,
@@ -5977,7 +6145,7 @@
    }
   },
   {
-   "id": "fog_209",
+   "id": "fog_220",
    "type": "fog",
    "start": 1130,
    "duration": 90,
@@ -5990,7 +6158,7 @@
    }
   },
   {
-   "id": "camera_210",
+   "id": "camera_221",
    "type": "camera",
    "start": 1130,
    "duration": 90,
@@ -6020,7 +6188,7 @@
    }
   },
   {
-   "id": "fade_211",
+   "id": "fade_222",
    "type": "fade",
    "start": 1130,
    "duration": 12,
@@ -6030,7 +6198,7 @@
    }
   },
   {
-   "id": "particles_212",
+   "id": "particles_223",
    "type": "particles",
    "start": 1130,
    "duration": 90,
@@ -6049,7 +6217,7 @@
    }
   },
   {
-   "id": "dialogue_213",
+   "id": "dialogue_224",
    "type": "dialogue",
    "start": 1142,
    "duration": 76,
@@ -6062,7 +6230,7 @@
    }
   },
   {
-   "id": "fade_214",
+   "id": "fade_225",
    "type": "fade",
    "start": 1220,
    "duration": 4,
@@ -6071,14 +6239,14 @@
    }
   },
   {
-   "id": "title_215",
+   "id": "title_226",
    "type": "title",
    "start": 1223,
    "duration": 26,
    "params": {
     "text": "Песня. Тишина. Выбор.",
     "subtitle": "",
-    "scale": 2,
+    "scale": 2.2,
     "y": 0.5,
     "style": "fade",
     "color": "#F4F0FF",
@@ -6087,7 +6255,7 @@
    }
   },
   {
-   "id": "flash_216",
+   "id": "flash_227",
    "type": "flash",
    "start": 1250,
    "duration": 12,
@@ -6097,7 +6265,7 @@
    }
   },
   {
-   "id": "image_217",
+   "id": "image_228",
    "type": "image",
    "start": 1250,
    "duration": 146,
@@ -6112,10 +6280,10 @@
    }
   },
   {
-   "id": "title_218",
+   "id": "title_229",
    "type": "title",
-   "start": 1272,
-   "duration": 120,
+   "start": 1268,
+   "duration": 58,
    "params": {
     "text": "Первый сезон",
     "subtitle": "",
@@ -6123,8 +6291,24 @@
     "y": 0.66,
     "style": "fade",
     "color": "#BDB3DC",
-    "fadeIn": 16,
-    "fadeOut": 24
+    "fadeIn": 14,
+    "fadeOut": 10
+   }
+  },
+  {
+   "id": "title_230",
+   "type": "title",
+   "start": 1328,
+   "duration": 66,
+   "params": {
+    "text": "Когда откроем двери — решаете вы",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.66,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 12,
+    "fadeOut": 22
    }
   }
  ]
