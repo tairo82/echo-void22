@@ -47,6 +47,7 @@ public final class NpcScreen extends Screen {
         form.text("Цвет имени", "#RRGGBB", a.nameColor, s -> { color(s); a.nameColor = s; });
         form.text("Скин", "Текстура 64×64 из ресурс-пака (мод:textures/npc/имя.png) или player:Ник — только внешность", a.skin, s -> a.skin = s);
         form.toggle("Тонкие руки", "Модель Alex", a.slim, v -> a.slim = v);
+        form.number("Рост", "1 — взрослый, 0.7 — ребёнок", a.scale, v -> { if (v < 0.1 || v > 8) throw new IllegalArgumentException("От 0.1 до 8"); a.scale = v; });
         form.toggle("Имя над головой", "Видно зрителям", a.showName, v -> a.showName = v);
         form.text("Правая рука", "ID предмета, например minecraft:torch", a.mainHand, s -> a.mainHand = s);
         form.text("Левая рука", "ID предмета", a.offHand, s -> a.offHand = s);

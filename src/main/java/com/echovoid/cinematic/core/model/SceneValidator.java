@@ -30,7 +30,7 @@ public final class SceneValidator {
                 if (e.getValue().isJsonNull()) continue;
                 String err = p.check(e.getValue());
                 if (err != null) { out.add(new Issue(true, c.id, e.getKey() + ": " + err)); continue; }
-                if (p.kind() == Param.Kind.ACTOR && !e.getValue().getAsString().isEmpty() && s.actor(e.getValue().getAsString()) == null)
+                if (p.kind() == Param.Kind.ACTOR && !known(s, e.getValue().getAsString()))
                     out.add(new Issue(true, c.id, e.getKey() + ": в сцене нет NPC «" + e.getValue().getAsString() + "»"));
             }
             required(c, out);
@@ -61,6 +61,11 @@ public final class SceneValidator {
         }
         if (c.type == ClipType.ACTION && (c.str("action").equals("walk") || c.str("action").equals("run")) && c.points().isEmpty())
             out.add(new Issue(true, c.id, "для ходьбы нужен маршрут points"));
+    }
+
+    private static boolean known(Scene s, String id) {
+        if (id.endsWith("*")) return s.actors.stream().anyMatch(a -> a.id.startsWith(id.substring(0, id.length() - 1)));
+        return id.isEmpty() || s.actor(id) != null;
     }
 
     private static void checkConditions(JsonElement e, String clip, List<Issue> out) {

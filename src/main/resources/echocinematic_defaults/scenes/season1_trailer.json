@@ -1,0 +1,5669 @@
+{
+ "scene": "season1_trailer",
+ "title": "Трейлер: первый сезон",
+ "duration": 1400,
+ "absolute": true,
+ "lockPlayers": true,
+ "hideHud": true,
+ "skippable": true,
+ "actors": [
+  {
+   "id": "noa",
+   "name": "Ноа",
+   "skin": "echocinematic:textures/npc/noa.png",
+   "slim": true,
+   "pos": [
+    -2,
+    212,
+    8
+   ],
+   "yaw": 180,
+   "scale": 0.72,
+   "nameColor": "#C4B5FD"
+  },
+  {
+   "id": "v_1",
+   "name": "v_1",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -6,
+    212,
+    6
+   ],
+   "yaw": -90
+  },
+  {
+   "id": "v_2",
+   "name": "v_2",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    3,
+    212,
+    5
+   ],
+   "yaw": 90
+  },
+  {
+   "id": "v_3",
+   "name": "v_3",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -1,
+    212,
+    -3
+   ],
+   "yaw": 20
+  },
+  {
+   "id": "v_4",
+   "name": "v_4",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -9,
+    212,
+    2
+   ],
+   "yaw": -60
+  },
+  {
+   "id": "v_5",
+   "name": "v_5",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    1.5,
+    212,
+    9.5
+   ],
+   "yaw": 160
+  },
+  {
+   "id": "v_6",
+   "name": "v_6",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    6,
+    212,
+    0
+   ],
+   "yaw": 70
+  },
+  {
+   "id": "v_7",
+   "name": "v_7",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -4.2,
+    212,
+    9.2
+   ],
+   "yaw": 180,
+   "scale": 0.68
+  },
+  {
+   "id": "choir_1",
+   "name": "choir_1",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -12.41,
+    212,
+    86.86
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_2",
+   "name": "choir_2",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -11.01,
+    212,
+    86.91
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_3",
+   "name": "choir_3",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -9.71,
+    212,
+    87.02
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_4",
+   "name": "choir_4",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -8.46,
+    212,
+    86.82
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_5",
+   "name": "choir_5",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -7.13,
+    212,
+    86.75
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_6",
+   "name": "choir_6",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -5.9,
+    212,
+    87.02
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_7",
+   "name": "choir_7",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -4.49,
+    212,
+    86.77
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_8",
+   "name": "choir_8",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -3.26,
+    212,
+    86.79
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_9",
+   "name": "choir_9",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -1.88,
+    212,
+    87.04
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_10",
+   "name": "choir_10",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -0.7,
+    212,
+    87.04
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_11",
+   "name": "choir_11",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    0.68,
+    212,
+    86.8
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_12",
+   "name": "choir_12",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    2.06,
+    212,
+    87.02
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_13",
+   "name": "choir_13",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    3.22,
+    212,
+    86.8
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_14",
+   "name": "choir_14",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    4.45,
+    212,
+    86.84
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_15",
+   "name": "choir_15",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    5.73,
+    212,
+    86.95
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_16",
+   "name": "choir_16",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    7.1,
+    212,
+    87.0
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_17",
+   "name": "choir_17",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    8.41,
+    212,
+    86.89
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_18",
+   "name": "choir_18",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    9.64,
+    212,
+    87.04
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_19",
+   "name": "choir_19",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    11.02,
+    212,
+    86.87
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_20",
+   "name": "choir_20",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    12.32,
+    212,
+    86.92
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_21",
+   "name": "choir_21",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -12.46,
+    213,
+    88.8
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_22",
+   "name": "choir_22",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -10.99,
+    213,
+    89.03
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_23",
+   "name": "choir_23",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -9.75,
+    213,
+    89.02
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_24",
+   "name": "choir_24",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -8.54,
+    213,
+    88.97
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_25",
+   "name": "choir_25",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -7.26,
+    213,
+    89.03
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_26",
+   "name": "choir_26",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -5.89,
+    213,
+    88.93
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_27",
+   "name": "choir_27",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -4.6,
+    213,
+    88.96
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_28",
+   "name": "choir_28",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -3.21,
+    213,
+    88.84
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_29",
+   "name": "choir_29",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -2.03,
+    213,
+    88.96
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_30",
+   "name": "choir_30",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -0.6,
+    213,
+    88.77
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_31",
+   "name": "choir_31",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    0.75,
+    213,
+    88.76
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_32",
+   "name": "choir_32",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    1.91,
+    213,
+    88.83
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_33",
+   "name": "choir_33",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    3.16,
+    213,
+    89.04
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_34",
+   "name": "choir_34",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    4.62,
+    213,
+    88.85
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_35",
+   "name": "choir_35",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    5.97,
+    213,
+    88.92
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_36",
+   "name": "choir_36",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    7.25,
+    213,
+    88.87
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_37",
+   "name": "choir_37",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    8.42,
+    213,
+    88.77
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_38",
+   "name": "choir_38",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    9.66,
+    213,
+    89.03
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_39",
+   "name": "choir_39",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    11.16,
+    213,
+    88.89
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_40",
+   "name": "choir_40",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    12.41,
+    213,
+    88.89
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_41",
+   "name": "choir_41",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -12.37,
+    214,
+    90.79
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_42",
+   "name": "choir_42",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -10.94,
+    214,
+    90.94
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_43",
+   "name": "choir_43",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -9.83,
+    214,
+    90.9
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_44",
+   "name": "choir_44",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -8.36,
+    214,
+    90.86
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_45",
+   "name": "choir_45",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -7.13,
+    214,
+    90.76
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_46",
+   "name": "choir_46",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -5.84,
+    214,
+    90.95
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_47",
+   "name": "choir_47",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -4.49,
+    214,
+    90.96
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_48",
+   "name": "choir_48",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -3.21,
+    214,
+    90.92
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_49",
+   "name": "choir_49",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -1.94,
+    214,
+    90.83
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_50",
+   "name": "choir_50",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -0.66,
+    214,
+    91.0
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_51",
+   "name": "choir_51",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    0.72,
+    214,
+    90.85
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_52",
+   "name": "choir_52",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    2.01,
+    214,
+    91.0
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_53",
+   "name": "choir_53",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    3.34,
+    214,
+    90.96
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_54",
+   "name": "choir_54",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    4.55,
+    214,
+    90.91
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_55",
+   "name": "choir_55",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    5.93,
+    214,
+    91.03
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_56",
+   "name": "choir_56",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    7.2,
+    214,
+    90.97
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_57",
+   "name": "choir_57",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    8.37,
+    214,
+    90.98
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_58",
+   "name": "choir_58",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    9.79,
+    214,
+    90.88
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_59",
+   "name": "choir_59",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    11.12,
+    214,
+    90.94
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_60",
+   "name": "choir_60",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    12.28,
+    214,
+    90.93
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_61",
+   "name": "choir_61",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -12.43,
+    215,
+    92.98
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_62",
+   "name": "choir_62",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -11.0,
+    215,
+    93.05
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_63",
+   "name": "choir_63",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -9.86,
+    215,
+    92.79
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_64",
+   "name": "choir_64",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -8.45,
+    215,
+    92.91
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_65",
+   "name": "choir_65",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -7.19,
+    215,
+    92.95
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_66",
+   "name": "choir_66",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -5.92,
+    215,
+    92.97
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_67",
+   "name": "choir_67",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -4.59,
+    215,
+    93.04
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_68",
+   "name": "choir_68",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -3.2,
+    215,
+    92.91
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_69",
+   "name": "choir_69",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -1.92,
+    215,
+    92.78
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_70",
+   "name": "choir_70",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -0.69,
+    215,
+    92.92
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_71",
+   "name": "choir_71",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    0.63,
+    215,
+    92.99
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_72",
+   "name": "choir_72",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    1.92,
+    215,
+    92.79
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_73",
+   "name": "choir_73",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    3.27,
+    215,
+    93.04
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_74",
+   "name": "choir_74",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    4.45,
+    215,
+    93.0
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_75",
+   "name": "choir_75",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    5.82,
+    215,
+    92.85
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_76",
+   "name": "choir_76",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    7.06,
+    215,
+    92.94
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_77",
+   "name": "choir_77",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    8.43,
+    215,
+    93.04
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_78",
+   "name": "choir_78",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    9.75,
+    215,
+    92.96
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_79",
+   "name": "choir_79",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    11.07,
+    215,
+    92.83
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_80",
+   "name": "choir_80",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    12.29,
+    215,
+    92.76
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_81",
+   "name": "choir_81",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -12.25,
+    216,
+    94.79
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_82",
+   "name": "choir_82",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -11.01,
+    216,
+    95.04
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_83",
+   "name": "choir_83",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -9.86,
+    216,
+    94.79
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_84",
+   "name": "choir_84",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -8.45,
+    216,
+    94.92
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_85",
+   "name": "choir_85",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -7.08,
+    216,
+    94.82
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_86",
+   "name": "choir_86",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -5.8,
+    216,
+    94.84
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_87",
+   "name": "choir_87",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -4.43,
+    216,
+    94.91
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_88",
+   "name": "choir_88",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -3.16,
+    216,
+    94.75
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_89",
+   "name": "choir_89",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -2.0,
+    216,
+    94.96
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_90",
+   "name": "choir_90",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -0.59,
+    216,
+    94.76
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_91",
+   "name": "choir_91",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    0.69,
+    216,
+    94.99
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_92",
+   "name": "choir_92",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    1.83,
+    216,
+    94.92
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_93",
+   "name": "choir_93",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    3.34,
+    216,
+    94.91
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_94",
+   "name": "choir_94",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    4.62,
+    216,
+    94.88
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_95",
+   "name": "choir_95",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    5.9,
+    216,
+    94.94
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_96",
+   "name": "choir_96",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    7.14,
+    216,
+    94.95
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_97",
+   "name": "choir_97",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    8.55,
+    216,
+    94.89
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_98",
+   "name": "choir_98",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    9.83,
+    216,
+    94.96
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_99",
+   "name": "choir_99",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    11.0,
+    216,
+    94.98
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_100",
+   "name": "choir_100",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    12.27,
+    216,
+    94.96
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_101",
+   "name": "choir_101",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -12.34,
+    217,
+    96.88
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_102",
+   "name": "choir_102",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -11.15,
+    217,
+    96.82
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_103",
+   "name": "choir_103",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -9.71,
+    217,
+    96.76
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_104",
+   "name": "choir_104",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -8.34,
+    217,
+    97.05
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_105",
+   "name": "choir_105",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -7.26,
+    217,
+    97.0
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_106",
+   "name": "choir_106",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -5.82,
+    217,
+    97.04
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_107",
+   "name": "choir_107",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -4.43,
+    217,
+    96.96
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_108",
+   "name": "choir_108",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -3.33,
+    217,
+    96.81
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_109",
+   "name": "choir_109",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -1.92,
+    217,
+    96.76
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_110",
+   "name": "choir_110",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -0.68,
+    217,
+    96.77
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_111",
+   "name": "choir_111",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    0.67,
+    217,
+    96.97
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_112",
+   "name": "choir_112",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    1.83,
+    217,
+    96.78
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_113",
+   "name": "choir_113",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    3.25,
+    217,
+    96.86
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_114",
+   "name": "choir_114",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    4.65,
+    217,
+    96.79
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_115",
+   "name": "choir_115",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    5.87,
+    217,
+    96.95
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_116",
+   "name": "choir_116",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    7.16,
+    217,
+    96.82
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_117",
+   "name": "choir_117",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    8.39,
+    217,
+    97.0
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_118",
+   "name": "choir_118",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    9.86,
+    217,
+    96.99
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_119",
+   "name": "choir_119",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    11.11,
+    217,
+    96.8
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_120",
+   "name": "choir_120",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    12.39,
+    217,
+    96.78
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_121",
+   "name": "choir_121",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -12.45,
+    218,
+    98.79
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_122",
+   "name": "choir_122",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -11.11,
+    218,
+    99.01
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_123",
+   "name": "choir_123",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -9.84,
+    218,
+    98.91
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_124",
+   "name": "choir_124",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -8.48,
+    218,
+    99.0
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_125",
+   "name": "choir_125",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -7.08,
+    218,
+    98.97
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_126",
+   "name": "choir_126",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -5.85,
+    218,
+    98.81
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_127",
+   "name": "choir_127",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -4.58,
+    218,
+    99.0
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_128",
+   "name": "choir_128",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -3.15,
+    218,
+    98.96
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_129",
+   "name": "choir_129",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -2.04,
+    218,
+    99.0
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_130",
+   "name": "choir_130",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -0.58,
+    218,
+    98.88
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_131",
+   "name": "choir_131",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    0.54,
+    218,
+    99.05
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_132",
+   "name": "choir_132",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    1.87,
+    218,
+    98.77
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_133",
+   "name": "choir_133",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    3.17,
+    218,
+    98.81
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_134",
+   "name": "choir_134",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    4.59,
+    218,
+    98.85
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_135",
+   "name": "choir_135",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    5.8,
+    218,
+    99.03
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_136",
+   "name": "choir_136",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    7.14,
+    218,
+    98.78
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_137",
+   "name": "choir_137",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    8.37,
+    218,
+    98.86
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_138",
+   "name": "choir_138",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    9.67,
+    218,
+    98.83
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_139",
+   "name": "choir_139",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    11.11,
+    218,
+    98.95
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_140",
+   "name": "choir_140",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    12.45,
+    218,
+    98.85
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_141",
+   "name": "choir_141",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -12.24,
+    219,
+    100.96
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_142",
+   "name": "choir_142",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -11.06,
+    219,
+    101.03
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_143",
+   "name": "choir_143",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -9.79,
+    219,
+    100.89
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_144",
+   "name": "choir_144",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -8.33,
+    219,
+    100.76
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_145",
+   "name": "choir_145",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -7.13,
+    219,
+    100.95
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_146",
+   "name": "choir_146",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -5.75,
+    219,
+    100.96
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_147",
+   "name": "choir_147",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -4.63,
+    219,
+    100.86
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_148",
+   "name": "choir_148",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -3.13,
+    219,
+    100.89
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_149",
+   "name": "choir_149",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -1.91,
+    219,
+    101.03
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_150",
+   "name": "choir_150",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -0.67,
+    219,
+    101.04
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_151",
+   "name": "choir_151",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    0.54,
+    219,
+    100.98
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_152",
+   "name": "choir_152",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    1.84,
+    219,
+    100.91
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_153",
+   "name": "choir_153",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    3.21,
+    219,
+    100.78
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_154",
+   "name": "choir_154",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    4.65,
+    219,
+    100.9
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_155",
+   "name": "choir_155",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    5.89,
+    219,
+    100.94
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_156",
+   "name": "choir_156",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    7.22,
+    219,
+    100.76
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_157",
+   "name": "choir_157",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    8.4,
+    219,
+    100.77
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_158",
+   "name": "choir_158",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    9.67,
+    219,
+    100.9
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_159",
+   "name": "choir_159",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    11.06,
+    219,
+    100.78
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_160",
+   "name": "choir_160",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    12.25,
+    219,
+    101.05
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_161",
+   "name": "choir_161",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -12.45,
+    220,
+    102.97
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_162",
+   "name": "choir_162",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -11.06,
+    220,
+    102.86
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_163",
+   "name": "choir_163",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -9.69,
+    220,
+    102.91
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_164",
+   "name": "choir_164",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -8.57,
+    220,
+    102.98
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_165",
+   "name": "choir_165",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -7.06,
+    220,
+    103.05
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_166",
+   "name": "choir_166",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -5.94,
+    220,
+    102.89
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_167",
+   "name": "choir_167",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -4.59,
+    220,
+    102.79
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_168",
+   "name": "choir_168",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -3.31,
+    220,
+    102.78
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_169",
+   "name": "choir_169",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -1.91,
+    220,
+    102.83
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_170",
+   "name": "choir_170",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -0.71,
+    220,
+    102.96
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_171",
+   "name": "choir_171",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    0.74,
+    220,
+    102.77
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_172",
+   "name": "choir_172",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    2.01,
+    220,
+    102.92
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_173",
+   "name": "choir_173",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    3.36,
+    220,
+    102.79
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_174",
+   "name": "choir_174",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    4.46,
+    220,
+    102.96
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_175",
+   "name": "choir_175",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    5.74,
+    220,
+    102.88
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_176",
+   "name": "choir_176",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    7.16,
+    220,
+    102.85
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_177",
+   "name": "choir_177",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    8.36,
+    220,
+    102.9
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_178",
+   "name": "choir_178",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    9.64,
+    220,
+    102.91
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_179",
+   "name": "choir_179",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    10.94,
+    220,
+    102.79
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_180",
+   "name": "choir_180",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    12.33,
+    220,
+    102.83
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_181",
+   "name": "choir_181",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -12.41,
+    221,
+    104.88
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_182",
+   "name": "choir_182",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -11.09,
+    221,
+    104.75
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_183",
+   "name": "choir_183",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -9.67,
+    221,
+    104.97
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_184",
+   "name": "choir_184",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -8.44,
+    221,
+    104.8
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_185",
+   "name": "choir_185",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -7.16,
+    221,
+    105.03
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_186",
+   "name": "choir_186",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -5.89,
+    221,
+    104.88
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_187",
+   "name": "choir_187",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -4.53,
+    221,
+    104.8
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_188",
+   "name": "choir_188",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -3.15,
+    221,
+    104.91
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_189",
+   "name": "choir_189",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -2.07,
+    221,
+    104.79
+   ],
+   "yaw": 180,
+   "scale": 0.94
+  },
+  {
+   "id": "choir_190",
+   "name": "choir_190",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -0.76,
+    221,
+    105.04
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_191",
+   "name": "choir_191",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    0.59,
+    221,
+    104.96
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_192",
+   "name": "choir_192",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    1.94,
+    221,
+    104.81
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_193",
+   "name": "choir_193",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    3.26,
+    221,
+    104.86
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_194",
+   "name": "choir_194",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    4.51,
+    221,
+    104.82
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_195",
+   "name": "choir_195",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    5.88,
+    221,
+    104.87
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_196",
+   "name": "choir_196",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    7.23,
+    221,
+    104.9
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "choir_197",
+   "name": "choir_197",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    8.37,
+    221,
+    104.78
+   ],
+   "yaw": 180,
+   "scale": 0.72
+  },
+  {
+   "id": "choir_198",
+   "name": "choir_198",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    9.85,
+    221,
+    104.81
+   ],
+   "yaw": 180,
+   "scale": 0.97
+  },
+  {
+   "id": "choir_199",
+   "name": "choir_199",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    11.09,
+    221,
+    105.01
+   ],
+   "yaw": 180,
+   "scale": 0.8
+  },
+  {
+   "id": "choir_200",
+   "name": "choir_200",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    12.42,
+    221,
+    104.86
+   ],
+   "yaw": 180,
+   "scale": 1
+  },
+  {
+   "id": "thorn",
+   "name": "Елена Торн",
+   "skin": "echocinematic:textures/npc/thorn.png",
+   "slim": true,
+   "pos": [
+    0,
+    212,
+    77.6
+   ],
+   "yaw": 180,
+   "emotion": "thoughtful"
+  },
+  {
+   "id": "mira",
+   "name": "Мира Сокол",
+   "skin": "echocinematic:textures/npc/mira.png",
+   "slim": true,
+   "pos": [
+    14,
+    212,
+    77.6
+   ],
+   "yaw": 180,
+   "emotion": "sad"
+  },
+  {
+   "id": "grom",
+   "name": "Виктор Гром",
+   "skin": "echocinematic:textures/npc/grom.png",
+   "slim": false,
+   "pos": [
+    28,
+    212,
+    77.6
+   ],
+   "yaw": 180,
+   "emotion": "neutral"
+  },
+  {
+   "id": "casimir",
+   "name": "Казимир «Ржавый»",
+   "skin": "echocinematic:textures/npc/casimir.png",
+   "slim": false,
+   "pos": [
+    42,
+    212,
+    77.6
+   ],
+   "yaw": 180,
+   "emotion": "happy"
+  },
+  {
+   "id": "whisper",
+   "name": "Шёпот",
+   "skin": "echocinematic:textures/npc/whisper.png",
+   "slim": false,
+   "pos": [
+    56,
+    212,
+    77.6
+   ],
+   "yaw": 180,
+   "emotion": "neutral"
+  },
+  {
+   "id": "lev",
+   "name": "Лев Орлов",
+   "skin": "echocinematic:textures/npc/lev.png",
+   "slim": false,
+   "pos": [
+    70,
+    212,
+    77.6
+   ],
+   "yaw": 180,
+   "emotion": "scared"
+  },
+  {
+   "id": "diver_1",
+   "name": "diver_1",
+   "skin": "echocinematic:textures/npc/diver.png",
+   "slim": false,
+   "pos": [
+    -0.6,
+    212,
+    10.5
+   ],
+   "yaw": 180,
+   "mainHand": "minecraft:diamond_sword",
+   "hidden": true
+  },
+  {
+   "id": "diver_2",
+   "name": "diver_2",
+   "skin": "echocinematic:textures/npc/wanderer.png",
+   "slim": false,
+   "pos": [
+    1.1,
+    212,
+    11.3
+   ],
+   "yaw": 180,
+   "mainHand": "minecraft:netherite_sword",
+   "hidden": true
+  },
+  {
+   "id": "diver_3",
+   "name": "diver_3",
+   "skin": "echocinematic:textures/npc/diver.png",
+   "slim": false,
+   "pos": [
+    2.4,
+    212,
+    12.1
+   ],
+   "yaw": 180,
+   "mainHand": "minecraft:iron_axe",
+   "hidden": true
+  },
+  {
+   "id": "boss",
+   "name": "Страж разлома",
+   "skin": "echocinematic:textures/npc/guardian.png",
+   "slim": false,
+   "pos": [
+    0.4,
+    212,
+    0.8
+   ],
+   "yaw": 0,
+   "hidden": true,
+   "scale": 1.65,
+   "mainHand": "minecraft:netherite_axe",
+   "emotion": "angry"
+  },
+  {
+   "id": "fallen",
+   "name": "fallen",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -0.6,
+    212,
+    100
+   ],
+   "yaw": 180,
+   "hidden": true
+  }
+ ],
+ "timeline": [
+  {
+   "id": "music_1",
+   "type": "music",
+   "start": 0,
+   "duration": 1400,
+   "params": {
+    "sound": "echocinematic:music.trailer_s1",
+    "volume": 1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "letterbox_2",
+   "type": "letterbox",
+   "start": 0,
+   "duration": 1250,
+   "params": {
+    "size": 0.115,
+    "fadeIn": 0,
+    "fadeOut": 1
+   }
+  },
+  {
+   "id": "weather_3",
+   "type": "weather",
+   "start": 0,
+   "duration": 1400,
+   "params": {
+    "rain": 0,
+    "thunder": 0,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_4",
+   "type": "mirage",
+   "start": 0,
+   "duration": 536,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:s1_valley",
+    "at": [
+     0,
+     212,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_5",
+   "type": "mirage",
+   "start": 130,
+   "duration": 316,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:s1_choir",
+    "at": [
+     0,
+     212,
+     75
+    ]
+   }
+  },
+  {
+   "id": "mirage_6",
+   "type": "mirage",
+   "start": 538,
+   "duration": 862,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:s1_islands",
+    "at": [
+     0,
+     212,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_7",
+   "type": "mirage",
+   "start": 560,
+   "duration": 406,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:s1_rooms",
+    "at": [
+     0,
+     212,
+     75
+    ]
+   }
+  },
+  {
+   "id": "mirage_8",
+   "type": "mirage",
+   "start": 972,
+   "duration": 160,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:s1_iznanka",
+    "at": [
+     0,
+     212,
+     75
+    ]
+   }
+  },
+  {
+   "id": "fade_9",
+   "type": "fade",
+   "start": 0,
+   "duration": 24,
+   "params": {
+    "mode": "in"
+   }
+  },
+  {
+   "id": "time_10",
+   "type": "time",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "from": 1000,
+    "to": 1500
+   }
+  },
+  {
+   "id": "fog_11",
+   "type": "fog",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "color": "#F3DDBB",
+    "near": 30,
+    "far": 115,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "camera_12",
+   "type": "camera",
+   "start": 0,
+   "duration": 80,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      -4.6,
+      212.9,
+      14.2
+     ],
+     [
+      -3.4,
+      213.0,
+      12.2
+     ]
+    ],
+    "fov": 62,
+    "easing": "linear",
+    "lookAt": [
+     -1.8,
+     217.6,
+     3
+    ],
+    "fovTo": 56
+   }
+  },
+  {
+   "id": "camera_13",
+   "type": "camera",
+   "start": 80,
+   "duration": 70,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      33,
+      231,
+      27
+     ],
+     [
+      24,
+      226.5,
+      26
+     ]
+    ],
+    "fov": 58,
+    "easing": "linear",
+    "lookAt": [
+     -3,
+     215.5,
+     -1
+    ]
+   }
+  },
+  {
+   "id": "color_grade_14",
+   "type": "color_grade",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "saturation": 1.12,
+    "contrast": 1.04,
+    "tint": "#FFF1DC",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "vignette_15",
+   "type": "vignette",
+   "start": 0,
+   "duration": 1220,
+   "params": {
+    "intensity": 0.42,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "action_16",
+   "type": "action",
+   "start": 0,
+   "duration": 80,
+   "params": {
+    "actor": "noa",
+    "action": "look",
+    "at": [
+     -2,
+     229,
+     2
+    ]
+   }
+  },
+  {
+   "id": "action_17",
+   "type": "action",
+   "start": 6,
+   "duration": 64,
+   "params": {
+    "actor": "noa",
+    "action": "custom",
+    "animation": "cheer"
+   }
+  },
+  {
+   "id": "action_18",
+   "type": "action",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "actor": "v_7",
+    "action": "custom",
+    "animation": "cheer"
+   }
+  },
+  {
+   "id": "action_19",
+   "type": "action",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "actor": "v_7",
+    "action": "look",
+    "at": [
+     7,
+     232,
+     -6
+    ]
+   }
+  },
+  {
+   "id": "action_20",
+   "type": "action",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "actor": "v_1",
+    "action": "walk",
+    "points": [
+     [
+      4,
+      212,
+      6.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_21",
+   "type": "action",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "actor": "v_2",
+    "action": "walk",
+    "points": [
+     [
+      -7,
+      212,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_22",
+   "type": "action",
+   "start": 0,
+   "duration": 150,
+   "params": {
+    "actor": "v_5",
+    "action": "look",
+    "at": [
+     -2,
+     229,
+     2
+    ]
+   }
+  },
+  {
+   "id": "action_23",
+   "type": "action",
+   "start": 20,
+   "duration": 90,
+   "params": {
+    "actor": "v_3",
+    "action": "wave"
+   }
+  },
+  {
+   "id": "title_24",
+   "type": "title",
+   "start": 18,
+   "duration": 58,
+   "params": {
+    "text": "Долина. Последнее утро.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "title_25",
+   "type": "title",
+   "start": 88,
+   "duration": 60,
+   "params": {
+    "text": "Праздник змеев перенесли на воскресенье.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "time_26",
+   "type": "time",
+   "start": 150,
+   "duration": 112,
+   "params": {
+    "from": 12400,
+    "to": 12900
+   }
+  },
+  {
+   "id": "fog_27",
+   "type": "fog",
+   "start": 150,
+   "duration": 112,
+   "params": {
+    "color": "#1A1030",
+    "near": 10,
+    "far": 70,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "camera_28",
+   "type": "camera",
+   "start": 150,
+   "duration": 112,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      -6.5,
+      219.5,
+      7
+     ],
+     [
+      -10.8,
+      217,
+      0.4
+     ],
+     [
+      -12.4,
+      209,
+      -2.6
+     ],
+     [
+      -12.9,
+      203,
+      -3.1
+     ]
+    ],
+    "fov": 66,
+    "easing": "ease_in_out",
+    "shake": 0.15,
+    "lookAt": [
+     -14,
+     166,
+     -4
+    ],
+    "fovTo": 56
+   }
+  },
+  {
+   "id": "light_29",
+   "type": "light",
+   "start": 150,
+   "duration": 112,
+   "params": {
+    "at": [
+     -14,
+     182,
+     -4
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "glow_30",
+   "type": "glow",
+   "start": 150,
+   "duration": 112,
+   "params": {
+    "at": [
+     -14,
+     172,
+     -4
+    ],
+    "size": 16,
+    "color": "#8B5CF6",
+    "intensity": 0.9
+   }
+  },
+  {
+   "id": "glow_31",
+   "type": "glow",
+   "start": 226,
+   "duration": 36,
+   "params": {
+    "at": [
+     -14,
+     178,
+     -4
+    ],
+    "size": 26,
+    "color": "#22D3EE",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "particles_32",
+   "type": "particles",
+   "start": 150,
+   "duration": 112,
+   "params": {
+    "particle": "minecraft:reverse_portal",
+    "shape": "column",
+    "at": [
+     -14,
+     178,
+     -4
+    ],
+    "size": 4,
+    "height": 26,
+    "count": 6,
+    "speed": 0.02,
+    "rise": 0.12
+   }
+  },
+  {
+   "id": "title_33",
+   "type": "title",
+   "start": 160,
+   "duration": 56,
+   "params": {
+    "text": "«Здесь кто-нибудь есть?»",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.5,
+    "style": "typewriter",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8,
+    "cps": 17
+   }
+  },
+  {
+   "id": "title_34",
+   "type": "title",
+   "start": 229,
+   "duration": 32,
+   "params": {
+    "text": "«Да».",
+    "subtitle": "",
+    "scale": 4,
+    "y": 0.5,
+    "style": "glitch",
+    "color": "#C4B5FD",
+    "fadeIn": 1,
+    "fadeOut": 6
+   }
+  },
+  {
+   "id": "shake_35",
+   "type": "shake",
+   "start": 228,
+   "duration": 34,
+   "params": {
+    "intensity": 1.6,
+    "speed": 1.6,
+    "fadeOut": 20
+   }
+  },
+  {
+   "id": "distort_36",
+   "type": "distort",
+   "start": 228,
+   "duration": 34,
+   "params": {
+    "intensity": 0.35,
+    "chromatic": 1,
+    "fadeIn": 1,
+    "fadeOut": 20
+   }
+  },
+  {
+   "id": "time_37",
+   "type": "time",
+   "start": 262,
+   "duration": 158,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "action_38",
+   "type": "action",
+   "start": 250,
+   "duration": 1,
+   "params": {
+    "actor": "noa",
+    "action": "teleport",
+    "points": [
+     [
+      0,
+      212,
+      79.6
+     ]
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "action_39",
+   "type": "action",
+   "start": 256,
+   "duration": 164,
+   "params": {
+    "actor": "noa",
+    "action": "custom",
+    "animation": "sing"
+   }
+  },
+  {
+   "id": "action_40",
+   "type": "action",
+   "start": 256,
+   "duration": 164,
+   "params": {
+    "actor": "choir_*",
+    "action": "custom",
+    "animation": "sing"
+   }
+  },
+  {
+   "id": "camera_41",
+   "type": "camera",
+   "start": 262,
+   "duration": 68,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      1.25,
+      213.25,
+      76.5
+     ],
+     [
+      0.5,
+      213.3,
+      76.1
+     ]
+    ],
+    "fov": 40,
+    "easing": "linear",
+    "dof": 0.45,
+    "lookAt": [
+     0,
+     213.12,
+     79.6
+    ],
+    "fovTo": 34
+   }
+  },
+  {
+   "id": "camera_42",
+   "type": "camera",
+   "start": 330,
+   "duration": 90,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      0,
+      214.0,
+      73.4
+     ],
+     [
+      0,
+      218.8,
+      69.8
+     ]
+    ],
+    "fov": 62,
+    "easing": "ease_in_out",
+    "lookAt": [
+     0,
+     215.6,
+     89
+    ],
+    "fovTo": 78
+   }
+  },
+  {
+   "id": "light_43",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     0,
+     213,
+     74
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_44",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     -9,
+     218,
+     84
+    ],
+    "level": 11
+   }
+  },
+  {
+   "id": "light_45",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     9,
+     218,
+     84
+    ],
+    "level": 11
+   }
+  },
+  {
+   "id": "light_46",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     0,
+     213,
+     83
+    ],
+    "level": 12
+   }
+  },
+  {
+   "id": "light_47",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     -8,
+     224,
+     95
+    ],
+    "level": 12
+   }
+  },
+  {
+   "id": "light_48",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     8,
+     224,
+     95
+    ],
+    "level": 12
+   }
+  },
+  {
+   "id": "light_49",
+   "type": "light",
+   "start": 250,
+   "duration": 170,
+   "params": {
+    "at": [
+     0,
+     224,
+     103
+    ],
+    "level": 12
+   }
+  },
+  {
+   "id": "glow_50",
+   "type": "glow",
+   "start": 262,
+   "duration": 158,
+   "params": {
+    "at": [
+     0,
+     208,
+     74
+    ],
+    "size": 6,
+    "color": "#8B5CF6",
+    "intensity": 0.7
+   }
+  },
+  {
+   "id": "particles_51",
+   "type": "particles",
+   "start": 262,
+   "duration": 158,
+   "params": {
+    "particle": "minecraft:end_rod",
+    "shape": "disc",
+    "at": [
+     0,
+     208,
+     74
+    ],
+    "size": 2.2,
+    "count": 0.7,
+    "speed": 0.01,
+    "rise": 0.06
+   }
+  },
+  {
+   "id": "exposure_52",
+   "type": "exposure",
+   "start": 262,
+   "duration": 158,
+   "params": {
+    "brightness": 1.25,
+    "tint": "#E8DCFF",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "title_53",
+   "type": "title",
+   "start": 272,
+   "duration": 54,
+   "params": {
+    "text": "Ноа. Одиннадцать лет. Первый голос.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "title_54",
+   "type": "title",
+   "start": 342,
+   "duration": 74,
+   "params": {
+    "text": "Двести человек сделали один вдох.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "fade_55",
+   "type": "fade",
+   "start": 420,
+   "duration": 25,
+   "params": {
+    "mode": "hold"
+   }
+  },
+  {
+   "id": "title_56",
+   "type": "title",
+   "start": 421,
+   "duration": 24,
+   "params": {
+    "text": "02:31",
+    "subtitle": "",
+    "scale": 6,
+    "y": 0.5,
+    "style": "instant",
+    "color": "#F87171",
+    "fadeIn": 1,
+    "fadeOut": 1
+   }
+  },
+  {
+   "id": "action_57",
+   "type": "action",
+   "start": 430,
+   "duration": 1,
+   "params": {
+    "actor": "choir_*",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_58",
+   "type": "action",
+   "start": 430,
+   "duration": 1,
+   "params": {
+    "actor": "noa",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "time_59",
+   "type": "time",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "from": 13700,
+    "to": 14300
+   }
+  },
+  {
+   "id": "fog_60",
+   "type": "fog",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "color": "#24104A",
+    "near": 8,
+    "far": 95,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "flash_61",
+   "type": "flash",
+   "start": 445,
+   "duration": 16,
+   "params": {
+    "color": "#E9D5FF",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "camera_62",
+   "type": "camera",
+   "start": 445,
+   "duration": 45,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      8,
+      213.5,
+      14.5
+     ],
+     [
+      6.5,
+      213.9,
+      13
+     ]
+    ],
+    "fov": 68,
+    "easing": "linear",
+    "shake": 2.2,
+    "shakeSpeed": 1.8,
+    "lookAt": [
+     -13,
+     222,
+     -4
+    ]
+   }
+  },
+  {
+   "id": "camera_63",
+   "type": "camera",
+   "start": 490,
+   "duration": 48,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      27,
+      236,
+      28
+     ],
+     [
+      34,
+      245,
+      34
+     ]
+    ],
+    "fov": 62,
+    "easing": "linear",
+    "shake": 1.4,
+    "lookAt": [
+     -10,
+     216,
+     -3
+    ],
+    "fovTo": 72
+   }
+  },
+  {
+   "id": "rift_64",
+   "type": "rift",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "at": [
+     -14,
+     211,
+     -4
+    ],
+    "height": 30,
+    "width": 7,
+    "color": "#8B5CF6",
+    "core": "#22D3EE",
+    "fadeIn": 12
+   }
+  },
+  {
+   "id": "wave_65",
+   "type": "wave",
+   "start": 446,
+   "duration": 34,
+   "params": {
+    "at": [
+     -14,
+     212.4,
+     -4
+    ],
+    "radius": 42,
+    "height": 3,
+    "color": "#22D3EE"
+   }
+  },
+  {
+   "id": "wave_66",
+   "type": "wave",
+   "start": 490,
+   "duration": 38,
+   "params": {
+    "at": [
+     -14,
+     212.6,
+     -4
+    ],
+    "radius": 60,
+    "height": 5,
+    "color": "#A78BFA"
+   }
+  },
+  {
+   "id": "glow_67",
+   "type": "glow",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "at": [
+     -14,
+     222,
+     -4
+    ],
+    "size": 26,
+    "color": "#8B5CF6",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "distort_68",
+   "type": "distort",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "intensity": 0.9,
+    "chromatic": 0.8,
+    "skyOnly": true,
+    "fadeIn": 4,
+    "fadeOut": 1
+   }
+  },
+  {
+   "id": "light_69",
+   "type": "light",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "at": [
+     -14,
+     216,
+     -4
+    ],
+    "level": 15
+   }
+  },
+  {
+   "id": "light_70",
+   "type": "light",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "at": [
+     2,
+     215,
+     10
+    ],
+    "level": 11
+   }
+  },
+  {
+   "id": "light_71",
+   "type": "light",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "at": [
+     -6,
+     215,
+     4
+    ],
+    "level": 13
+   }
+  },
+  {
+   "id": "smoke_72",
+   "type": "smoke",
+   "start": 446,
+   "duration": 84,
+   "params": {
+    "at": [
+     -14,
+     212,
+     -4
+    ],
+    "size": 9,
+    "count": 2,
+    "rise": 0.09
+   }
+  },
+  {
+   "id": "particles_73",
+   "type": "particles",
+   "start": 445,
+   "duration": 93,
+   "params": {
+    "particle": "minecraft:reverse_portal",
+    "shape": "column",
+    "at": [
+     -14,
+     212,
+     -4
+    ],
+    "size": 6,
+    "height": 26,
+    "count": 14,
+    "speed": 0.1
+   }
+  },
+  {
+   "id": "action_74",
+   "type": "action",
+   "start": 440,
+   "duration": 1,
+   "params": {
+    "actor": "v_1",
+    "action": "teleport",
+    "points": [
+     [
+      -7,
+      212,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_75",
+   "type": "action",
+   "start": 447,
+   "duration": 73,
+   "params": {
+    "actor": "v_1",
+    "action": "run",
+    "points": [
+     [
+      9,
+      212,
+      17
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_76",
+   "type": "action",
+   "start": 440,
+   "duration": 1,
+   "params": {
+    "actor": "v_2",
+    "action": "teleport",
+    "points": [
+     [
+      -3,
+      212,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_77",
+   "type": "action",
+   "start": 447,
+   "duration": 73,
+   "params": {
+    "actor": "v_2",
+    "action": "run",
+    "points": [
+     [
+      5,
+      212,
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_78",
+   "type": "action",
+   "start": 440,
+   "duration": 1,
+   "params": {
+    "actor": "v_3",
+    "action": "teleport",
+    "points": [
+     [
+      -1,
+      212,
+      -2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_79",
+   "type": "action",
+   "start": 447,
+   "duration": 91,
+   "params": {
+    "actor": "v_3",
+    "action": "custom",
+    "animation": "recoil"
+   }
+  },
+  {
+   "id": "action_80",
+   "type": "action",
+   "start": 440,
+   "duration": 1,
+   "params": {
+    "actor": "v_5",
+    "action": "teleport",
+    "points": [
+     [
+      0,
+      212,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_81",
+   "type": "action",
+   "start": 447,
+   "duration": 73,
+   "params": {
+    "actor": "v_5",
+    "action": "run",
+    "points": [
+     [
+      1,
+      212,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_82",
+   "type": "action",
+   "start": 440,
+   "duration": 1,
+   "params": {
+    "actor": "v_6",
+    "action": "teleport",
+    "points": [
+     [
+      3,
+      212,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_83",
+   "type": "action",
+   "start": 447,
+   "duration": 73,
+   "params": {
+    "actor": "v_6",
+    "action": "run",
+    "points": [
+     [
+      16,
+      212,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_84",
+   "type": "action",
+   "start": 440,
+   "duration": 1,
+   "params": {
+    "actor": "v_4",
+    "action": "teleport",
+    "points": [
+     [
+      -9,
+      212,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_85",
+   "type": "action",
+   "start": 447,
+   "duration": 73,
+   "params": {
+    "actor": "v_4",
+    "action": "run",
+    "points": [
+     [
+      -2,
+      212,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "id": "flash_86",
+   "type": "flash",
+   "start": 486,
+   "duration": 14,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "fade_87",
+   "type": "fade",
+   "start": 524,
+   "duration": 12,
+   "params": {
+    "mode": "out"
+   }
+  },
+  {
+   "id": "title_88",
+   "type": "title",
+   "start": 541,
+   "duration": 33,
+   "params": {
+    "text": "Воскресенья не было.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.5,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 6,
+    "fadeOut": 5
+   }
+  },
+  {
+   "id": "action_89",
+   "type": "action",
+   "start": 536,
+   "duration": 1,
+   "params": {
+    "actor": "v_*",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "fade_90",
+   "type": "fade",
+   "start": 575,
+   "duration": 17,
+   "params": {
+    "mode": "in"
+   }
+  },
+  {
+   "id": "time_91",
+   "type": "time",
+   "start": 575,
+   "duration": 391,
+   "params": {
+    "from": 22950,
+    "to": 23500
+   }
+  },
+  {
+   "id": "fog_92",
+   "type": "fog",
+   "start": 575,
+   "duration": 210,
+   "params": {
+    "color": "#F0B8A0",
+    "near": 55,
+    "far": 170,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "color_grade_93",
+   "type": "color_grade",
+   "start": 575,
+   "duration": 210,
+   "params": {
+    "saturation": 1.15,
+    "contrast": 1.05,
+    "tint": "#FFEBDD",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "camera_94",
+   "type": "camera",
+   "start": 575,
+   "duration": 115,
+   "params": {
+    "mode": "drone",
+    "points": [
+     [
+      -62,
+      206,
+      58
+     ],
+     [
+      -34,
+      220,
+      52
+     ],
+     [
+      -4,
+      229,
+      46
+     ]
+    ],
+    "fov": 64,
+    "easing": "ease_out",
+    "lookAt": [
+     2,
+     217,
+     -2
+    ],
+    "fovTo": 58
+   }
+  },
+  {
+   "id": "camera_95",
+   "type": "camera",
+   "start": 690,
+   "duration": 95,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      38,
+      229,
+      -46
+     ],
+     [
+      16,
+      231,
+      -47
+     ],
+     [
+      -10,
+      232,
+      -42
+     ]
+    ],
+    "fov": 60,
+    "easing": "linear",
+    "lookAt": [
+     9,
+     221,
+     -8
+    ]
+   }
+  },
+  {
+   "id": "title_96",
+   "type": "title",
+   "start": 604,
+   "duration": 80,
+   "params": {
+    "text": "Но всё, что пело, осталось в небе.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "light_97",
+   "type": "light",
+   "start": 575,
+   "duration": 645,
+   "params": {
+    "at": [
+     0,
+     215,
+     8
+    ],
+    "level": 12
+   }
+  },
+  {
+   "id": "action_98",
+   "type": "action",
+   "start": 560,
+   "duration": 1,
+   "params": {
+    "actor": "v_1",
+    "action": "teleport",
+    "points": [
+     [
+      -1,
+      212,
+      4
+     ]
+    ],
+    "yaw": 140
+   }
+  },
+  {
+   "id": "action_99",
+   "type": "action",
+   "start": 560,
+   "duration": 1,
+   "params": {
+    "actor": "v_2",
+    "action": "teleport",
+    "points": [
+     [
+      1,
+      212,
+      7
+     ]
+    ],
+    "yaw": 140
+   }
+  },
+  {
+   "id": "action_100",
+   "type": "action",
+   "start": 560,
+   "duration": 1,
+   "params": {
+    "actor": "v_7",
+    "action": "teleport",
+    "points": [
+     [
+      -1,
+      212,
+      10
+     ]
+    ],
+    "yaw": 140
+   }
+  },
+  {
+   "id": "camera_101",
+   "type": "camera",
+   "start": 785,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      -1.5,
+      213.75,
+      73.5
+     ],
+     [
+      -0.9,
+      213.68,
+      74.1
+     ]
+    ],
+    "fov": 46,
+    "easing": "linear",
+    "dof": 0.3,
+    "lookAt": [
+     0,
+     213.5,
+     77.6
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "title_102",
+   "type": "title",
+   "start": 787,
+   "duration": 28,
+   "params": {
+    "text": "Елена Торн",
+    "subtitle": "вирусолог",
+    "scale": 2,
+    "y": 0.72,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 3
+   }
+  },
+  {
+   "id": "flash_103",
+   "type": "flash",
+   "start": 785,
+   "duration": 6,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.35
+   }
+  },
+  {
+   "id": "light_104",
+   "type": "light",
+   "start": 779,
+   "duration": 37,
+   "params": {
+    "at": [
+     1.5,
+     215,
+     74.5
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "camera_105",
+   "type": "camera",
+   "start": 815,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      15.5,
+      213.75,
+      73.5
+     ],
+     [
+      14.9,
+      213.68,
+      74.1
+     ]
+    ],
+    "fov": 46,
+    "easing": "linear",
+    "dof": 0.3,
+    "lookAt": [
+     14,
+     213.5,
+     77.6
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "title_106",
+   "type": "title",
+   "start": 817,
+   "duration": 28,
+   "params": {
+    "text": "Мира Сокол",
+    "subtitle": "та, что выжила",
+    "scale": 2,
+    "y": 0.72,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 3
+   }
+  },
+  {
+   "id": "flash_107",
+   "type": "flash",
+   "start": 815,
+   "duration": 6,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.35
+   }
+  },
+  {
+   "id": "light_108",
+   "type": "light",
+   "start": 809,
+   "duration": 37,
+   "params": {
+    "at": [
+     12.5,
+     215,
+     74.5
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "camera_109",
+   "type": "camera",
+   "start": 845,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      26.5,
+      213.75,
+      73.5
+     ],
+     [
+      27.1,
+      213.68,
+      74.1
+     ]
+    ],
+    "fov": 46,
+    "easing": "linear",
+    "dof": 0.3,
+    "lookAt": [
+     28,
+     213.5,
+     77.6
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "title_110",
+   "type": "title",
+   "start": 847,
+   "duration": 28,
+   "params": {
+    "text": "Виктор Гром",
+    "subtitle": "начальник охраны",
+    "scale": 2,
+    "y": 0.72,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 3
+   }
+  },
+  {
+   "id": "flash_111",
+   "type": "flash",
+   "start": 845,
+   "duration": 6,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.35
+   }
+  },
+  {
+   "id": "light_112",
+   "type": "light",
+   "start": 839,
+   "duration": 37,
+   "params": {
+    "at": [
+     29.5,
+     215,
+     74.5
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "camera_113",
+   "type": "camera",
+   "start": 875,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      43.5,
+      213.75,
+      73.5
+     ],
+     [
+      42.9,
+      213.68,
+      74.1
+     ]
+    ],
+    "fov": 46,
+    "easing": "linear",
+    "dof": 0.3,
+    "lookAt": [
+     42,
+     213.5,
+     77.6
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "title_114",
+   "type": "title",
+   "start": 877,
+   "duration": 28,
+   "params": {
+    "text": "Казимир «Ржавый»",
+    "subtitle": "сборщик",
+    "scale": 2,
+    "y": 0.72,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 3
+   }
+  },
+  {
+   "id": "flash_115",
+   "type": "flash",
+   "start": 875,
+   "duration": 6,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.35
+   }
+  },
+  {
+   "id": "light_116",
+   "type": "light",
+   "start": 869,
+   "duration": 37,
+   "params": {
+    "at": [
+     40.5,
+     215,
+     74.5
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "camera_117",
+   "type": "camera",
+   "start": 905,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      54.5,
+      213.75,
+      73.5
+     ],
+     [
+      55.1,
+      213.68,
+      74.1
+     ]
+    ],
+    "fov": 46,
+    "easing": "linear",
+    "dof": 0.3,
+    "lookAt": [
+     56,
+     213.5,
+     77.6
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "title_118",
+   "type": "title",
+   "start": 907,
+   "duration": 28,
+   "params": {
+    "text": "Шёпот",
+    "subtitle": "тот, кто вернулся",
+    "scale": 2,
+    "y": 0.72,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 3
+   }
+  },
+  {
+   "id": "flash_119",
+   "type": "flash",
+   "start": 905,
+   "duration": 6,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.35
+   }
+  },
+  {
+   "id": "light_120",
+   "type": "light",
+   "start": 899,
+   "duration": 37,
+   "params": {
+    "at": [
+     57.5,
+     215,
+     74.5
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "camera_121",
+   "type": "camera",
+   "start": 935,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      71.5,
+      213.75,
+      73.5
+     ],
+     [
+      70.9,
+      213.68,
+      74.1
+     ]
+    ],
+    "fov": 46,
+    "easing": "linear",
+    "dof": 0.3,
+    "lookAt": [
+     70,
+     213.5,
+     77.6
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "title_122",
+   "type": "title",
+   "start": 937,
+   "duration": 28,
+   "params": {
+    "text": "Лев Орлов",
+    "subtitle": "медик",
+    "scale": 2,
+    "y": 0.72,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 3
+   }
+  },
+  {
+   "id": "flash_123",
+   "type": "flash",
+   "start": 935,
+   "duration": 6,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.35
+   }
+  },
+  {
+   "id": "light_124",
+   "type": "light",
+   "start": 929,
+   "duration": 37,
+   "params": {
+    "at": [
+     68.5,
+     215,
+     74.5
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "action_125",
+   "type": "action",
+   "start": 785,
+   "duration": 35,
+   "params": {
+    "actor": "thorn",
+    "action": "custom",
+    "animation": "talk"
+   }
+  },
+  {
+   "id": "action_126",
+   "type": "action",
+   "start": 810,
+   "duration": 40,
+   "params": {
+    "actor": "mira",
+    "action": "look",
+    "at": [
+     17,
+     217,
+     72
+    ]
+   }
+  },
+  {
+   "id": "action_127",
+   "type": "action",
+   "start": 843,
+   "duration": 37,
+   "params": {
+    "actor": "grom",
+    "action": "custom",
+    "animation": "cross_arms"
+   }
+  },
+  {
+   "id": "action_128",
+   "type": "action",
+   "start": 872,
+   "duration": 38,
+   "params": {
+    "actor": "casimir",
+    "action": "custom",
+    "animation": "laugh"
+   }
+  },
+  {
+   "id": "action_129",
+   "type": "action",
+   "start": 900,
+   "duration": 35,
+   "params": {
+    "actor": "whisper",
+    "action": "look",
+    "at": [
+     57.2,
+     213.6,
+     74
+    ]
+   }
+  },
+  {
+   "id": "action_130",
+   "type": "action",
+   "start": 932,
+   "duration": 38,
+   "params": {
+    "actor": "lev",
+    "action": "custom",
+    "animation": "shrug"
+   }
+  },
+  {
+   "id": "glow_131",
+   "type": "glow",
+   "start": 905,
+   "duration": 30,
+   "params": {
+    "at": [
+     56,
+     214,
+     82
+    ],
+    "size": 7,
+    "color": "#8B5CF6",
+    "intensity": 0.8
+   }
+  },
+  {
+   "id": "color_grade_132",
+   "type": "color_grade",
+   "start": 785,
+   "duration": 181,
+   "params": {
+    "saturation": 0.95,
+    "contrast": 1.1,
+    "tint": "#F1E8FF",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "time_133",
+   "type": "time",
+   "start": 966,
+   "duration": 90,
+   "params": {
+    "from": 17500,
+    "to": 18000
+   }
+  },
+  {
+   "id": "fog_134",
+   "type": "fog",
+   "start": 965,
+   "duration": 90,
+   "params": {
+    "color": "#1B0F38",
+    "near": 8,
+    "far": 80,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "action_135",
+   "type": "action",
+   "start": 955,
+   "duration": 1,
+   "params": {
+    "actor": "diver_*",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_136",
+   "type": "action",
+   "start": 955,
+   "duration": 1,
+   "params": {
+    "actor": "boss",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "rift_137",
+   "type": "rift",
+   "start": 960,
+   "duration": 95,
+   "params": {
+    "at": [
+     0.4,
+     212,
+     -1.2
+    ],
+    "height": 7,
+    "width": 2.6,
+    "color": "#8B5CF6",
+    "core": "#F472B6",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "flash_138",
+   "type": "flash",
+   "start": 965,
+   "duration": 8,
+   "params": {
+    "color": "#C4B5FD",
+    "intensity": 0.9
+   }
+  },
+  {
+   "id": "light_139",
+   "type": "light",
+   "start": 955,
+   "duration": 100,
+   "params": {
+    "at": [
+     1,
+     215,
+     4
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "light_140",
+   "type": "light",
+   "start": 955,
+   "duration": 100,
+   "params": {
+    "at": [
+     -1,
+     215,
+     11
+    ],
+    "level": 12
+   }
+  },
+  {
+   "id": "light_141",
+   "type": "light",
+   "start": 955,
+   "duration": 100,
+   "params": {
+    "at": [
+     2,
+     214,
+     -1
+    ],
+    "level": 14
+   }
+  },
+  {
+   "id": "distort_142",
+   "type": "distort",
+   "start": 965,
+   "duration": 90,
+   "params": {
+    "intensity": 0.8,
+    "chromatic": 0.4,
+    "skyOnly": true,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "particles_143",
+   "type": "particles",
+   "start": 965,
+   "duration": 90,
+   "params": {
+    "particle": "minecraft:reverse_portal",
+    "shape": "column",
+    "at": [
+     0.4,
+     212,
+     -1
+    ],
+    "size": 1.6,
+    "height": 6,
+    "count": 6,
+    "speed": 0.05
+   }
+  },
+  {
+   "id": "camera_144",
+   "type": "camera",
+   "start": 965,
+   "duration": 45,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      1.6,
+      213.0,
+      14
+     ],
+     [
+      1.1,
+      213.2,
+      11.8
+     ]
+    ],
+    "fov": 60,
+    "easing": "linear",
+    "shake": 0.6,
+    "lookAt": [
+     0.4,
+     214.0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "camera_145",
+   "type": "camera",
+   "start": 1010,
+   "duration": 45,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      -2.2,
+      212.7,
+      5.4
+     ],
+     [
+      -1.6,
+      213.0,
+      5.9
+     ]
+    ],
+    "fov": 66,
+    "easing": "linear",
+    "shake": 1.2,
+    "shakeSpeed": 1.6,
+    "lookAt": [
+     0.6,
+     214.0,
+     1.6
+    ]
+   }
+  },
+  {
+   "id": "action_146",
+   "type": "action",
+   "start": 962,
+   "duration": 23,
+   "params": {
+    "actor": "boss",
+    "action": "custom",
+    "animation": "cast"
+   }
+  },
+  {
+   "id": "action_147",
+   "type": "action",
+   "start": 985,
+   "duration": 15,
+   "params": {
+    "actor": "boss",
+    "action": "walk",
+    "points": [
+     [
+      0.4,
+      212,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "action_148",
+   "type": "action",
+   "start": 1000,
+   "duration": 55,
+   "params": {
+    "actor": "boss",
+    "action": "attack",
+    "target": "diver_2"
+   }
+  },
+  {
+   "id": "action_149",
+   "type": "action",
+   "start": 968,
+   "duration": 32,
+   "params": {
+    "actor": "diver_1",
+    "action": "run",
+    "points": [
+     [
+      -0.9,
+      212,
+      4.2
+     ]
+    ],
+    "easing": "ease_in"
+   }
+  },
+  {
+   "id": "action_150",
+   "type": "action",
+   "start": 1002,
+   "duration": 53,
+   "params": {
+    "actor": "diver_1",
+    "action": "attack",
+    "target": "boss"
+   }
+  },
+  {
+   "id": "action_151",
+   "type": "action",
+   "start": 968,
+   "duration": 32,
+   "params": {
+    "actor": "diver_2",
+    "action": "run",
+    "points": [
+     [
+      0.5,
+      212,
+      4.6
+     ]
+    ],
+    "easing": "ease_in"
+   }
+  },
+  {
+   "id": "action_152",
+   "type": "action",
+   "start": 1002,
+   "duration": 53,
+   "params": {
+    "actor": "diver_2",
+    "action": "attack",
+    "target": "boss"
+   }
+  },
+  {
+   "id": "action_153",
+   "type": "action",
+   "start": 968,
+   "duration": 32,
+   "params": {
+    "actor": "diver_3",
+    "action": "run",
+    "points": [
+     [
+      1.9,
+      212,
+      4.1
+     ]
+    ],
+    "easing": "ease_in"
+   }
+  },
+  {
+   "id": "action_154",
+   "type": "action",
+   "start": 1002,
+   "duration": 53,
+   "params": {
+    "actor": "diver_3",
+    "action": "attack",
+    "target": "boss"
+   }
+  },
+  {
+   "id": "wave_155",
+   "type": "wave",
+   "start": 1012,
+   "duration": 24,
+   "params": {
+    "at": [
+     0.4,
+     212.2,
+     3
+    ],
+    "radius": 11,
+    "color": "#F472B6"
+   }
+  },
+  {
+   "id": "sound_156",
+   "type": "sound",
+   "start": 1000,
+   "duration": 10,
+   "params": {
+    "sound": "minecraft:entity.player.attack.strong",
+    "volume": 0.7
+   }
+  },
+  {
+   "id": "sound_157",
+   "type": "sound",
+   "start": 1012,
+   "duration": 18,
+   "params": {
+    "sound": "minecraft:entity.warden.sonic_boom",
+    "volume": 0.35
+   }
+  },
+  {
+   "id": "title_158",
+   "type": "title",
+   "start": 974,
+   "duration": 76,
+   "params": {
+    "text": "Там, где рвётся песня, открываются Разломы.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "action_159",
+   "type": "action",
+   "start": 1050,
+   "duration": 1,
+   "params": {
+    "actor": "fallen",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "time_160",
+   "type": "time",
+   "start": 1055,
+   "duration": 75,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "fog_161",
+   "type": "fog",
+   "start": 1055,
+   "duration": 75,
+   "params": {
+    "color": "#0A1A24",
+    "near": 4,
+    "far": 46,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "camera_162",
+   "type": "camera",
+   "start": 1055,
+   "duration": 75,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      1.2,
+      213.5,
+      77
+     ],
+     [
+      0.6,
+      213.8,
+      86
+     ]
+    ],
+    "fov": 58,
+    "easing": "linear",
+    "lookAt": [
+     -0.4,
+     214.6,
+     103
+    ],
+    "fovTo": 52
+   }
+  },
+  {
+   "id": "color_grade_163",
+   "type": "color_grade",
+   "start": 1055,
+   "duration": 75,
+   "params": {
+    "saturation": 0.6,
+    "contrast": 1.1,
+    "tint": "#BFE6F2",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_164",
+   "type": "exposure",
+   "start": 1055,
+   "duration": 75,
+   "params": {
+    "brightness": 1.35,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "particles_165",
+   "type": "particles",
+   "start": 1055,
+   "duration": 75,
+   "params": {
+    "particle": "minecraft:ash",
+    "shape": "sphere",
+    "at": [
+     0,
+     216,
+     89
+    ],
+    "size": 12,
+    "count": 14,
+    "speed": 0
+   }
+  },
+  {
+   "id": "fade_166",
+   "type": "fade",
+   "start": 1055,
+   "duration": 8,
+   "params": {
+    "mode": "in"
+   }
+  },
+  {
+   "id": "title_167",
+   "type": "title",
+   "start": 1066,
+   "duration": 61,
+   "params": {
+    "text": "Под облаками нет дна.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.76,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 8,
+    "fadeOut": 8
+   }
+  },
+  {
+   "id": "action_168",
+   "type": "action",
+   "start": 1124,
+   "duration": 1,
+   "params": {
+    "actor": "noa",
+    "action": "teleport",
+    "points": [
+     [
+      0.4,
+      212,
+      12.6
+     ]
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "action_169",
+   "type": "action",
+   "start": 1125,
+   "duration": 1,
+   "params": {
+    "actor": "noa",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_170",
+   "type": "action",
+   "start": 1184,
+   "duration": 36,
+   "params": {
+    "actor": "noa",
+    "action": "look",
+    "at": [
+     1.6,
+     213.6,
+     9.6
+    ],
+    "hold": true
+   }
+  },
+  {
+   "id": "time_171",
+   "type": "time",
+   "start": 1130,
+   "duration": 270,
+   "params": {
+    "from": 23000,
+    "to": 23300
+   }
+  },
+  {
+   "id": "fog_172",
+   "type": "fog",
+   "start": 1130,
+   "duration": 90,
+   "params": {
+    "color": "#E8A98F",
+    "near": 40,
+    "far": 150,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "camera_173",
+   "type": "camera",
+   "start": 1130,
+   "duration": 90,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      2.6,
+      213.75,
+      8.2
+     ],
+     [
+      1.7,
+      213.5,
+      9.7
+     ]
+    ],
+    "fov": 50,
+    "easing": "linear",
+    "dof": 0.25,
+    "lookAt": [
+     0.4,
+     213.0,
+     13
+    ],
+    "fovTo": 42
+   }
+  },
+  {
+   "id": "fade_174",
+   "type": "fade",
+   "start": 1130,
+   "duration": 12,
+   "params": {
+    "mode": "in",
+    "color": "#F5D0C0"
+   }
+  },
+  {
+   "id": "particles_175",
+   "type": "particles",
+   "start": 1130,
+   "duration": 90,
+   "params": {
+    "particle": "minecraft:end_rod",
+    "shape": "disc",
+    "at": [
+     0.4,
+     209,
+     15
+    ],
+    "size": 5,
+    "count": 0.5,
+    "speed": 0.01,
+    "rise": 0.05
+   }
+  },
+  {
+   "id": "dialogue_176",
+   "type": "dialogue",
+   "start": 1142,
+   "duration": 76,
+   "params": {
+    "name": "Голос Эха",
+    "nameColor": "#C4B5FD",
+    "text": "…ты нас слышишь. Хорошо. Не бойся.",
+    "cps": 16,
+    "gesture": ""
+   }
+  },
+  {
+   "id": "fade_177",
+   "type": "fade",
+   "start": 1220,
+   "duration": 4,
+   "params": {
+    "mode": "out"
+   }
+  },
+  {
+   "id": "title_178",
+   "type": "title",
+   "start": 1223,
+   "duration": 26,
+   "params": {
+    "text": "Песня. Тишина. Выбор.",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.5,
+    "style": "fade",
+    "color": "#F4F0FF",
+    "fadeIn": 3,
+    "fadeOut": 2
+   }
+  },
+  {
+   "id": "flash_179",
+   "type": "flash",
+   "start": 1250,
+   "duration": 12,
+   "params": {
+    "color": "#A78BFA",
+    "intensity": 0.7
+   }
+  },
+  {
+   "id": "image_180",
+   "type": "image",
+   "start": 1250,
+   "duration": 146,
+   "params": {
+    "texture": "echocinematic:textures/gui/logo.png",
+    "width": 0.62,
+    "aspect": 4,
+    "y": 0.45,
+    "zoom": 0.07,
+    "fadeIn": 3,
+    "fadeOut": 26
+   }
+  },
+  {
+   "id": "title_181",
+   "type": "title",
+   "start": 1272,
+   "duration": 120,
+   "params": {
+    "text": "Первый сезон",
+    "subtitle": "",
+    "scale": 2,
+    "y": 0.66,
+    "style": "fade",
+    "color": "#BDB3DC",
+    "fadeIn": 16,
+    "fadeOut": 24
+   }
+  }
+ ]
+}

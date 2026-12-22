@@ -133,6 +133,8 @@ public final class CinematicNpc extends PathfinderMob {
         entityData.set(NAME_COLOR, Json.color(a.nameColor, 0x22D3EE));
         setCustomName(Component.literal(a.displayName()).withColor(Json.color(a.nameColor, 0x22D3EE)));
         setCustomNameVisible(a.showName);
+        AttributeInstance size = getAttribute(Attributes.SCALE);
+        if (size != null) size.setBaseValue(a.scale);
     }
 
     /** Передаёт сущность под управление сценария. */

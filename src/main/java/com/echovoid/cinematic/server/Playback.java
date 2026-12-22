@@ -30,6 +30,7 @@ public final class Playback implements StoryContext {
     private int tick;
     private boolean paused;
     /** Сцены проекта, ожидающие своей очереди. */
+    private float normalRate;
     final Deque<String> playlist = new ArrayDeque<>();
 
     Playback(int id, Scene scene, ServerLevel level, Vec3 origin, Collection<ServerPlayer> audience, boolean preview, String record) {
@@ -73,11 +74,28 @@ public final class Playback implements StoryContext {
     }
 
     void begin() {
+        slowDown();
         for (ServerPlayer p : online()) {
             ViewerGuard.enter(p, level, anchor());
             sendScene(p);
         }
         applyActors();
+    }
+
+    /** Плавная запись: игра идёт в N раз медленнее, поэтому даже слабый ПК успевает отрисовать каждый кадр видео. */
+    private void slowDown() {
+        String[] p = record.split("x");
+        if (p.length < 5) return;
+        var server = level.getServer();
+        if (server.getPlayerList().getPlayerCount() > 1) return; // остальным игрокам мир замедлять нельзя
+        try {
+            float slow = Math.max(1, Math.min(20, Float.parseFloat(p[4])));
+            if (slow <= 1) return;
+            normalRate = server.tickRateManager().tickrate();
+            server.tickRateManager().setTickRate(Math.max(1, 20 / slow));
+        } catch (NumberFormatException e) {
+            EchoCinematic.LOG.warn("Неверное замедление записи: {}", p[4]);
+        }
     }
 
     private void setScene(Scene s) {
@@ -200,6 +218,8 @@ public final class Playback implements StoryContext {
 
     /** keepViewers — сразу начнётся следующая сцена, возвращать зрителей не нужно. */
     void end(boolean keepViewers) {
+        if (normalRate > 0) level.getServer().tickRateManager().setTickRate(normalRate);
+        normalRate = 0;
         for (ServerPlayer p : online()) {
             Network.control(p, "stop", id, tick, keepViewers);
             if (!keepViewers) ViewerGuard.restore(p);

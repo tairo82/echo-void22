@@ -48,8 +48,8 @@ public final class DirectorScreen extends Screen {
         if (tab < 2) button(x, y += 20, "Запустить", Theme.VIOLET, has, () -> { onClose(); Network.controlServer(tab == 0 ? "play" : "play_project", selected, 0); });
         else button(x, y += 20, "Поставить здесь", Theme.VIOLET, has, () -> { onClose(); Network.controlServer("npc_spawn", selected, 0); });
         if (tab == 0) {
-            button(x, y += 20, "Записать 1080p60", Theme.VIOLET, has, () -> record("60x1920x1080xhigh"));
-            button(x, y += 20, "Записать 4K30", Theme.VIOLET, has, () -> record("30x3840x2160xhigh"));
+            button(x, y += 20, "Записать 1080p60", Theme.VIOLET, has, () -> record("60x1920x1080xmasterx4"));
+            button(x, y += 20, "Записать 4K30", Theme.VIOLET, has, () -> record("30x3840x2160xmasterx8"));
         }
         button(x, y + 30, confirmDelete.equals(selected) && has ? "Точно удалить?" : "Удалить", Theme.RED, has, () -> {
             if (!confirmDelete.equals(selected)) { confirmDelete = selected; rebuildWidgets(); return; }
