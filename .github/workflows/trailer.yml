@@ -19,7 +19,7 @@ jobs:
         run: |
           export MOVIE="$(cat movie.txt)"
           mkdir -p run-client
-          printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:5\ngraphicsMode:1\nao:true\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
+          printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
           timeout 110m xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runSmokeClient --stacktrace
       - name: report
         if: always()
