@@ -29,6 +29,7 @@
 
 ```
 /cinematic play rift_awakening        демо «Пробуждение Разлома»
+/cinematic play season1_trailer        трейлер первого сезона по лору
 /cinematic play two_voices            диалог двух NPC с разными концовками
 /cinematic editor rift_awakening      открыть сцену в редакторе
 /cinematic record rift_awakening      записать 1080p60 в папку cinematics
@@ -51,7 +52,7 @@ F7 открывает Cinematic Director.
 | `/cinematic camera add <сцена> [тики]` | Добавить план с вашей точки (для сцен с мировыми координатами) |
 | `/cinematic npc spawn\|remove\|behavior\|route` | NPC в мире |
 | `/cinematic actors <сцена> [роль] [npc]` | Список ролей или назначение NPC на роль |
-| `/cinematic record <сцена> [fps ширина высота] [draft\|high\|master]` | Запись. 4K: `30 3840 2160` |
+| `/cinematic record <сцена> [fps ширина высота] [draft\|high\|master] [замедление]` | Запись. 4K: `30 3840 2160 master 8`. Замедление 2–20 нужно для плавности: игра идёт медленнее, видео — с обычной скоростью. Работает, когда на сервере один игрок |
 | `/cinematic flag [имя] [значение\|clear]` | Сюжетные флаги |
 
 **Права** (LuckPerms и другие): `echocinematic.play`, `echocinematic.edit`, `echocinematic.npc`, `echocinematic.record`. Без плагина прав нужен уровень оператора 2 (`config/echocinematic-common.toml`).
