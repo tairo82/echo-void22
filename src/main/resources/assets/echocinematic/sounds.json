@@ -22,5 +22,14 @@
         "stream": true
       }
     ]
+  },
+  "music.trailer_s1": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "echocinematic:trailer_s1",
+        "stream": true
+      }
+    ]
   }
 }

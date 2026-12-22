@@ -15,6 +15,22 @@ public final class Mirage {
 
     private Mirage() {}
 
+    /**
+     * Декорация из файла: {"palette":["minecraft:stone", ...], "runs":[[x0, y, z, x1, номер], ...]}.
+     * Каждый отрезок — ряд одинаковых блоков вдоль оси X.
+     */
+    public static List<Block> model(JsonObject file, Vec3d at) {
+        JsonArray palette = Json.arr(file, "palette");
+        int ox = (int) Math.floor(at.x()), oy = (int) Math.floor(at.y()), oz = (int) Math.floor(at.z());
+        List<Block> out = new ArrayList<>();
+        for (JsonElement e : Json.arr(file, "runs")) {
+            JsonArray r = e.getAsJsonArray();
+            String id = palette.get(r.get(4).getAsInt()).getAsString();
+            for (int x = r.get(0).getAsInt(); x <= r.get(3).getAsInt(); x++) out.add(new Block(ox + x, oy + r.get(1).getAsInt(), oz + r.get(2).getAsInt(), id));
+        }
+        return out;
+    }
+
     public static List<Block> build(Clip c) {
         Vec3d at = c.vec("at", Vec3d.ZERO);
         int ox = (int) Math.floor(at.x()), oy = (int) Math.floor(at.y()), oz = (int) Math.floor(at.z());
@@ -22,6 +38,7 @@ public final class Mirage {
         String main = c.str("block"), accent = c.str("accent");
         List<Block> out = new ArrayList<>();
         switch (c.str("shape")) {
+            case "model" -> { } // файл декорации читает клиент
             case "island" -> {
                 for (int x = -size; x <= size; x++) for (int z = -size; z <= size; z++) {
                     double edge = Math.sqrt(x * x + z * z) + Noise.hash(x * 31L + z, 7) * 0.9;

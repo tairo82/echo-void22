@@ -15,7 +15,7 @@ import net.neoforged.fml.loading.FMLPaths;
 /** Файлы сцен, проектов и NPC в config/echocinematic. Битый файл не мешает загрузке остальных. */
 public final class SceneStore {
     public static final SceneStore INSTANCE = new SceneStore();
-    private static final String[] DEFAULTS = {"scenes/rift_awakening", "scenes/echo_intro", "scenes/two_voices", "scenes/battle", "projects/echo_void_trailer",
+    private static final String[] DEFAULTS = {"scenes/rift_awakening", "scenes/echo_intro", "scenes/two_voices", "scenes/battle", "scenes/season1_trailer", "projects/echo_void_trailer",
         "npcs/wanderer", "npcs/echo", "npcs/guardian"};
 
     private final Map<String, Scene> scenes = new TreeMap<>();
@@ -31,7 +31,7 @@ public final class SceneStore {
         npcs.clear();
         errors.clear();
         try {
-            if (!Files.isDirectory(root())) installDefaults();
+            installDefaults();
             for (String d : List.of("npcs", "scenes", "projects")) Files.createDirectories(root().resolve(d));
         } catch (IOException e) {
             errors.add("Не удалось создать папку: " + e.getMessage());
@@ -87,14 +87,22 @@ public final class SceneStore {
     }
 
     private static void installDefaults() throws IOException {
+        // Каждый пример ставится один раз: удалённые и изменённые вами файлы обновление мода не вернёт и не перезапишет.
+        Path marker = root().resolve("installed_examples.txt");
+        boolean old = Files.isDirectory(root()) && !Files.exists(marker);
+        Set<String> done = Files.exists(marker) ? new TreeSet<>(Files.readAllLines(marker)) : new TreeSet<>();
+        if (old) for (String name : DEFAULTS) if (!name.equals("scenes/season1_trailer")) done.add(name);
         for (String name : DEFAULTS) {
             Path to = root().resolve(name + ".json");
+            if (!done.add(name) || Files.exists(to)) continue;
             Files.createDirectories(to.getParent());
             try (InputStream in = SceneStore.class.getResourceAsStream("/echocinematic_defaults/" + name + ".json")) {
                 if (in == null) throw new IOException("В моде нет файла " + name);
                 Files.copy(in, to, StandardCopyOption.REPLACE_EXISTING);
             }
         }
+        Files.createDirectories(root());
+        Files.write(marker, done);
     }
 
     private static void write(String dir, String id, String text) {

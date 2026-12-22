@@ -13,7 +13,7 @@ public final class ActorSampler {
     private final Scene scene;
     private final Map<String, List<Clip>> byActor = new HashMap<>();
     private final List<Clip> attacks = new ArrayList<>();
-    private final Map<Clip, Path> paths = new IdentityHashMap<>();
+    private final Map<String, Path> paths = new HashMap<>();
 
     public ActorSampler(Scene scene) {
         this.scene = scene;
@@ -21,7 +21,12 @@ public final class ActorSampler {
         sorted.sort(Comparator.comparingInt(c -> c.start));
         for (Clip c : sorted) {
             if (c.type != ClipType.ACTION && c.type != ClipType.ANIMATION && c.type != ClipType.EMOTION && c.type != ClipType.DIALOGUE) continue;
-            byActor.computeIfAbsent(c.str("actor"), k -> new ArrayList<>()).add(c);
+            String who = c.str("actor");
+            if (who.endsWith("*")) { // группа: "choir_*" — все, чей id начинается с choir_
+                for (Actor a : scene.actors) if (a.id.startsWith(who.substring(0, who.length() - 1))) byActor.computeIfAbsent(a.id, k -> new ArrayList<>()).add(c);
+            } else {
+                byActor.computeIfAbsent(who, k -> new ArrayList<>()).add(c);
+            }
             if (c.type == ClipType.ACTION && c.str("action").equals("attack")) attacks.add(c);
         }
     }
@@ -193,7 +198,7 @@ public final class ActorSampler {
     }
 
     private Path path(Clip c, Vec3d from) {
-        return paths.computeIfAbsent(c, k -> {
+        return paths.computeIfAbsent(c.id + from, k -> { // у каждого участника группы свой старт
             List<Vec3d> pts = new ArrayList<>();
             pts.add(from);
             for (Json.PathPoint q : c.points()) pts.add(q.pos());

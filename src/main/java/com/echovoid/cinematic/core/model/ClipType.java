@@ -24,7 +24,7 @@ public enum ClipType {
         num("blend", 0, "Плавный переход от предыдущей камеры, тиков")),
 
     ACTION(Track.ACTOR, "Действие NPC", 60,
-        actor("actor", "Исполнитель (только NPC)"),
+        actor("actor", "Исполнитель (только NPC). В JSON можно указать группу: choir_*"),
         of("action", "idle", "Действие", "idle", "walk", "run", "jump", "teleport", "turn", "look", "sit", "kneel", "point",
             "wave", "attack", "fall", "death", "interact", "equip", "appear", "vanish", "custom"),
         points("Маршрут walk/run или точка назначения jump/teleport/fall"),
@@ -106,8 +106,9 @@ public enum ClipType {
     WAVE(Track.EFFECT, "Энергетическая волна", 30, vec("at", "Центр"), num("radius", 14, "Конечный радиус"),
         num("height", 0.8, "Высота гребня"), color("color", "#22D3EE", "Цвет")),
     MIRAGE(Track.EFFECT, "Мираж-декорация", 200,
-        of("shape", "monolith", "Форма", "monolith", "island", "arch", "blocks"), vec("at", "Основание"),
+        of("shape", "monolith", "Форма", "monolith", "island", "arch", "blocks", "model"), vec("at", "Основание"),
         num("size", 8, "Размер"), text("block", "minecraft:obsidian", "Основной блок"), text("accent", "minecraft:crying_obsidian", "Акцентный блок"),
+        text("model", "", "Для model: декорация из ресурс-пака, например echocinematic:valley"),
         json("blocks", "Для blocks: [[x,y,z,\"id\"], ...]")),
 
     FLAG(Track.LOGIC, "Сюжетный флаг", 1, text("key", "", "Имя флага"), text("value", "true", "Значение (пусто — удалить)")),

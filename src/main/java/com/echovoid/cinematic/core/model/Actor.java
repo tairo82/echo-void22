@@ -15,6 +15,8 @@ public final class Actor {
     public String skin = "";
     public boolean slim;
     public boolean showName;
+    /** Рост: 1 — взрослый, около 0.7 — ребёнок. */
+    public double scale = 1;
     public Vec3d pos = Vec3d.ZERO;
     public float yaw;
     public boolean hidden;
@@ -67,6 +69,7 @@ public final class Actor {
         a.skin = Json.str(o, "skin", a.skin);
         a.slim = Json.bool(o, "slim", false);
         a.showName = Json.bool(o, "showName", false);
+        a.scale = Math.max(0.1, Math.min(8, Json.num(o, "scale", 1)));
         a.pos = Json.vec(o.get("pos"), Vec3d.ZERO);
         a.yaw = (float) Json.num(o, "yaw", 0);
         a.hidden = Json.bool(o, "hidden", false);
@@ -85,6 +88,7 @@ public final class Actor {
         o.addProperty("skin", skin);
         o.addProperty("slim", slim);
         o.addProperty("showName", showName);
+        o.addProperty("scale", scale);
         o.add("pos", Json.vec(pos));
         o.addProperty("yaw", yaw);
         o.addProperty("hidden", hidden);

@@ -5,9 +5,13 @@ import com.echovoid.cinematic.client.ClientSession;
 import com.echovoid.cinematic.core.eval.*;
 import com.echovoid.cinematic.core.math.Vec3d;
 import com.echovoid.cinematic.core.model.*;
+import com.google.gson.JsonParser;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import java.io.*;
 import java.util.*;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.commands.arguments.blocks.BlockStateParser;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.*;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -128,14 +132,29 @@ public final class Ambience {
             return p;
         }
         Map<String, BlockState> states = new HashMap<>();
-        for (Mirage.Block b : Mirage.build(c)) {
+        for (Mirage.Block b : c.str("shape").equals("model") ? model(c) : Mirage.build(c)) {
             BlockState s = states.computeIfAbsent(b.id(), k -> {
-                ResourceLocation id = ResourceLocation.tryParse(k);
-                return id == null ? Blocks.AIR.defaultBlockState() : BuiltInRegistries.BLOCK.get(id).defaultBlockState();
+                try { // понимает и свойства: minecraft:oak_stairs[facing=east]
+                    return BlockStateParser.parseForBlock(BuiltInRegistries.BLOCK.asLookup(), k, false).blockState();
+                } catch (CommandSyntaxException e) {
+                    EchoCinematic.LOG.warn("Декорация {}: неизвестный блок {}", c.id, k);
+                    return Blocks.AIR.defaultBlockState();
+                }
             });
             if (!s.hasBlockEntity()) p.pending.add(Map.entry(new BlockPos(ox + b.x(), oy + b.y(), oz + b.z()), s));
         }
         return p;
+    }
+
+    private static List<Mirage.Block> model(Clip c) {
+        ResourceLocation id = ResourceLocation.tryParse(c.str("model"));
+        if (id == null) return List.of();
+        try (Reader r = Minecraft.getInstance().getResourceManager().openAsReader(id.withPath(p -> "cinematic_props/" + p + ".json"))) {
+            return Mirage.model(JsonParser.parseReader(r).getAsJsonObject(), c.vec("at", Vec3d.ZERO));
+        } catch (IOException | RuntimeException e) {
+            EchoCinematic.LOG.warn("Декорация {}: {}", c.str("model"), e.toString());
+            return List.of();
+        }
     }
 
     private void undo(Placed p) {
