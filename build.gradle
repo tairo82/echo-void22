@@ -11,18 +11,25 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 repositories { mavenCentral() }
 
+sourceSets { smoke }
+
 neoForge {
+    addModdingDependenciesTo(sourceSets.smoke)
     version = neo_version
     runs {
         client { client() }
         server { server(); programArgument '--nogui' }
+        smokeServer { type = 'gameTestServer'; gameDirectory = project.file('run-server'); systemProperty 'neoforge.enabledGameTestNamespaces', 'echosmoke' }
+        smokeClient { client(); gameDirectory = project.file('run-client'); systemProperty 'echosmoke.run', 'true'; programArguments.addAll '--width', '1280', '--height', '720' }
     }
     mods {
         echocinematic { sourceSet sourceSets.main }
+        echosmoke { sourceSet sourceSets.smoke }
     }
 }
 
 dependencies {
+    smokeImplementation sourceSets.main.output
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'com.google.code.gson:gson:2.10.1'
 }

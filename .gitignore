@@ -4,3 +4,5 @@ run/
 out/
 .idea/
 *.iml
+run-server/
+run-client/
