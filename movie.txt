@@ -1,1 +1,1 @@
-season1_trailer 24 640 360 draft 4
+season1_trailer 30 1920 1080 high 10
