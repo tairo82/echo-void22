@@ -11,6 +11,8 @@ import com.google.gson.*;
 import java.util.*;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 
 /** Показ на стороне зрителя: часы, камера, эффекты, звук и запись. */
@@ -135,6 +137,17 @@ public final class ClientSession implements TargetResolver {
         if (e == null) return sampler.position(actor, t);
         Vec3 p = e.getPosition(partial);
         return new Vec3d(p.x - origin.x, p.y - origin.y, p.z - origin.z);
+    }
+
+    @Override public Vec3d clear(Vec3d from, Vec3d camera) {
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.level == null || mc.player == null) return camera;
+        Vec3 a = new Vec3(from.x() + origin.x, from.y() + origin.y, from.z() + origin.z), b = new Vec3(camera.x() + origin.x, camera.y() + origin.y, camera.z() + origin.z);
+        HitResult hit = mc.level.clip(new ClipContext(a, b, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, mc.player));
+        if (hit.getType() == HitResult.Type.MISS) return camera;
+        // Чуть ближе препятствия, чтобы край кадра не срезал блок.
+        double full = from.distance(camera), k = Math.max(0.12, (hit.getLocation().distanceTo(a) - 0.3) / full);
+        return from.lerp(camera, Math.min(1, k));
     }
 
     @Override public float yaw(String actor, double t) {

@@ -91,12 +91,12 @@ public final class TimelineScreen extends Screen {
         form.section("Сцена «" + scene.id + "»");
         form.text("Название", "Для списка и титров", scene.title, s -> { scene.title = s; changed(); });
         form.number("Длина, тиков", "20 тиков = 1 секунда", scene.duration, v -> { if (v < 1) throw new IllegalArgumentException("Не меньше 1"); scene.duration = (int) v; changed(); });
-        form.toggle("Мировые коорд.", "Да — координаты мира; нет — относительно точки запуска", scene.absolute, v -> { scene.absolute = v; changed(); });
+        form.toggle("Мир. коорд.", "Да — координаты мира; нет — относительно точки запуска", scene.absolute, v -> { scene.absolute = v; changed(); });
         form.text("Сдвиг начала", "x y z от точки запуска", vec(scene.originOffset), s -> { scene.originOffset = parseVec(s); changed(); });
-        form.toggle("Блокир. игрока", "Зритель не управляет персонажем во время сцены", scene.lockPlayers, v -> { scene.lockPlayers = v; changed(); });
+        form.toggle("Блокировка", "Зритель не управляет персонажем во время сцены", scene.lockPlayers, v -> { scene.lockPlayers = v; changed(); });
         form.toggle("Скрыть HUD", "Убрать интерфейс игры", scene.hideHud, v -> { scene.hideHud = v; changed(); });
-        form.toggle("Можно пропустить", "Зритель может выйти клавишей пропуска", scene.skippable, v -> { scene.skippable = v; changed(); });
-        form.text("Условия запуска", "JSON-массив условий", scene.conditions.toString(), s -> { scene.conditions = array(s); changed(); });
+        form.toggle("Пропуск", "Зритель может выйти клавишей пропуска", scene.skippable, v -> { scene.skippable = v; changed(); });
+        form.text("Условия", "Когда можно запустить: JSON-массив условий", scene.conditions.toString(), s -> { scene.conditions = array(s); changed(); });
         form.text("Концовки", "[{\"scene\":\"id\",\"conditions\":[...]}]", scene.next.toString(), s -> { scene.next = array(s); changed(); });
         form.section("NPC в сцене: " + scene.actors.size());
         for (Actor a : scene.actors) form.button(a.displayName() + "  (" + a.id + ")", Theme.TEAL, () -> minecraft.setScreen(NpcScreen.role(a, this::back)));

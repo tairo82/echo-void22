@@ -39,7 +39,7 @@ public final class ActorSampler {
 
     public Vec3d position(String actorId, double t) {
         ActorState s = body(actorId, t);
-        return s == null ? null : s.pos;
+        return s == null ? null : s.pos.add(0, s.lift, 0);
     }
 
     /** Положение, поза и предметы — без взгляда, чтобы NPC, глядящие друг на друга, не вызывали рекурсию. */
@@ -79,6 +79,7 @@ public final class ActorSampler {
         String a = c.str("action");
         double p = c.progress(t);
         s.moving = s.running = false;
+        s.lift = 0;
         // Новое действие отменяет удержанную позу предыдущего.
         if (!a.equals("look") && !a.equals("equip") && !a.equals("appear") && !a.equals("vanish")) s.animation = "";
         boolean hold = active || c.bool("hold");
@@ -96,7 +97,8 @@ public final class ActorSampler {
             }
             case "jump" -> {
                 Vec3d to = destination(c, s.pos);
-                s.pos = s.pos.lerp(to, p).add(0, 4 * c.num("height") * p * (1 - p), 0);
+                s.pos = s.pos.lerp(to, p);
+                s.lift = 4 * c.num("height") * p * (1 - p);
                 if (active) pose(s, "jump", c, 1);
             }
             case "teleport" -> {
@@ -149,7 +151,7 @@ public final class ActorSampler {
             }
         }
         if (at == null) return;
-        Vec3d eyes = s.pos.add(0, EYE, 0);
+        Vec3d eyes = s.pos.add(0, EYE + s.lift, 0);
         float delta = Math.max(-75, Math.min(75, Vec3d.wrap(Vec3d.yawTo(eyes, at) - s.yaw)));
         s.headYaw = (float) (s.yaw + delta * weight);
         s.pitch = (float) (Math.max(-70, Math.min(70, Vec3d.pitchTo(eyes, at))) * weight);

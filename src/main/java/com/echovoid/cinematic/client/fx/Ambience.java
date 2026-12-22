@@ -199,7 +199,7 @@ public final class Ambience {
         for (Actor a : session.scene.actors) {
             Entity e = session.entity(a.id);
             ActorState s = session.sampler().sample(a.id, t);
-            if (e == null || s == null || !s.visible) continue;
+            if (e == null || s == null || !s.visible || s.animation.equals("death")) continue;
             ParticleOptions type = switch (s.emotion) {
                 case "love" -> ParticleTypes.HEART;
                 case "angry" -> ParticleTypes.ANGRY_VILLAGER;
