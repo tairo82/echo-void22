@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scene: [ov_01, ov_02, ov_03, ov_04, ov_05, ov_06, ov_07, ov_08, ov_09, ov_10, ov_11, ov_12, ov_13, ov_14, ov_15, ov_16, ov_17, ov_18, ov_19, ov_20]
+        scene: [ov_10]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -19,7 +19,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg xvfb libgl1-mesa-dri libopenal1
       - name: record
-        env: { LIBGL_ALWAYS_SOFTWARE: "1", ALSOFT_DRIVERS: "null", MOVIE: "${{ matrix.scene }} 10 640 360 draft 1" }
+        env: { LIBGL_ALWAYS_SOFTWARE: "1", ALSOFT_DRIVERS: "null", MOVIE: "${{ matrix.scene }} 30 3840 2160 high 60" }
         run: |
           mkdir -p run-client
           printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\ngamma:1.0\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
@@ -29,4 +29,4 @@ jobs:
         run: |
           grep -hE 'SMOKE|Декорация|Запись|/(ERROR|FATAL)\]' run-client/logs/latest.log | cut -c1-300 | head -60 || true
           cat run-client/crash-reports/*.txt 2>/dev/null | head -80 || true
-          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -c:v libx264 -preset medium -crf 18 -maxrate 2500k -bufsize 5000k -pix_fmt yuv420p -g 10 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done
+          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -c:v libx264 -preset medium -crf 18 -maxrate 16000k -bufsize 32000k -pix_fmt yuv420p -g 30 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done
