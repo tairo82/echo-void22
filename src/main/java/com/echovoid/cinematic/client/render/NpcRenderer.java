@@ -21,6 +21,7 @@ public final class NpcRenderer extends LivingEntityRenderer<CinematicNpc, Player
         wide = (NpcModel) model;
         slim = new NpcModel(ctx.bakeLayer(ModelLayers.PLAYER_SLIM), true);
         addLayer(new ItemInHandLayer<>(this, ctx.getItemInHandRenderer()));
+        addLayer(new CostumeLayer(this));
     }
 
     @Override public void render(CinematicNpc npc, float yaw, float partial, PoseStack pose, MultiBufferSource buffers, int light) {
