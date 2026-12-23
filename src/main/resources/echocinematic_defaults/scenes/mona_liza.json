@@ -1,0 +1,3658 @@
+{
+ "scene": "mona_liza",
+ "title": "Мона Лиза (клип)",
+ "duration": 782,
+ "absolute": true,
+ "anchor": [
+  30,
+  212,
+  5
+ ],
+ "actors": [
+  {
+   "id": "liza",
+   "name": "liza",
+   "skin": "echocinematic:textures/npc/liza.png",
+   "slim": true,
+   "pos": [
+    0,
+    212,
+    46
+   ],
+   "yaw": 180
+  },
+  {
+   "id": "fool_1",
+   "name": "fool_1",
+   "skin": "echocinematic:textures/npc/fool_1.png",
+   "slim": false,
+   "pos": [
+    -2.6,
+    212,
+    48.6
+   ],
+   "yaw": 0,
+   "mainHand": "minecraft:poppy",
+   "emotion": "love",
+   "hidden": true
+  },
+  {
+   "id": "fool_2",
+   "name": "fool_2",
+   "skin": "echocinematic:textures/npc/fool_2.png",
+   "slim": false,
+   "pos": [
+    2.6,
+    212,
+    48.6
+   ],
+   "yaw": 0,
+   "mainHand": "minecraft:rose_bush",
+   "emotion": "love",
+   "hidden": true
+  },
+  {
+   "id": "fool_3",
+   "name": "fool_3",
+   "skin": "echocinematic:textures/npc/fool_3.png",
+   "slim": false,
+   "pos": [
+    -3.3,
+    212,
+    51.2
+   ],
+   "yaw": 0,
+   "mainHand": "minecraft:peony",
+   "emotion": "love",
+   "hidden": true
+  },
+  {
+   "id": "fool_4",
+   "name": "fool_4",
+   "skin": "echocinematic:textures/npc/fool_4.png",
+   "slim": false,
+   "pos": [
+    3.3,
+    212,
+    51.2
+   ],
+   "yaw": 0,
+   "mainHand": "minecraft:sunflower",
+   "emotion": "love",
+   "hidden": true
+  },
+  {
+   "id": "fool_5",
+   "name": "fool_5",
+   "skin": "echocinematic:textures/npc/fool_5.png",
+   "slim": false,
+   "pos": [
+    0,
+    212,
+    46.6
+   ],
+   "yaw": 0,
+   "mainHand": "minecraft:cornflower",
+   "emotion": "love",
+   "hidden": true
+  },
+  {
+   "id": "giant",
+   "name": "giant",
+   "skin": "echocinematic:textures/npc/liza.png",
+   "slim": true,
+   "pos": [
+    0,
+    210.5,
+    -36
+   ],
+   "yaw": 180,
+   "scale": 7,
+   "hidden": true
+  },
+  {
+   "id": "aud_1",
+   "name": "aud_1",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -12.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_2",
+   "name": "aud_2",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -10.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_3",
+   "name": "aud_3",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -8.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_4",
+   "name": "aud_4",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -6.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_5",
+   "name": "aud_5",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -4.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_6",
+   "name": "aud_6",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    4.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_7",
+   "name": "aud_7",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    6.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_8",
+   "name": "aud_8",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    8.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_9",
+   "name": "aud_9",
+   "skin": "echocinematic:textures/npc/fool_2.png",
+   "slim": false,
+   "pos": [
+    12.0,
+    212.1,
+    -65.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_10",
+   "name": "aud_10",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -12.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_11",
+   "name": "aud_11",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -10.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_12",
+   "name": "aud_12",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    -8.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_13",
+   "name": "aud_13",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -6.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_14",
+   "name": "aud_14",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    4.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_15",
+   "name": "aud_15",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    6.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_16",
+   "name": "aud_16",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    8.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_17",
+   "name": "aud_17",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    10.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_18",
+   "name": "aud_18",
+   "skin": "echocinematic:textures/npc/fool_3.png",
+   "slim": false,
+   "pos": [
+    12.0,
+    212.1,
+    -62.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_19",
+   "name": "aud_19",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -12.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_20",
+   "name": "aud_20",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -10.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_21",
+   "name": "aud_21",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -8.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_22",
+   "name": "aud_22",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -6.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_23",
+   "name": "aud_23",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -4.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_24",
+   "name": "aud_24",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    4.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_25",
+   "name": "aud_25",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    8.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_26",
+   "name": "aud_26",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    10.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_27",
+   "name": "aud_27",
+   "skin": "echocinematic:textures/npc/fool_4.png",
+   "slim": false,
+   "pos": [
+    12.0,
+    212.1,
+    -59.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_28",
+   "name": "aud_28",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -10.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_29",
+   "name": "aud_29",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -8.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_30",
+   "name": "aud_30",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -6.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_31",
+   "name": "aud_31",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -4.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_32",
+   "name": "aud_32",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    4.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_33",
+   "name": "aud_33",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    6.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_34",
+   "name": "aud_34",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    8.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_35",
+   "name": "aud_35",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    10.0,
+    212.1,
+    -56.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_36",
+   "name": "aud_36",
+   "skin": "echocinematic:textures/npc/fool_5.png",
+   "slim": false,
+   "pos": [
+    -12.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_37",
+   "name": "aud_37",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -10.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_38",
+   "name": "aud_38",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    -8.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_39",
+   "name": "aud_39",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -6.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_40",
+   "name": "aud_40",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -4.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_41",
+   "name": "aud_41",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    4.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_42",
+   "name": "aud_42",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    6.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_43",
+   "name": "aud_43",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    8.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_44",
+   "name": "aud_44",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    10.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_45",
+   "name": "aud_45",
+   "skin": "echocinematic:textures/npc/fool_1.png",
+   "slim": false,
+   "pos": [
+    12.0,
+    212.1,
+    -53.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_46",
+   "name": "aud_46",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -12.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_47",
+   "name": "aud_47",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -10.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_48",
+   "name": "aud_48",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -6.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_49",
+   "name": "aud_49",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -4.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_50",
+   "name": "aud_50",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    4.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_51",
+   "name": "aud_51",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    6.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_52",
+   "name": "aud_52",
+   "skin": "echocinematic:textures/npc/villager_a.png",
+   "slim": false,
+   "pos": [
+    8.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_53",
+   "name": "aud_53",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    10.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_54",
+   "name": "aud_54",
+   "skin": "echocinematic:textures/npc/fool_2.png",
+   "slim": false,
+   "pos": [
+    12.0,
+    212.1,
+    -50.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_55",
+   "name": "aud_55",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    -12.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_56",
+   "name": "aud_56",
+   "skin": "echocinematic:textures/npc/villager_f.png",
+   "slim": false,
+   "pos": [
+    -10.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_57",
+   "name": "aud_57",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -8.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_58",
+   "name": "aud_58",
+   "skin": "echocinematic:textures/npc/villager_d.png",
+   "slim": false,
+   "pos": [
+    -6.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_59",
+   "name": "aud_59",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    -4.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_60",
+   "name": "aud_60",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    4.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_61",
+   "name": "aud_61",
+   "skin": "echocinematic:textures/npc/villager_c.png",
+   "slim": true,
+   "pos": [
+    6.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_62",
+   "name": "aud_62",
+   "skin": "echocinematic:textures/npc/villager_e.png",
+   "slim": true,
+   "pos": [
+    8.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_63",
+   "name": "aud_63",
+   "skin": "echocinematic:textures/npc/fool_3.png",
+   "slim": false,
+   "pos": [
+    10.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  },
+  {
+   "id": "aud_64",
+   "name": "aud_64",
+   "skin": "echocinematic:textures/npc/villager_b.png",
+   "slim": true,
+   "pos": [
+    12.0,
+    212.1,
+    -47.95
+   ],
+   "yaw": 0,
+   "hidden": true
+  }
+ ],
+ "timeline": [
+  {
+   "id": "weather_1",
+   "type": "weather",
+   "start": 0,
+   "duration": 782,
+   "params": {
+    "rain": 0,
+    "thunder": 0,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "vignette_2",
+   "type": "vignette",
+   "start": 0,
+   "duration": 782,
+   "params": {
+    "intensity": 0.35,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_3",
+   "type": "mirage",
+   "start": 0,
+   "duration": 198,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_gallery",
+    "at": [
+     0,
+     212,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_4",
+   "type": "mirage",
+   "start": 376,
+   "duration": 252,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_gallery",
+    "at": [
+     0,
+     212,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_5",
+   "type": "mirage",
+   "start": 522,
+   "duration": 104,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_smile",
+    "at": [
+     0,
+     212,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_6",
+   "type": "mirage",
+   "start": 596,
+   "duration": 186,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_theatre",
+    "at": [
+     0,
+     212,
+     -70
+    ]
+   }
+  },
+  {
+   "id": "time_7",
+   "type": "time",
+   "start": 0,
+   "duration": 198,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "fog_8",
+   "type": "fog",
+   "start": 0,
+   "duration": 198,
+   "params": {
+    "color": "#1A0C1E",
+    "near": 30,
+    "far": 130,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_9",
+   "type": "exposure",
+   "start": 0,
+   "duration": 198,
+   "params": {
+    "brightness": 1.15,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "tint": "#FFF0E0"
+   }
+  },
+  {
+   "id": "fade_10",
+   "type": "fade",
+   "start": 0,
+   "duration": 8,
+   "params": {
+    "mode": "hold"
+   }
+  },
+  {
+   "id": "fade_11",
+   "type": "fade",
+   "start": 8,
+   "duration": 14,
+   "params": {
+    "mode": "in"
+   }
+  },
+  {
+   "id": "mirage_12",
+   "type": "mirage",
+   "start": 0,
+   "duration": 14,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock0",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_13",
+   "type": "mirage",
+   "start": 14,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock1",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_14",
+   "type": "mirage",
+   "start": 26,
+   "duration": 13,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock2",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_15",
+   "type": "mirage",
+   "start": 39,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock3",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_16",
+   "type": "mirage",
+   "start": 51,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock0",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_17",
+   "type": "mirage",
+   "start": 63,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock1",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_18",
+   "type": "mirage",
+   "start": 75,
+   "duration": 13,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock2",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_19",
+   "type": "mirage",
+   "start": 88,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock3",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_20",
+   "type": "mirage",
+   "start": 100,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock0",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_21",
+   "type": "mirage",
+   "start": 112,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock1",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_22",
+   "type": "mirage",
+   "start": 124,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock2",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "mirage_23",
+   "type": "mirage",
+   "start": 136,
+   "duration": 13,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_clock3",
+    "at": [
+     0,
+     240,
+     31
+    ]
+   }
+  },
+  {
+   "id": "camera_24",
+   "type": "camera",
+   "start": 0,
+   "duration": 51,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      3.5,
+      215,
+      14
+     ],
+     [
+      1.5,
+      216,
+      17
+     ]
+    ],
+    "fov": 62,
+    "easing": "linear",
+    "shake": 0.1,
+    "lookAt": [
+     0,
+     239,
+     31
+    ],
+    "fovTo": 52
+   }
+  },
+  {
+   "id": "action_25",
+   "type": "action",
+   "start": 49,
+   "duration": 100,
+   "params": {
+    "actor": "liza",
+    "action": "walk",
+    "points": [
+     [
+      0,
+      212,
+      24
+     ]
+    ]
+   }
+  },
+  {
+   "id": "camera_26",
+   "type": "camera",
+   "start": 51,
+   "duration": 98,
+   "params": {
+    "mode": "tracking",
+    "points": [
+     [
+      1.2,
+      213.25,
+      38.5
+     ],
+     [
+      -0.6,
+      213.05,
+      17.2
+     ]
+    ],
+    "target": "liza",
+    "fov": 70,
+    "easing": "linear",
+    "dof": 0.12
+   }
+  },
+  {
+   "id": "action_27",
+   "type": "action",
+   "start": 149,
+   "duration": 1,
+   "params": {
+    "actor": "liza",
+    "action": "teleport",
+    "points": [
+     [
+      0,
+      212,
+      52
+     ]
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "action_28",
+   "type": "action",
+   "start": 150,
+   "duration": 48,
+   "params": {
+    "actor": "liza",
+    "action": "look",
+    "at": [
+     0,
+     242,
+     70
+    ]
+   }
+  },
+  {
+   "id": "camera_29",
+   "type": "camera",
+   "start": 149,
+   "duration": 49,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      0.9,
+      212.7,
+      46.5
+     ],
+     [
+      0.3,
+      213.1,
+      48.8
+     ]
+    ],
+    "fov": 78,
+    "easing": "ease_out",
+    "lookAt": [
+     0,
+     229.5,
+     70
+    ],
+    "fovTo": 72
+   }
+  },
+  {
+   "id": "flash_30",
+   "type": "flash",
+   "start": 198,
+   "duration": 8,
+   "params": {
+    "color": "#FFD9C0",
+    "intensity": 0.9
+   }
+  },
+  {
+   "id": "time_31",
+   "type": "time",
+   "start": 198,
+   "duration": 330,
+   "params": {
+    "from": 12350,
+    "to": 12700
+   }
+  },
+  {
+   "id": "fog_32",
+   "type": "fog",
+   "start": 198,
+   "duration": 208,
+   "params": {
+    "color": "#F2A48C",
+    "near": 30,
+    "far": 150,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_33",
+   "type": "exposure",
+   "start": 198,
+   "duration": 208,
+   "params": {
+    "brightness": 1.2,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_34",
+   "type": "mirage",
+   "start": 168,
+   "duration": 128,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_debris",
+    "at": [
+     70,
+     300,
+     20
+    ]
+   }
+  },
+  {
+   "id": "action_35",
+   "type": "action",
+   "start": 197,
+   "duration": 1,
+   "params": {
+    "actor": "liza",
+    "action": "teleport",
+    "points": [
+     [
+      70,
+      300,
+      20
+     ]
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "action_36",
+   "type": "action",
+   "start": 198,
+   "duration": 98,
+   "params": {
+    "actor": "liza",
+    "action": "walk",
+    "points": [
+     [
+      70,
+      204,
+      20
+     ]
+    ],
+    "ground": false,
+    "yaw": 90
+   }
+  },
+  {
+   "id": "animation_37",
+   "type": "animation",
+   "start": 199,
+   "duration": 97,
+   "params": {
+    "actor": "liza",
+    "animation": "tumble",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_38",
+   "type": "camera",
+   "start": 198,
+   "duration": 49,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      73.2,
+      304.5,
+      17.6
+     ],
+     [
+      72.8,
+      255,
+      17.8
+     ]
+    ],
+    "fov": 66,
+    "easing": "linear",
+    "target": "liza",
+    "shake": 0.5
+   }
+  },
+  {
+   "id": "camera_39",
+   "type": "camera",
+   "start": 247,
+   "duration": 49,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      67.2,
+      247,
+      22.6
+     ],
+     [
+      67.8,
+      199.5,
+      22.2
+     ]
+    ],
+    "fov": 70,
+    "easing": "linear",
+    "target": "liza",
+    "shake": 0.7
+   }
+  },
+  {
+   "id": "particles_40",
+   "type": "particles",
+   "start": 198,
+   "duration": 98,
+   "params": {
+    "particle": "minecraft:cherry_leaves",
+    "shape": "sphere",
+    "actor": "liza",
+    "size": 5,
+    "count": 5,
+    "speed": 0.02,
+    "rise": 0.2
+   }
+  },
+  {
+   "id": "flash_41",
+   "type": "flash",
+   "start": 296,
+   "duration": 8,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.9
+   }
+  },
+  {
+   "id": "action_42",
+   "type": "action",
+   "start": 296,
+   "duration": 1,
+   "params": {
+    "actor": "liza",
+    "action": "teleport",
+    "points": [
+     [
+      112,
+      212,
+      20
+     ]
+    ],
+    "yaw": 90
+   }
+  },
+  {
+   "id": "action_43",
+   "type": "action",
+   "start": 297,
+   "duration": 109,
+   "params": {
+    "actor": "liza",
+    "action": "walk",
+    "points": [
+     [
+      84,
+      214,
+      20
+     ]
+    ],
+    "ground": false,
+    "yaw": 90
+   }
+  },
+  {
+   "id": "animation_44",
+   "type": "animation",
+   "start": 298,
+   "duration": 108,
+   "params": {
+    "actor": "liza",
+    "animation": "fly",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "mirage_45",
+   "type": "mirage",
+   "start": 296,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     110,
+     212,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_46",
+   "type": "mirage",
+   "start": 301,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     109,
+     212,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_47",
+   "type": "mirage",
+   "start": 306,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     107,
+     212,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_48",
+   "type": "mirage",
+   "start": 311,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     106,
+     212,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_49",
+   "type": "mirage",
+   "start": 316,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     105,
+     212,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_50",
+   "type": "mirage",
+   "start": 321,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     104,
+     212,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_51",
+   "type": "mirage",
+   "start": 326,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     102,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_52",
+   "type": "mirage",
+   "start": 331,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     101,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_53",
+   "type": "mirage",
+   "start": 336,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     100,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_54",
+   "type": "mirage",
+   "start": 341,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     99,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_55",
+   "type": "mirage",
+   "start": 346,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     97,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_56",
+   "type": "mirage",
+   "start": 351,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     96,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_57",
+   "type": "mirage",
+   "start": 356,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     95,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_58",
+   "type": "mirage",
+   "start": 361,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     93,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_59",
+   "type": "mirage",
+   "start": 366,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     92,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_60",
+   "type": "mirage",
+   "start": 371,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     91,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_61",
+   "type": "mirage",
+   "start": 376,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     90,
+     213,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_62",
+   "type": "mirage",
+   "start": 381,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     88,
+     214,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_63",
+   "type": "mirage",
+   "start": 386,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     87,
+     214,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_64",
+   "type": "mirage",
+   "start": 391,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     86,
+     214,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_65",
+   "type": "mirage",
+   "start": 396,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds0",
+    "at": [
+     85,
+     214,
+     20
+    ]
+   }
+  },
+  {
+   "id": "mirage_66",
+   "type": "mirage",
+   "start": 401,
+   "duration": 5,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ml_birds1",
+    "at": [
+     83,
+     214,
+     20
+    ]
+   }
+  },
+  {
+   "id": "camera_67",
+   "type": "camera",
+   "start": 296,
+   "duration": 55,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      116.5,
+      214.6,
+      15.6
+     ],
+     [
+      101.6,
+      214.8,
+      16.4
+     ]
+    ],
+    "fov": 72,
+    "easing": "linear",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "camera_68",
+   "type": "camera",
+   "start": 351,
+   "duration": 55,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      93.2,
+      213.6,
+      17.2
+     ],
+     [
+      78.4,
+      215.2,
+      18
+     ]
+    ],
+    "fov": 66,
+    "easing": "linear",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "flash_69",
+   "type": "flash",
+   "start": 406,
+   "duration": 8,
+   "params": {
+    "color": "#FF9EC4",
+    "intensity": 0.8
+   }
+  },
+  {
+   "id": "exposure_70",
+   "type": "exposure",
+   "start": 406,
+   "duration": 220,
+   "params": {
+    "brightness": 1.2,
+    "tint": "#FFEDE4",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "action_71",
+   "type": "action",
+   "start": 405,
+   "duration": 1,
+   "params": {
+    "actor": "liza",
+    "action": "teleport",
+    "points": [
+     [
+      0,
+      212,
+      50
+     ]
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "action_72",
+   "type": "action",
+   "start": 403,
+   "duration": 1,
+   "params": {
+    "actor": "fool_*",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_73",
+   "type": "action",
+   "start": 405,
+   "duration": 1,
+   "params": {
+    "actor": "fool_1",
+    "action": "turn",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "animation_74",
+   "type": "animation",
+   "start": 407,
+   "duration": 116,
+   "params": {
+    "actor": "fool_1",
+    "animation": "offer",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "action_75",
+   "type": "action",
+   "start": 405,
+   "duration": 1,
+   "params": {
+    "actor": "fool_2",
+    "action": "turn",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "animation_76",
+   "type": "animation",
+   "start": 412,
+   "duration": 111,
+   "params": {
+    "actor": "fool_2",
+    "animation": "offer",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "action_77",
+   "type": "action",
+   "start": 405,
+   "duration": 1,
+   "params": {
+    "actor": "fool_3",
+    "action": "turn",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "animation_78",
+   "type": "animation",
+   "start": 417,
+   "duration": 106,
+   "params": {
+    "actor": "fool_3",
+    "animation": "offer",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "action_79",
+   "type": "action",
+   "start": 405,
+   "duration": 1,
+   "params": {
+    "actor": "fool_4",
+    "action": "turn",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "animation_80",
+   "type": "animation",
+   "start": 422,
+   "duration": 101,
+   "params": {
+    "actor": "fool_4",
+    "animation": "offer",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "action_81",
+   "type": "action",
+   "start": 405,
+   "duration": 1,
+   "params": {
+    "actor": "fool_5",
+    "action": "turn",
+    "target": "liza"
+   }
+  },
+  {
+   "id": "animation_82",
+   "type": "animation",
+   "start": 427,
+   "duration": 96,
+   "params": {
+    "actor": "fool_5",
+    "animation": "offer",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_83",
+   "type": "animation",
+   "start": 407,
+   "duration": 60,
+   "params": {
+    "actor": "liza",
+    "animation": "cross_arms",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_84",
+   "type": "animation",
+   "start": 467,
+   "duration": 56,
+   "params": {
+    "actor": "liza",
+    "animation": "no_no",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "particles_85",
+   "type": "particles",
+   "start": 406,
+   "duration": 117,
+   "params": {
+    "particle": "minecraft:heart",
+    "shape": "disc",
+    "at": [
+     0,
+     213.7,
+     49.5
+    ],
+    "size": 3.6,
+    "count": 0.35,
+    "speed": 0
+   }
+  },
+  {
+   "id": "camera_86",
+   "type": "camera",
+   "start": 406,
+   "duration": 61,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      1,
+      213.5,
+      39.5
+     ],
+     [
+      0.4,
+      213.3,
+      42.4
+     ]
+    ],
+    "fov": 62,
+    "easing": "linear",
+    "lookAt": [
+     0,
+     215.0,
+     51
+    ],
+    "fovTo": 58
+   }
+  },
+  {
+   "id": "camera_87",
+   "type": "camera",
+   "start": 467,
+   "duration": 56,
+   "params": {
+    "mode": "orbit",
+    "lookAt": [
+     0,
+     213.1,
+     50
+    ],
+    "radius": 6.6,
+    "radiusTo": 5.4,
+    "height": 2.6,
+    "startAngle": -60,
+    "sweep": 100,
+    "fov": 58,
+    "easing": "linear",
+    "collide": false
+   }
+  },
+  {
+   "id": "title_88",
+   "type": "title",
+   "start": 523,
+   "duration": 30,
+   "params": {
+    "text": "МОНА ЛИЗА",
+    "scale": 4,
+    "y": 0.2,
+    "style": "glitch",
+    "color": "#FFE7B0",
+    "fadeIn": 1,
+    "fadeOut": 5
+   }
+  },
+  {
+   "id": "flash_89",
+   "type": "flash",
+   "start": 523,
+   "duration": 10,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "animation_90",
+   "type": "animation",
+   "start": 553,
+   "duration": 73,
+   "params": {
+    "actor": "liza",
+    "animation": "dance",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_91",
+   "type": "animation",
+   "start": 523,
+   "duration": 103,
+   "params": {
+    "actor": "fool_*",
+    "animation": "dance",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_92",
+   "type": "camera",
+   "start": 523,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      0.5,
+      213.62,
+      46.9
+     ],
+     [
+      0.25,
+      213.6,
+      48.0
+     ]
+    ],
+    "fov": 46,
+    "easing": "ease_out",
+    "lookAt": [
+     0,
+     213.5,
+     50
+    ],
+    "fovTo": 38
+   }
+  },
+  {
+   "id": "action_93",
+   "type": "action",
+   "start": 522,
+   "duration": 1,
+   "params": {
+    "actor": "fool_5",
+    "action": "teleport",
+    "points": [
+     [
+      -1.6,
+      212,
+      53
+     ]
+    ],
+    "yaw": 180
+   }
+  },
+  {
+   "id": "camera_94",
+   "type": "camera",
+   "start": 553,
+   "duration": 24,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      0,
+      215,
+      38
+     ],
+     [
+      0,
+      220,
+      42
+     ]
+    ],
+    "fov": 74,
+    "easing": "linear",
+    "lookAt": [
+     0,
+     234,
+     70
+    ],
+    "fovTo": 68
+   }
+  },
+  {
+   "id": "camera_95",
+   "type": "camera",
+   "start": 577,
+   "duration": 25,
+   "params": {
+    "mode": "orbit",
+    "lookAt": [
+     0,
+     213.6,
+     50
+    ],
+    "radius": 6.5,
+    "height": 0.9,
+    "startAngle": 30,
+    "sweep": -80,
+    "fov": 64,
+    "easing": "linear",
+    "collide": false
+   }
+  },
+  {
+   "id": "camera_96",
+   "type": "camera",
+   "start": 602,
+   "duration": 24,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 0,
+      "y": 227,
+      "z": 50.2,
+      "yaw": 180,
+      "pitch": 89,
+      "roll": 0,
+      "fov": 62
+     },
+     {
+      "x": 0,
+      "y": 221,
+      "z": 50.2,
+      "yaw": 180,
+      "pitch": 89,
+      "roll": 70,
+      "fov": 62
+     }
+    ],
+    "fov": 60,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "wave_97",
+   "type": "wave",
+   "start": 528,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#22D3EE"
+   }
+  },
+  {
+   "id": "wave_98",
+   "type": "wave",
+   "start": 541,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#FFD166"
+   }
+  },
+  {
+   "id": "wave_99",
+   "type": "wave",
+   "start": 553,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#FF6FB0"
+   }
+  },
+  {
+   "id": "wave_100",
+   "type": "wave",
+   "start": 565,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#8B5CF6"
+   }
+  },
+  {
+   "id": "wave_101",
+   "type": "wave",
+   "start": 577,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#22D3EE"
+   }
+  },
+  {
+   "id": "wave_102",
+   "type": "wave",
+   "start": 590,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#FFD166"
+   }
+  },
+  {
+   "id": "wave_103",
+   "type": "wave",
+   "start": 602,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#FF6FB0"
+   }
+  },
+  {
+   "id": "wave_104",
+   "type": "wave",
+   "start": 614,
+   "duration": 12,
+   "params": {
+    "at": [
+     0,
+     212.15,
+     50
+    ],
+    "radius": 11,
+    "height": 0.5,
+    "color": "#8B5CF6"
+   }
+  },
+  {
+   "id": "flash_105",
+   "type": "flash",
+   "start": 553,
+   "duration": 5,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.45
+   }
+  },
+  {
+   "id": "flash_106",
+   "type": "flash",
+   "start": 577,
+   "duration": 5,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.45
+   }
+  },
+  {
+   "id": "flash_107",
+   "type": "flash",
+   "start": 602,
+   "duration": 5,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.45
+   }
+  },
+  {
+   "id": "flash_108",
+   "type": "flash",
+   "start": 626,
+   "duration": 5,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.45
+   }
+  },
+  {
+   "id": "flash_109",
+   "type": "flash",
+   "start": 675,
+   "duration": 5,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 0.45
+   }
+  },
+  {
+   "id": "particles_110",
+   "type": "particles",
+   "start": 523,
+   "duration": 103,
+   "params": {
+    "particle": "minecraft:end_rod",
+    "shape": "ring",
+    "at": [
+     0,
+     212.3,
+     50
+    ],
+    "size": 4,
+    "count": 3,
+    "speed": 0.05,
+    "rise": 0.12
+   }
+  },
+  {
+   "id": "action_111",
+   "type": "action",
+   "start": 625,
+   "duration": 1,
+   "params": {
+    "actor": "fool_*",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "action_112",
+   "type": "action",
+   "start": 614,
+   "duration": 1,
+   "params": {
+    "actor": "aud_*",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_113",
+   "type": "action",
+   "start": 614,
+   "duration": 1,
+   "params": {
+    "actor": "giant",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "action_114",
+   "type": "action",
+   "start": 615,
+   "duration": 167,
+   "params": {
+    "actor": "aud_*",
+    "action": "sit",
+    "hold": true
+   }
+  },
+  {
+   "id": "animation_115",
+   "type": "animation",
+   "start": 626,
+   "duration": 62,
+   "params": {
+    "actor": "giant",
+    "animation": "hello",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_116",
+   "type": "animation",
+   "start": 675,
+   "duration": 37,
+   "params": {
+    "actor": "aud_*",
+    "animation": "applaud",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "time_117",
+   "type": "time",
+   "start": 626,
+   "duration": 156,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "exposure_118",
+   "type": "exposure",
+   "start": 626,
+   "duration": 156,
+   "params": {
+    "brightness": 1.15,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "camera_119",
+   "type": "camera",
+   "start": 626,
+   "duration": 49,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      1.2,
+      215.4,
+      -68.8
+     ],
+     [
+      0.4,
+      216.6,
+      -61
+     ]
+    ],
+    "fov": 74,
+    "easing": "linear",
+    "lookAt": [
+     0,
+     224.5,
+     -37
+    ],
+    "fovTo": 66
+   }
+  },
+  {
+   "id": "camera_120",
+   "type": "camera",
+   "start": 675,
+   "duration": 37,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      3.2,
+      214.4,
+      -43.5
+     ],
+     [
+      -3.2,
+      215,
+      -43.5
+     ]
+    ],
+    "fov": 62,
+    "easing": "linear",
+    "lookAt": [
+     0,
+     213.4,
+     -57
+    ]
+   }
+  },
+  {
+   "id": "camera_121",
+   "type": "camera",
+   "start": 712,
+   "duration": 70,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     [
+      1,
+      224.4,
+      -48
+     ],
+     [
+      0,
+      220.2,
+      -66.8
+     ]
+    ],
+    "fov": 40,
+    "easing": "ease_in_out",
+    "lookAt": [
+     0,
+     223.6,
+     -37
+    ],
+    "fovTo": 66
+   }
+  },
+  {
+   "id": "action_122",
+   "type": "action",
+   "start": 712,
+   "duration": 70,
+   "params": {
+    "actor": "giant",
+    "action": "look",
+    "at": [
+     0,
+     221,
+     -66
+    ]
+   }
+  },
+  {
+   "id": "fade_123",
+   "type": "fade",
+   "start": 768,
+   "duration": 9,
+   "params": {
+    "mode": "out"
+   }
+  }
+ ],
+ "animations": {
+  "tumble": {
+   "length": 40,
+   "loop": true,
+   "bones": {
+    "root": [
+     {
+      "t": 0,
+      "rot": [
+       60,
+       0,
+       -10
+      ]
+     },
+     {
+      "t": 20,
+      "rot": [
+       80,
+       0,
+       14
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       60,
+       0,
+       -10
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -150,
+       0,
+       60
+      ]
+     },
+     {
+      "t": 20,
+      "rot": [
+       -120,
+       0,
+       85
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       -150,
+       0,
+       60
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -120,
+       0,
+       -85
+      ]
+     },
+     {
+      "t": 20,
+      "rot": [
+       -150,
+       0,
+       -55
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       -120,
+       0,
+       -85
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -30,
+       0,
+       8
+      ]
+     },
+     {
+      "t": 20,
+      "rot": [
+       -8,
+       0,
+       8
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       -30,
+       0,
+       8
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -5,
+       0,
+       -8
+      ]
+     },
+     {
+      "t": 20,
+      "rot": [
+       -34,
+       0,
+       -8
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       -5,
+       0,
+       -8
+      ]
+     }
+    ]
+   }
+  },
+  "fly": {
+   "length": 48.98,
+   "loop": true,
+   "bones": {
+    "root": [
+     {
+      "t": 0,
+      "rot": [
+       -62,
+       0,
+       -8
+      ],
+      "pos": [
+       0,
+       10,
+       0
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -68,
+       0,
+       8
+      ],
+      "pos": [
+       0,
+       14,
+       0
+      ]
+     },
+     {
+      "t": 48.98,
+      "rot": [
+       -62,
+       0,
+       -8
+      ],
+      "pos": [
+       0,
+       10,
+       0
+      ]
+     }
+    ],
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       -45,
+       0,
+       0
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       80
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       0,
+       102
+      ]
+     },
+     {
+      "t": 48.98,
+      "rot": [
+       0,
+       0,
+       80
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       -80
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       0,
+       -102
+      ]
+     },
+     {
+      "t": 48.98,
+      "rot": [
+       0,
+       0,
+       -80
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       6,
+       0,
+       2
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -4,
+       0,
+       2
+      ]
+     },
+     {
+      "t": 48.98,
+      "rot": [
+       6,
+       0,
+       2
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -4,
+       0,
+       -2
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       6,
+       0,
+       -2
+      ]
+     },
+     {
+      "t": 48.98,
+      "rot": [
+       -4,
+       0,
+       -2
+      ]
+     }
+    ]
+   }
+  },
+  "offer": {
+   "length": 24.49,
+   "loop": true,
+   "bones": {
+    "root": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       -5,
+       0
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       58,
+       0,
+       0
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -48,
+       0,
+       0
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -95,
+       -8,
+       0
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -112,
+       -8,
+       0
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -95,
+       -8,
+       0
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -60,
+       45,
+       0
+      ]
+     }
+    ],
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       -10,
+       0,
+       6
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -10,
+       0,
+       -6
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -10,
+       0,
+       6
+      ]
+     }
+    ]
+   }
+  },
+  "no_no": {
+   "length": 24.49,
+   "loop": true,
+   "bones": {
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       -24,
+       0
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       0,
+       24,
+       0
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       -24,
+       0
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -100,
+       0,
+       -12
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -100,
+       0,
+       14
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -100,
+       0,
+       -12
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -30,
+       40,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "dance": {
+   "length": 24.49,
+   "loop": true,
+   "bones": {
+    "root": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       -14,
+       0
+      ]
+     },
+     {
+      "t": 6.1225,
+      "rot": [
+       0,
+       0,
+       0
+      ],
+      "pos": [
+       0,
+       2.5,
+       0
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       0,
+       14,
+       0
+      ]
+     },
+     {
+      "t": 18.3675,
+      "rot": [
+       0,
+       0,
+       0
+      ],
+      "pos": [
+       0,
+       2.5,
+       0
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       -14,
+       0
+      ]
+     }
+    ],
+    "body": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       5
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       0,
+       0,
+       -5
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       0,
+       5
+      ]
+     }
+    ],
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       10
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       0,
+       0,
+       -10
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       0,
+       10
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -165,
+       0,
+       18
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -60,
+       0,
+       40
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -165,
+       0,
+       18
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -60,
+       0,
+       -40
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -165,
+       0,
+       -18
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -60,
+       0,
+       -40
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -18,
+       0,
+       4
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       8,
+       0,
+       4
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -18,
+       0,
+       4
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       8,
+       0,
+       -4
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -18,
+       0,
+       -4
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       8,
+       0,
+       -4
+      ]
+     }
+    ]
+   }
+  },
+  "hello": {
+   "length": 24.49,
+   "loop": true,
+   "bones": {
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -160,
+       0,
+       8
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       -160,
+       0,
+       34
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       -160,
+       0,
+       8
+      ]
+     }
+    ],
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       5
+      ]
+     },
+     {
+      "t": 12.245,
+      "rot": [
+       0,
+       0,
+       -5
+      ]
+     },
+     {
+      "t": 24.49,
+      "rot": [
+       0,
+       0,
+       5
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -45,
+       35,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "applaud": {
+   "length": 6.1225,
+   "loop": true,
+   "bones": {
+    "root": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       -10,
+       0
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -81,
+       18,
+       0
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -81,
+       -18,
+       0
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -85,
+       -32,
+       0
+      ]
+     },
+     {
+      "t": 3.06125,
+      "rot": [
+       -85,
+       -8,
+       0
+      ]
+     },
+     {
+      "t": 6.1225,
+      "rot": [
+       -85,
+       -32,
+       0
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -85,
+       32,
+       0
+      ]
+     },
+     {
+      "t": 3.06125,
+      "rot": [
+       -85,
+       8,
+       0
+      ]
+     },
+     {
+      "t": 6.1225,
+      "rot": [
+       -85,
+       32,
+       0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

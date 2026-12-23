@@ -217,13 +217,14 @@ public class CoreTest {
             Scene s = SceneParser.parse(Files.readString(p));
             assertEquals(p.getFileName().toString(), s.id + ".json");
             assertEquals(s.id, List.of(), SceneValidator.validate(s));
+            for (var e : s.animations.entrySet()) assertFalse(e.getKey(), Animation.parse(e.getValue().getAsJsonObject()).bones().isEmpty());
             ActorSampler sampler = new ActorSampler(s);
             EffectSampler fx = new EffectSampler(s);
             for (int t = 0; t <= s.duration; t++) {
                 fx.sample(t);
                 for (Actor a : s.actors) {
                     ActorState st = sampler.sample(a.id, t);
-                    if (!st.animation.isEmpty()) assertTrue(s.id + ": нет анимации " + st.animation, Files.exists(assets.resolve("cinematic_animations/" + st.animation + ".json")));
+                    if (!st.animation.isEmpty()) assertTrue(s.id + ": нет анимации " + st.animation, s.animations.has(st.animation) || Files.exists(assets.resolve("cinematic_animations/" + st.animation + ".json")));
                 }
             }
             for (Actor a : s.actors) if (a.skin.startsWith("echocinematic:")) assertTrue(a.skin, Files.exists(assets.resolve(a.skin.substring(14))));
