@@ -789,7 +789,7 @@
    "duration": 120,
    "params": {
     "text": "ЭТО ТОЛЬКО НАЧАЛО",
-    "scale": 4,
+    "scale": 3.2,
     "y": 0.5,
     "style": "glitch",
     "color": "#E9D8FF",

@@ -561,7 +561,7 @@
    "duration": 83,
    "params": {
     "text": "ВЫ ДУМАЛИ, ЧТО ЭТО КОНЕЦ?",
-    "scale": 3,
+    "scale": 2.4,
     "y": 0.5,
     "style": "typewriter",
     "cps": 14,

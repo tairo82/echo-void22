@@ -114,7 +114,7 @@ public final class Ambience {
             return true;
         });
         // Сервер мог прислать чанк заново и стереть декорацию: такие блоки ставим ещё раз.
-        if (level.getGameTime() % 20 == 0) for (Placed p : placed.values()) {
+        if (level.getGameTime() % 4 == 0) for (Placed p : placed.values()) {
             if (!p.pending.isEmpty()) continue;
             for (Map.Entry<BlockPos, BlockState> e : p.original.entrySet()) {
                 BlockState want = p.wanted.get(e.getKey());
