@@ -10,70 +10,30 @@
  ],
  "actors": [
   {
-   "id": "ref",
-   "name": "ref",
-   "skin": "echocinematic:textures/npc/overseer.png",
-   "slim": false,
+   "id": "thorn",
+   "name": "thorn",
+   "skin": "echocinematic:textures/npc/thorn.png",
+   "slim": true,
    "pos": [
-    26,
-    197.9,
-    6
+    -9,
+    201.1,
+    -24
    ],
    "yaw": 0,
-   "scale": 2.9,
-   "hidden": true
+   "scale": 1,
+   "mainHand": "minecraft:soul_lantern"
   },
   {
-   "id": "w0",
-   "name": "w0",
-   "skin": "echocinematic:textures/npc/overseer.png",
+   "id": "lev",
+   "name": "lev",
+   "skin": "echocinematic:textures/npc/lev.png",
    "slim": false,
    "pos": [
-    26,
-    200.0,
-    15.4
-   ],
-   "yaw": 180,
-   "scale": 2.9,
-   "hidden": true
-  },
-  {
-   "id": "c0",
-   "name": "c0",
-   "skin": "echocinematic:textures/npc/mira.png",
-   "slim": true,
-   "pos": [
-    -3,
+    -0.4,
     200,
-    5
+    -31
    ],
-   "yaw": 180,
-   "scale": 1
-  },
-  {
-   "id": "c1",
-   "name": "c1",
-   "skin": "echocinematic:textures/npc/villager_a.png",
-   "slim": false,
-   "pos": [
-    3,
-    200,
-    6
-   ],
-   "yaw": 180,
-   "scale": 1
-  },
-  {
-   "id": "c2",
-   "name": "c2",
-   "skin": "echocinematic:textures/npc/noa.png",
-   "slim": true,
-   "pos": [
-    0,
-    200,
-    8
-   ],
-   "yaw": 180,
+   "yaw": 0,
    "scale": 1
   },
   {
@@ -83,11 +43,11 @@
    "slim": false,
    "pos": [
     0,
-    200,
-    -103
+    261.5,
+    62.5
    ],
    "yaw": 180,
-   "scale": 2.6
+   "scale": 6
   }
  ],
  "timeline": [
@@ -132,7 +92,7 @@
    "duration": 372,
    "params": {
     "shape": "model",
-    "model": "echocinematic:hz_village",
+    "model": "echocinematic:hz_ruins",
     "at": [
      0,
      200,
@@ -146,8 +106,8 @@
    "start": 0,
    "duration": 372,
    "params": {
-    "from": 13700,
-    "to": 13700
+    "from": 18000,
+    "to": 18000
    }
   },
   {
@@ -157,8 +117,8 @@
    "duration": 372,
    "params": {
     "color": "#1B1030",
-    "near": 30,
-    "far": 125,
+    "near": 36,
+    "far": 190,
     "fadeIn": 0,
     "fadeOut": 0
    }
@@ -169,124 +129,60 @@
    "start": 0,
    "duration": 372,
    "params": {
-    "brightness": 1.7,
-    "tint": "#E6E0FF",
+    "brightness": 2.0,
+    "tint": "#D6C8FF",
     "fadeIn": 0,
     "fadeOut": 0
    }
   },
   {
-   "id": "time_8",
-   "type": "time",
+   "id": "action_8",
+   "type": "action",
    "start": 0,
-   "duration": 372,
+   "duration": 188,
    "params": {
-    "from": 13300,
-    "to": 17500
+    "actor": "thorn",
+    "action": "walk",
+    "points": [
+     [
+      -9,
+      201.1,
+      -18
+     ]
+    ]
    }
   },
   {
    "id": "animation_9",
    "type": "animation",
-   "start": 0,
-   "duration": 188,
+   "start": 188,
+   "duration": 68,
    "params": {
-    "actor": "ref",
-    "animation": "invert",
+    "actor": "thorn",
+    "animation": "touch",
     "animSpeed": 1
    }
   },
   {
    "id": "particles_10",
    "type": "particles",
-   "start": 0,
-   "duration": 188,
+   "start": 188,
+   "duration": 68,
    "params": {
-    "particle": "minecraft:reverse_portal",
-    "shape": "sphere",
-    "actor": "ref",
+    "particle": "minecraft:end_rod",
+    "shape": "disc",
     "at": [
-     0,
-     2.9,
-     0
+     -9,
+     205,
+     -15
     ],
-    "size": 4.06,
-    "count": 5.9,
-    "speed": 0.03
+    "size": 3,
+    "count": 1.4,
+    "speed": 0.01
    }
   },
   {
-   "id": "animation_11",
-   "type": "animation",
-   "start": 0,
-   "duration": 188,
-   "params": {
-    "actor": "w0",
-    "animation": "stand",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "particles_12",
-   "type": "particles",
-   "start": 0,
-   "duration": 188,
-   "params": {
-    "particle": "minecraft:reverse_portal",
-    "shape": "sphere",
-    "actor": "w0",
-    "at": [
-     0,
-     2.9,
-     0
-    ],
-    "size": 4.06,
-    "count": 5.9,
-    "speed": 0.03
-   }
-  },
-  {
-   "id": "action_13",
-   "type": "action",
-   "start": 0,
-   "duration": 1,
-   "params": {
-    "actor": "ref",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_14",
-   "type": "action",
-   "start": 187,
-   "duration": 1,
-   "params": {
-    "actor": "ref",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "action_15",
-   "type": "action",
-   "start": 0,
-   "duration": 1,
-   "params": {
-    "actor": "w0",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_16",
-   "type": "action",
-   "start": 187,
-   "duration": 1,
-   "params": {
-    "actor": "w0",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "camera_17",
+   "id": "camera_11",
    "type": "camera",
    "start": 0,
    "duration": 188,
@@ -294,221 +190,28 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 26.5,
-      "y": 204.6,
-      "z": -9,
-      "yaw": 1.909,
-      "pitch": 28.059,
+      "x": -4.6,
+      "y": 202.6,
+      "z": -17,
+      "yaw": 132.274,
+      "pitch": 3.848,
       "roll": 0.0
      },
      {
-      "x": 26.2,
-      "y": 203.4,
-      "z": -7.4,
-      "yaw": 0.699,
-      "pitch": 15.667,
+      "x": -5.2,
+      "y": 202.6,
+      "z": -16.4,
+      "yaw": 124.38,
+      "pitch": 4.965,
       "roll": 0.0
      }
     ],
-    "fov": 54,
+    "fov": 56,
     "easing": "linear"
    }
   },
   {
-   "id": "mirage_18",
-   "type": "mirage",
-   "start": 188,
-   "duration": 184,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:hz_cracks0",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "wave_19",
-   "type": "wave",
-   "start": 188,
-   "duration": 28,
-   "params": {
-    "at": [
-     0,
-     200.1,
-     0
-    ],
-    "radius": 10,
-    "height": 1.2,
-    "color": "#A855F7"
-   }
-  },
-  {
-   "id": "shake_20",
-   "type": "shake",
-   "start": 188,
-   "duration": 14,
-   "params": {
-    "intensity": 0.5
-   }
-  },
-  {
-   "id": "mirage_21",
-   "type": "mirage",
-   "start": 222,
-   "duration": 150,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:hz_cracks1",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "wave_22",
-   "type": "wave",
-   "start": 222,
-   "duration": 28,
-   "params": {
-    "at": [
-     0,
-     200.1,
-     0
-    ],
-    "radius": 19,
-    "height": 1.2,
-    "color": "#A855F7"
-   }
-  },
-  {
-   "id": "shake_23",
-   "type": "shake",
-   "start": 222,
-   "duration": 14,
-   "params": {
-    "intensity": 0.7
-   }
-  },
-  {
-   "id": "mirage_24",
-   "type": "mirage",
-   "start": 256,
-   "duration": 116,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:hz_cracks2",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "wave_25",
-   "type": "wave",
-   "start": 256,
-   "duration": 28,
-   "params": {
-    "at": [
-     0,
-     200.1,
-     0
-    ],
-    "radius": 28,
-    "height": 1.2,
-    "color": "#A855F7"
-   }
-  },
-  {
-   "id": "shake_26",
-   "type": "shake",
-   "start": 256,
-   "duration": 14,
-   "params": {
-    "intensity": 0.9
-   }
-  },
-  {
-   "id": "mirage_27",
-   "type": "mirage",
-   "start": 288,
-   "duration": 84,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:hz_cracks3",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "wave_28",
-   "type": "wave",
-   "start": 288,
-   "duration": 28,
-   "params": {
-    "at": [
-     0,
-     200.1,
-     0
-    ],
-    "radius": 37,
-    "height": 1.2,
-    "color": "#A855F7"
-   }
-  },
-  {
-   "id": "shake_29",
-   "type": "shake",
-   "start": 288,
-   "duration": 14,
-   "params": {
-    "intensity": 1.1
-   }
-  },
-  {
-   "id": "animation_30",
-   "type": "animation",
-   "start": 188,
-   "duration": 184,
-   "params": {
-    "actor": "c0",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "animation_31",
-   "type": "animation",
-   "start": 188,
-   "duration": 184,
-   "params": {
-    "actor": "c1",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "animation_32",
-   "type": "animation",
-   "start": 188,
-   "duration": 184,
-   "params": {
-    "actor": "c2",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "camera_33",
+   "id": "camera_12",
    "type": "camera",
    "start": 188,
    "duration": 68,
@@ -516,19 +219,19 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -9,
-      "y": 207.5,
-      "z": -10,
-      "yaw": -36.87,
-      "pitch": 26.565,
+      "x": -6.6,
+      "y": 202.6,
+      "z": -23.5,
+      "yaw": 15.767,
+      "pitch": -10.268,
       "roll": 0.0
      },
      {
-      "x": -6,
-      "y": 205.5,
-      "z": -11,
-      "yaw": -23.199,
-      "pitch": 19.854,
+      "x": -7.6,
+      "y": 202.7,
+      "z": -22,
+      "yaw": 11.31,
+      "pitch": -13.395,
       "roll": 0.0
      }
     ],
@@ -537,195 +240,133 @@
    }
   },
   {
-   "id": "particles_34",
-   "type": "particles",
-   "start": 210,
-   "duration": 162,
-   "params": {
-    "particle": "minecraft:reverse_portal",
-    "shape": "disc",
-    "at": [
-     0,
-     200.4,
-     0
-    ],
-    "size": 12,
-    "count": 16,
-    "rise": 0.12
-   }
-  },
-  {
-   "id": "particles_35",
-   "type": "particles",
+   "id": "glow_13",
+   "type": "glow",
    "start": 188,
-   "duration": 184,
+   "duration": 68,
    "params": {
-    "particle": "minecraft:end_rod",
-    "shape": "disc",
     "at": [
-     0,
-     200.3,
-     0
+     -9,
+     205,
+     -15
     ],
-    "size": 9,
-    "count": 1.5,
-    "rise": 0.1,
-    "speed": 0.01
+    "size": 3,
+    "color": "#8B5CF6",
+    "intensity": 0.5
    }
   },
   {
-   "id": "mirage_36",
+   "id": "mirage_14",
    "type": "mirage",
-   "start": 0,
-   "duration": 372,
+   "start": 256,
+   "duration": 116,
    "params": {
     "shape": "model",
-    "model": "echocinematic:hz_hall",
+    "model": "echocinematic:hz_sigil",
     "at": [
      0,
-     200,
-     -110
+     192,
+     20
     ]
    }
   },
   {
-   "id": "fog_37",
-   "type": "fog",
+   "id": "animation_15",
+   "type": "animation",
    "start": 256,
    "duration": 116,
    "params": {
-    "color": "#120A22",
-    "near": 16,
-    "far": 80,
-    "fadeIn": 0,
-    "fadeOut": 0
-   }
-  },
-  {
-   "id": "camera_38",
-   "type": "camera",
-   "start": 256,
-   "duration": 46,
-   "params": {
-    "mode": "cinematic",
-    "points": [
-     {
-      "x": 0,
-      "y": 214,
-      "z": -14,
-      "yaw": 0.0,
-      "pitch": 45.0,
-      "roll": 0.0
-     },
-     {
-      "x": 0,
-      "y": 201.2,
-      "z": -1.4,
-      "yaw": 0.0,
-      "pitch": 40.601,
-      "roll": 50.0
-     }
-    ],
-    "fov": 70,
-    "easing": "ease_in"
-   }
-  },
-  {
-   "id": "flash_39",
-   "type": "flash",
-   "start": 300,
-   "duration": 8,
-   "params": {
-    "color": "#B98CFF",
-    "intensity": 0.9
-   }
-  },
-  {
-   "id": "animation_40",
-   "type": "animation",
-   "start": 302,
-   "duration": 70,
-   "params": {
-    "actor": "w",
-    "animation": "turnhead",
+    "actor": "lev",
+    "animation": "wonder",
     "animSpeed": 1
    }
   },
   {
-   "id": "particles_41",
+   "id": "animation_16",
+   "type": "animation",
+   "start": 256,
+   "duration": 116,
+   "params": {
+    "actor": "w",
+    "animation": "stand",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "particles_17",
    "type": "particles",
-   "start": 302,
-   "duration": 70,
+   "start": 256,
+   "duration": 116,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
     "actor": "w",
     "at": [
      0,
-     2.6,
+     6,
      0
     ],
-    "size": 3.6399999999999997,
-    "count": 5.6,
+    "size": 8.399999999999999,
+    "count": 9,
     "speed": 0.03
    }
   },
   {
-   "id": "glow_42",
-   "type": "glow",
-   "start": 302,
-   "duration": 70,
-   "params": {
-    "at": [
-     0,
-     206,
-     -97
-    ],
-    "size": 9,
-    "color": "#8B5CF6",
-    "intensity": 0.5
-   }
-  },
-  {
-   "id": "camera_43",
+   "id": "camera_18",
    "type": "camera",
-   "start": 302,
-   "duration": 70,
+   "start": 256,
+   "duration": 58,
    "params": {
     "mode": "cinematic",
     "points": [
      {
-      "x": 1.4,
-      "y": 204.7,
-      "z": -108.6,
-      "yaw": 14.036,
-      "pitch": -0.496,
+      "x": 1.6,
+      "y": 201.5,
+      "z": -36,
+      "yaw": 4.677,
+      "pitch": -13.991,
       "roll": 0.0
      },
      {
-      "x": 0.3,
-      "y": 204.8,
-      "z": -106.0,
-      "yaw": 5.711,
-      "pitch": -0.95,
+      "x": 1.2,
+      "y": 201.3,
+      "z": -35,
+      "yaw": 1.528,
+      "pitch": -15.755,
       "roll": 0.0
      }
     ],
-    "fov": 46,
-    "easing": "ease_in",
-    "fovTo": 38
+    "fov": 66,
+    "easing": "linear"
    }
   },
   {
-   "id": "distort_44",
-   "type": "distort",
-   "start": 330,
-   "duration": 42,
+   "id": "camera_19",
+   "type": "camera",
+   "start": 314,
+   "duration": 58,
    "params": {
-    "intensity": 0.5,
-    "chromatic": 0.8,
-    "fadeIn": 30,
-    "fadeOut": 0
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 0,
+      "y": 250,
+      "z": 28,
+      "yaw": 0.0,
+      "pitch": -29.197,
+      "roll": 0.0
+     },
+     {
+      "x": 0,
+      "y": 254,
+      "z": 34,
+      "yaw": 0.0,
+      "pitch": -29.745,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear"
    }
   }
  ],
@@ -788,33 +429,33 @@
     ]
    }
   },
-  "fear": {
-   "length": 30,
+  "wonder": {
+   "length": 60,
    "loop": true,
    "bones": {
     "head": [
      {
       "t": 0,
       "rot": [
-       -30,
+       -34,
        0,
-       2
+       3
       ]
      },
      {
-      "t": 15.0,
+      "t": 30.0,
       "rot": [
-       -32,
+       -38,
        0,
-       -2
+       -3
       ]
      },
      {
-      "t": 30,
+      "t": 60,
       "rot": [
-       -30,
+       -34,
        0,
-       2
+       3
       ]
      }
     ],
@@ -822,25 +463,25 @@
      {
       "t": 0,
       "rot": [
-       -105,
-       -20,
-       0
+       -6,
+       0,
+       6
       ]
      },
      {
-      "t": 15.0,
+      "t": 30.0,
       "rot": [
-       -112,
-       -20,
-       0
+       -6,
+       0,
+       8
       ]
      },
      {
-      "t": 30,
+      "t": 60,
       "rot": [
-       -105,
-       -20,
-       0
+       -6,
+       0,
+       6
       ]
      }
     ],
@@ -848,121 +489,83 @@
      {
       "t": 0,
       "rot": [
-       -100,
-       20,
-       0
+       -6,
+       0,
+       -6
       ]
      },
      {
-      "t": 15.0,
+      "t": 30.0,
       "rot": [
-       -106,
-       20,
-       0
+       -6,
+       0,
+       -8
       ]
      },
      {
-      "t": 30,
+      "t": 60,
       "rot": [
-       -100,
-       20,
-       0
+       -6,
+       0,
+       -6
       ]
      }
     ]
    }
   },
-  "invert": {
-   "length": 90,
+  "touch": {
+   "length": 70,
    "loop": true,
    "bones": {
-    "root": [
-     {
-      "t": 0,
-      "rot": [
-       0,
-       0,
-       180
-      ]
-     }
-    ],
     "right_arm": [
      {
       "t": 0,
       "rot": [
-       -8,
-       0,
-       12
+       -86,
+       -4,
+       0
+      ]
+     },
+     {
+      "t": 35.0,
+      "rot": [
+       -90,
+       -4,
+       0
+      ]
+     },
+     {
+      "t": 70,
+      "rot": [
+       -86,
+       -4,
+       0
       ]
      }
     ],
-    "left_arm": [
-     {
-      "t": 0,
-      "rot": [
-       -8,
-       0,
-       -12
-      ]
-     }
-    ]
-   }
-  },
-  "turnhead": {
-   "length": 50,
-   "loop": false,
-   "bones": {
     "head": [
      {
       "t": 0,
       "rot": [
-       4,
-       88,
-       0
-      ]
-     },
-     {
-      "t": 16,
-      "rot": [
-       4,
-       84,
-       0
-      ]
-     },
-     {
-      "t": 34,
-      "rot": [
-       6,
+       -6,
        0,
        0
       ]
      },
      {
-      "t": 50,
+      "t": 35.0,
       "rot": [
-       6,
+       -9,
        0,
        0
       ]
-     }
-    ],
-    "right_arm": [
+     },
      {
-      "t": 0,
+      "t": 70,
       "rot": [
-       -8,
+       -6,
        0,
-       10
-      ]
-     }
-    ],
-    "left_arm": [
-     {
-      "t": 0,
-      "rot": [
-       -8,
-       0,
-       -10
+       0
       ]
      }
     ]

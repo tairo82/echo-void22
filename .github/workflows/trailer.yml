@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scene: [ov_01, ov_02, ov_03, ov_04, ov_05, ov_06, ov_07, ov_08, ov_09, ov_10, ov_11, ov_12, ov_13, ov_14]
+        scene: [ov_01, ov_02, ov_03, ov_04, ov_05, ov_06, ov_07, ov_08, ov_09, ov_10, ov_11, ov_12, ov_13, ov_14, ov_15, ov_16, ov_17, ov_18, ov_19, ov_20]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -22,7 +22,7 @@ jobs:
         env: { LIBGL_ALWAYS_SOFTWARE: "1", ALSOFT_DRIVERS: "null", MOVIE: "${{ matrix.scene }} 10 640 360 draft 1" }
         run: |
           mkdir -p run-client
-          printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
+          printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\ngamma:1.0\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
           timeout 330m xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runSmokeClient --stacktrace
       - name: report
         if: always()

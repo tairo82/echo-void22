@@ -69,7 +69,7 @@ public final class Actor {
         a.skin = Json.str(o, "skin", a.skin);
         a.slim = Json.bool(o, "slim", false);
         a.showName = Json.bool(o, "showName", false);
-        a.scale = Math.max(0.1, Math.min(8, Json.num(o, "scale", 1)));
+        a.scale = Math.max(0.1, Math.min(16, Json.num(o, "scale", 1)));
         a.pos = Json.vec(o.get("pos"), Vec3d.ZERO);
         a.yaw = (float) Json.num(o, "yaw", 0);
         a.hidden = Json.bool(o, "hidden", false);
