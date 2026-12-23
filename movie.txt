@@ -1,1 +1,1 @@
-mona_liza 15 360 640 draft 2
+mona_liza 30 1080 1920 high 10
