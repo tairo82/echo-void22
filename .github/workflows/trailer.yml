@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scene: [ov_10]
+        include: [{scene: ov_01, frames: 525}, {scene: ov_02, frames: 516}, {scene: ov_03, frames: 705}, {scene: ov_04, frames: 351}, {scene: ov_05, frames: 378}, {scene: ov_06, frames: 273}, {scene: ov_07, frames: 105}, {scene: ov_08, frames: 807}, {scene: ov_09, frames: 270}, {scene: ov_10, frames: 171}, {scene: ov_11, frames: 150}, {scene: ov_12, frames: 156}, {scene: ov_13, frames: 153}, {scene: ov_14, frames: 150}, {scene: ov_15, frames: 150}, {scene: ov_16, frames: 351}, {scene: ov_17, frames: 603}, {scene: ov_18, frames: 306}, {scene: ov_19, frames: 387}, {scene: ov_20, frames: 981}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -29,4 +29,4 @@ jobs:
         run: |
           grep -hE 'SMOKE|Декорация|Запись|/(ERROR|FATAL)\]' run-client/logs/latest.log | cut -c1-300 | head -60 || true
           cat run-client/crash-reports/*.txt 2>/dev/null | head -80 || true
-          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -c:v libx264 -preset medium -crf 18 -maxrate 16000k -bufsize 32000k -pix_fmt yuv420p -g 30 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; ffmpeg -i /tmp/out.mp4 -vf scale=480:-1,mpdecimate=hi=200:lo=100:frac=0.05 -an -f null - 2>&1 | grep -o 'frame= *[0-9]*' | tail -1 | sed 's/^/UNIQ /'; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done
+          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -frames:v ${{ matrix.frames }} -c:v libx264 -preset medium -crf 18 -maxrate 13000k -bufsize 26000k -pix_fmt yuv420p -g 30 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; ffmpeg -i /tmp/out.mp4 -vf scale=480:-1,mpdecimate=hi=200:lo=100:frac=0.05 -an -f null - 2>&1 | grep -o 'frame= *[0-9]*' | tail -1 | sed 's/^/UNIQ /'; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done

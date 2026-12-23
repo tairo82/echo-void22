@@ -109,17 +109,6 @@
    }
   },
   {
-   "id": "animation_8",
-   "type": "animation",
-   "start": 0,
-   "duration": 310,
-   "params": {
-    "actor": "w",
-    "animation": "turnhead",
-    "animSpeed": 1
-   }
-  },
-  {
    "id": "particles_9",
    "type": "particles",
    "start": 0,
@@ -139,7 +128,19 @@
    }
   },
   {
-   "id": "glow_10",
+   "id": "animation_10",
+   "type": "animation",
+   "start": 242,
+   "duration": 68,
+   "params": {
+    "actor": "w",
+    "animation": "turnhead",
+    "animSpeed": 1,
+    "hold": true
+   }
+  },
+  {
+   "id": "glow_11",
    "type": "glow",
    "start": 0,
    "duration": 310,
@@ -155,7 +156,7 @@
    }
   },
   {
-   "id": "camera_11",
+   "id": "camera_12",
    "type": "camera",
    "start": 0,
    "duration": 310,
@@ -185,7 +186,7 @@
    }
   },
   {
-   "id": "distort_12",
+   "id": "distort_13",
    "type": "distort",
    "start": 268,
    "duration": 42,

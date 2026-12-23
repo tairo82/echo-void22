@@ -41,6 +41,7 @@ public final class Ambience {
     private static final class Placed {
         final Deque<Map.Entry<BlockPos, BlockState>> pending = new ArrayDeque<>();
         final Map<BlockPos, BlockState> original = new LinkedHashMap<>();
+        final Map<BlockPos, BlockState> wanted = new HashMap<>();
         String signature;
         boolean onlyAir;
     }
@@ -112,6 +113,14 @@ public final class Ambience {
             undo(e.getValue());
             return true;
         });
+        // Сервер мог прислать чанк заново и стереть декорацию: такие блоки ставим ещё раз.
+        if (level.getGameTime() % 20 == 0) for (Placed p : placed.values()) {
+            if (!p.pending.isEmpty()) continue;
+            for (Map.Entry<BlockPos, BlockState> e : p.original.entrySet()) {
+                BlockState want = p.wanted.get(e.getKey());
+                if (want != e.getValue() && level.hasChunkAt(e.getKey()) && level.getBlockState(e.getKey()) == e.getValue()) p.pending.add(Map.entry(e.getKey(), want));
+            }
+        }
         int budget = BLOCKS_PER_TICK;
         for (Placed p : placed.values()) {
             for (int n = p.pending.size(); n > 0 && budget > 0; n--, budget--) {
@@ -120,6 +129,7 @@ public final class Ambience {
                 BlockState old = level.getBlockState(b.getKey());
                 if (old.hasBlockEntity() || p.onlyAir && !old.isAir()) continue; // сундуки и подобное не подменяем
                 p.original.put(b.getKey(), old);
+                p.wanted.put(b.getKey(), b.getValue());
                 level.setBlock(b.getKey(), b.getValue(), FLAGS);
             }
         }
