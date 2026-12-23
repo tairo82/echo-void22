@@ -1,12 +1,12 @@
 {
  "scene": "ov_20",
  "title": "Эхо Надзирателя, часть 20",
- "duration": 774,
+ "duration": 894,
  "absolute": true,
  "anchor": [
   0,
-  200,
-  -4
+  220,
+  14
  ],
  "actors": [
   {
@@ -119,7 +119,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 774,
+   "duration": 894,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -131,7 +131,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 774,
+   "duration": 894,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -142,7 +142,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 774,
+   "duration": 894,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -153,7 +153,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 774,
+   "duration": 894,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_city",
@@ -168,7 +168,7 @@
    "id": "mirage_5",
    "type": "mirage",
    "start": 0,
-   "duration": 774,
+   "duration": 894,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_city_lit",
@@ -183,7 +183,7 @@
    "id": "mirage_6",
    "type": "mirage",
    "start": 0,
-   "duration": 774,
+   "duration": 894,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_sigil",
@@ -197,7 +197,7 @@
   {
    "id": "flash_7",
    "type": "flash",
-   "start": 424,
+   "start": 544,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -207,7 +207,7 @@
   {
    "id": "flash_8",
    "type": "flash",
-   "start": 457,
+   "start": 577,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -217,7 +217,7 @@
   {
    "id": "flash_9",
    "type": "flash",
-   "start": 490,
+   "start": 610,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -227,7 +227,7 @@
   {
    "id": "flash_10",
    "type": "flash",
-   "start": 518,
+   "start": 638,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -237,7 +237,7 @@
   {
    "id": "flash_11",
    "type": "flash",
-   "start": 557,
+   "start": 677,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -247,7 +247,7 @@
   {
    "id": "flash_12",
    "type": "flash",
-   "start": 590,
+   "start": 710,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -257,7 +257,7 @@
   {
    "id": "flash_13",
    "type": "flash",
-   "start": 624,
+   "start": 744,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -267,7 +267,7 @@
   {
    "id": "flash_14",
    "type": "flash",
-   "start": 646,
+   "start": 766,
    "duration": 10,
    "params": {
     "color": "#7C3AED",
@@ -278,7 +278,7 @@
    "id": "time_15",
    "type": "time",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "from": 18000,
     "to": 18000
@@ -288,7 +288,7 @@
    "id": "fog_16",
    "type": "fog",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "color": "#1B1030",
     "near": 60,
@@ -301,7 +301,7 @@
    "id": "exposure_17",
    "type": "exposure",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "brightness": 2.0,
     "tint": "#D6C8FF",
@@ -313,7 +313,7 @@
    "id": "flash_18",
    "type": "flash",
    "start": 0,
-   "duration": 136,
+   "duration": 256,
    "params": {
     "color": "#E9D8FF",
     "intensity": 1
@@ -323,7 +323,7 @@
    "id": "animation_19",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "w",
     "animation": "open",
@@ -334,7 +334,7 @@
    "id": "particles_20",
    "type": "particles",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -353,7 +353,7 @@
    "id": "animation_21",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p0",
     "animation": "wonder",
@@ -364,7 +364,7 @@
    "id": "animation_22",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p1",
     "animation": "wonder",
@@ -375,7 +375,7 @@
    "id": "animation_23",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p2",
     "animation": "wonder",
@@ -386,7 +386,7 @@
    "id": "animation_24",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p3",
     "animation": "wonder",
@@ -397,7 +397,7 @@
    "id": "animation_25",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p4",
     "animation": "wonder",
@@ -408,7 +408,7 @@
    "id": "animation_26",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p5",
     "animation": "wonder",
@@ -419,7 +419,7 @@
    "id": "animation_27",
    "type": "animation",
    "start": 0,
-   "duration": 358,
+   "duration": 478,
    "params": {
     "actor": "p6",
     "animation": "wonder",
@@ -430,7 +430,7 @@
    "id": "camera_28",
    "type": "camera",
    "start": 0,
-   "duration": 190,
+   "duration": 310,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -460,7 +460,7 @@
    "id": "wave_29",
    "type": "wave",
    "start": 0,
-   "duration": 160,
+   "duration": 280,
    "params": {
     "at": [
      0,
@@ -476,7 +476,7 @@
    "id": "shake_30",
    "type": "shake",
    "start": 0,
-   "duration": 132,
+   "duration": 252,
    "params": {
     "intensity": 0.8
    }
@@ -484,7 +484,7 @@
   {
    "id": "wave_31",
    "type": "wave",
-   "start": 156,
+   "start": 276,
    "duration": 40,
    "params": {
     "at": [
@@ -500,7 +500,7 @@
   {
    "id": "shake_32",
    "type": "shake",
-   "start": 156,
+   "start": 276,
    "duration": 12,
    "params": {
     "intensity": 0.8
@@ -509,7 +509,7 @@
   {
    "id": "wave_33",
    "type": "wave",
-   "start": 190,
+   "start": 310,
    "duration": 40,
    "params": {
     "at": [
@@ -525,7 +525,7 @@
   {
    "id": "shake_34",
    "type": "shake",
-   "start": 190,
+   "start": 310,
    "duration": 12,
    "params": {
     "intensity": 0.8
@@ -534,7 +534,7 @@
   {
    "id": "wave_35",
    "type": "wave",
-   "start": 232,
+   "start": 352,
    "duration": 40,
    "params": {
     "at": [
@@ -550,7 +550,7 @@
   {
    "id": "shake_36",
    "type": "shake",
-   "start": 232,
+   "start": 352,
    "duration": 12,
    "params": {
     "intensity": 0.8
@@ -559,7 +559,7 @@
   {
    "id": "wave_37",
    "type": "wave",
-   "start": 273,
+   "start": 393,
    "duration": 40,
    "params": {
     "at": [
@@ -575,7 +575,7 @@
   {
    "id": "shake_38",
    "type": "shake",
-   "start": 273,
+   "start": 393,
    "duration": 12,
    "params": {
     "intensity": 0.8
@@ -584,7 +584,7 @@
   {
    "id": "wave_39",
    "type": "wave",
-   "start": 324,
+   "start": 444,
    "duration": 40,
    "params": {
     "at": [
@@ -600,7 +600,7 @@
   {
    "id": "shake_40",
    "type": "shake",
-   "start": 324,
+   "start": 444,
    "duration": 12,
    "params": {
     "intensity": 0.8
@@ -609,7 +609,7 @@
   {
    "id": "flash_41",
    "type": "flash",
-   "start": 190,
+   "start": 310,
    "duration": 9,
    "params": {
     "color": "#B98CFF",
@@ -619,7 +619,7 @@
   {
    "id": "camera_42",
    "type": "camera",
-   "start": 190,
+   "start": 310,
    "duration": 42,
    "params": {
     "mode": "cinematic",
@@ -648,7 +648,7 @@
   {
    "id": "flash_43",
    "type": "flash",
-   "start": 232,
+   "start": 352,
    "duration": 9,
    "params": {
     "color": "#B98CFF",
@@ -658,25 +658,25 @@
   {
    "id": "camera_44",
    "type": "camera",
-   "start": 232,
+   "start": 352,
    "duration": 41,
    "params": {
     "mode": "cinematic",
     "points": [
      {
-      "x": 22,
-      "y": 214,
-      "z": -30,
-      "yaw": 17.928,
-      "pitch": -24.12,
+      "x": 1.5,
+      "y": 202.2,
+      "z": -38.5,
+      "yaw": 1.254,
+      "pitch": -23.506,
       "roll": 0.0
      },
      {
-      "x": 14,
-      "y": 220,
-      "z": -26,
-      "yaw": 11.976,
-      "pitch": -23.972,
+      "x": 0.8,
+      "y": 202.4,
+      "z": -37,
+      "yaw": 0.628,
+      "pitch": -29.676,
       "roll": 0.0
      }
     ],
@@ -687,7 +687,7 @@
   {
    "id": "flash_45",
    "type": "flash",
-   "start": 273,
+   "start": 393,
    "duration": 9,
    "params": {
     "color": "#B98CFF",
@@ -697,7 +697,7 @@
   {
    "id": "camera_46",
    "type": "camera",
-   "start": 273,
+   "start": 393,
    "duration": 51,
    "params": {
     "mode": "cinematic",
@@ -726,7 +726,7 @@
   {
    "id": "flash_47",
    "type": "flash",
-   "start": 324,
+   "start": 444,
    "duration": 9,
    "params": {
     "color": "#B98CFF",
@@ -736,7 +736,7 @@
   {
    "id": "camera_48",
    "type": "camera",
-   "start": 324,
+   "start": 444,
    "duration": 34,
    "params": {
     "mode": "cinematic",
@@ -765,7 +765,7 @@
   {
    "id": "flash_49",
    "type": "flash",
-   "start": 358,
+   "start": 478,
    "duration": 10,
    "params": {
     "color": "#E9D8FF",
@@ -775,7 +775,7 @@
   {
    "id": "fade_50",
    "type": "fade",
-   "start": 361,
+   "start": 481,
    "duration": 413,
    "params": {
     "mode": "hold",
@@ -785,7 +785,7 @@
   {
    "id": "title_51",
    "type": "title",
-   "start": 366,
+   "start": 486,
    "duration": 120,
    "params": {
     "text": "ЭТО ТОЛЬКО НАЧАЛО",
@@ -800,7 +800,7 @@
   {
    "id": "image_52",
    "type": "image",
-   "start": 506,
+   "start": 626,
    "duration": 252,
    "params": {
     "texture": "echocinematic:textures/gui/logo.png",

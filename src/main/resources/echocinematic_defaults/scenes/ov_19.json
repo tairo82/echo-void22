@@ -1,7 +1,7 @@
 {
  "scene": "ov_19",
  "title": "Эхо Надзирателя, часть 19",
- "duration": 378,
+ "duration": 498,
  "absolute": true,
  "anchor": [
   0,
@@ -132,7 +132,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -144,7 +144,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -155,7 +155,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -166,7 +166,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_tower",
@@ -181,7 +181,7 @@
    "id": "time_5",
    "type": "time",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "from": 18000,
     "to": 18000
@@ -191,7 +191,7 @@
    "id": "fog_6",
    "type": "fog",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "color": "#1B1030",
     "near": 60,
@@ -204,9 +204,9 @@
    "id": "exposure_7",
    "type": "exposure",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
-    "brightness": 2.1,
+    "brightness": 2.4,
     "tint": "#D6C8FF",
     "fadeIn": 0,
     "fadeOut": 0
@@ -216,7 +216,7 @@
    "id": "animation_8",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s0",
     "animation": "wonder",
@@ -227,7 +227,7 @@
    "id": "animation_9",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s1",
     "animation": "wonder",
@@ -238,7 +238,7 @@
    "id": "animation_10",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s2",
     "animation": "fear",
@@ -249,7 +249,7 @@
    "id": "animation_11",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s3",
     "animation": "wonder",
@@ -260,7 +260,7 @@
    "id": "animation_12",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s4",
     "animation": "wonder",
@@ -271,7 +271,7 @@
    "id": "animation_13",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s5",
     "animation": "fear",
@@ -282,7 +282,7 @@
    "id": "animation_14",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s6",
     "animation": "wonder",
@@ -293,7 +293,7 @@
    "id": "animation_15",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "s7",
     "animation": "wonder",
@@ -304,7 +304,7 @@
    "id": "particles_16",
    "type": "particles",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "particle": "minecraft:end_rod",
     "shape": "sphere",
@@ -322,7 +322,7 @@
    "id": "particles_17",
    "type": "particles",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -340,7 +340,7 @@
    "id": "flash_18",
    "type": "flash",
    "start": 0,
-   "duration": 129,
+   "duration": 249,
    "params": {
     "color": "#B98CFF",
     "intensity": 0.6
@@ -350,7 +350,7 @@
    "id": "animation_19",
    "type": "animation",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "actor": "w",
     "animation": "open",
@@ -361,7 +361,7 @@
    "id": "particles_20",
    "type": "particles",
    "start": 0,
-   "duration": 378,
+   "duration": 498,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -380,7 +380,7 @@
    "id": "camera_21",
    "type": "camera",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -448,7 +448,7 @@
   {
    "id": "flash_22",
    "type": "flash",
-   "start": 222,
+   "start": 342,
    "duration": 9,
    "params": {
     "color": "#B98CFF",
@@ -458,7 +458,7 @@
   {
    "id": "camera_23",
    "type": "camera",
-   "start": 222,
+   "start": 342,
    "duration": 58,
    "params": {
     "mode": "cinematic",
@@ -488,7 +488,7 @@
   {
    "id": "distort_24",
    "type": "distort",
-   "start": 240,
+   "start": 360,
    "duration": 40,
    "params": {
     "intensity": 0.6,
@@ -500,7 +500,7 @@
   {
    "id": "shake_25",
    "type": "shake",
-   "start": 248,
+   "start": 368,
    "duration": 32,
    "params": {
     "intensity": 0.8
@@ -509,7 +509,7 @@
   {
    "id": "action_26",
    "type": "action",
-   "start": 278,
+   "start": 398,
    "duration": 2,
    "params": {
     "actor": "w",
@@ -519,7 +519,7 @@
   {
    "id": "flash_27",
    "type": "flash",
-   "start": 277,
+   "start": 397,
    "duration": 12,
    "params": {
     "color": "#A855F7",
@@ -529,7 +529,7 @@
   {
    "id": "particles_28",
    "type": "particles",
-   "start": 274,
+   "start": 394,
    "duration": 14,
    "params": {
     "particle": "minecraft:reverse_portal",
@@ -547,7 +547,7 @@
   {
    "id": "fade_29",
    "type": "fade",
-   "start": 281,
+   "start": 401,
    "duration": 97,
    "params": {
     "mode": "hold",
@@ -557,7 +557,7 @@
   {
    "id": "title_30",
    "type": "title",
-   "start": 289,
+   "start": 409,
    "duration": 83,
    "params": {
     "text": "ВЫ ДУМАЛИ, ЧТО ЭТО КОНЕЦ?",

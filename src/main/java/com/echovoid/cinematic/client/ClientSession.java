@@ -98,6 +98,7 @@ public final class ClientSession implements TargetResolver {
         partial = partialTick;
         time = Math.min(scene.duration, paused || Minecraft.getInstance().isPaused() ? clock : clock + partialTick);
         fx = effects.sample(time);
+        ambience.dayTime();
         CameraPose p = camera.sample(time, this);
         pose = new CameraPose(p.pos().add(origin.x, origin.y, origin.z), p.yaw(), p.pitch(), p.roll(), p.fov(), p.dof(), p.focus());
         if (!FreeCam.active()) CameraRig.apply(pose);

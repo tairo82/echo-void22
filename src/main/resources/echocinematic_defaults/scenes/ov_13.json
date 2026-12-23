@@ -1,7 +1,7 @@
 {
  "scene": "ov_13",
  "title": "Эхо Надзирателя, часть 13",
- "duration": 222,
+ "duration": 342,
  "absolute": true,
  "anchor": [
   0,
@@ -41,7 +41,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -53,7 +53,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -64,7 +64,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -75,7 +75,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_tower",
@@ -90,7 +90,7 @@
    "id": "time_5",
    "type": "time",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "from": 18000,
     "to": 18000
@@ -100,7 +100,7 @@
    "id": "fog_6",
    "type": "fog",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "color": "#1B1030",
     "near": 50,
@@ -113,7 +113,7 @@
    "id": "exposure_7",
    "type": "exposure",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "brightness": 2.0,
     "tint": "#D6C8FF",
@@ -125,7 +125,7 @@
    "id": "flash_8",
    "type": "flash",
    "start": 0,
-   "duration": 129,
+   "duration": 249,
    "params": {
     "color": "#B98CFF",
     "intensity": 0.4
@@ -135,7 +135,7 @@
    "id": "animation_9",
    "type": "animation",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "actor": "grom",
     "animation": "wonder",
@@ -146,7 +146,7 @@
    "id": "animation_10",
    "type": "animation",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "actor": "w3",
     "animation": "stand",
@@ -157,7 +157,7 @@
    "id": "particles_11",
    "type": "particles",
    "start": 0,
-   "duration": 222,
+   "duration": 342,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -176,7 +176,7 @@
    "id": "camera_12",
    "type": "camera",
    "start": 0,
-   "duration": 170,
+   "duration": 290,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -204,7 +204,7 @@
   {
    "id": "camera_13",
    "type": "camera",
-   "start": 170,
+   "start": 290,
    "duration": 52,
    "params": {
     "mode": "cinematic",

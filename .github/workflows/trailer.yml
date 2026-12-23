@@ -29,4 +29,4 @@ jobs:
         run: |
           grep -hE 'SMOKE|Декорация|Запись|/(ERROR|FATAL)\]' run-client/logs/latest.log | cut -c1-300 | head -60 || true
           cat run-client/crash-reports/*.txt 2>/dev/null | head -80 || true
-          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 6 -i "$f" -an -c:v libx264 -preset medium -crf 18 -maxrate 2500k -bufsize 5000k -pix_fmt yuv420p -g 10 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done
+          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -c:v libx264 -preset medium -crf 18 -maxrate 2500k -bufsize 5000k -pix_fmt yuv420p -g 10 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done

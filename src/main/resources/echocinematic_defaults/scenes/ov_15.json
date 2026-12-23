@@ -1,11 +1,11 @@
 {
  "scene": "ov_15",
  "title": "Эхо Надзирателя, часть 15",
- "duration": 220,
+ "duration": 340,
  "absolute": true,
  "anchor": [
   0,
-  200,
+  234,
   -1
  ],
  "actors": [
@@ -145,7 +145,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -157,7 +157,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -168,7 +168,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -179,7 +179,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_hall",
@@ -194,7 +194,7 @@
    "id": "time_5",
    "type": "time",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "from": 18000,
     "to": 18000
@@ -204,7 +204,7 @@
    "id": "fog_6",
    "type": "fog",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "color": "#120A22",
     "near": 14,
@@ -217,7 +217,7 @@
    "id": "exposure_7",
    "type": "exposure",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "brightness": 1.9,
     "tint": "#D6C8FF",
@@ -229,7 +229,7 @@
    "id": "particles_8",
    "type": "particles",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "particle": "minecraft:end_rod",
     "shape": "disc",
@@ -248,7 +248,7 @@
    "id": "particles_9",
    "type": "particles",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "particle": "minecraft:portal",
     "shape": "column",
@@ -266,7 +266,7 @@
    "id": "glow_10",
    "type": "glow",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "at": [
      0,
@@ -282,7 +282,7 @@
    "id": "animation_11",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_0",
     "animation": "touch",
@@ -293,7 +293,7 @@
    "id": "animation_12",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_1",
     "animation": "touch",
@@ -304,7 +304,7 @@
    "id": "animation_13",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_2",
     "animation": "touch",
@@ -315,7 +315,7 @@
    "id": "animation_14",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_3",
     "animation": "touch",
@@ -326,7 +326,7 @@
    "id": "animation_15",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_4",
     "animation": "touch",
@@ -337,7 +337,7 @@
    "id": "animation_16",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_5",
     "animation": "touch",
@@ -348,7 +348,7 @@
    "id": "animation_17",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_6",
     "animation": "touch",
@@ -359,7 +359,7 @@
    "id": "animation_18",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_7",
     "animation": "touch",
@@ -370,7 +370,7 @@
    "id": "animation_19",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_8",
     "animation": "touch",
@@ -381,7 +381,7 @@
    "id": "animation_20",
    "type": "animation",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "actor": "sh_9",
     "animation": "touch",
@@ -392,7 +392,7 @@
    "id": "camera_21",
    "type": "camera",
    "start": 0,
-   "duration": 194,
+   "duration": 314,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -460,7 +460,7 @@
   {
    "id": "camera_22",
    "type": "camera",
-   "start": 194,
+   "start": 314,
    "duration": 26,
    "params": {
     "mode": "cinematic",

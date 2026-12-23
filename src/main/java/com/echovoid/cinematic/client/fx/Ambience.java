@@ -58,7 +58,7 @@ public final class Ambience {
             setRain = setThunder = Float.NaN;
         }
         weather();
-        if (session.fx.dayTime >= 0) level.setDayTime(level.getDayTime() / 24000 * 24000 + session.fx.dayTime);
+        dayTime();
         blocks(t);
         if (!session.paused) {
             for (Clip c : session.scene.clips) {
@@ -69,6 +69,12 @@ public final class Ambience {
             }
             if ((int) t % 16 == 0) emotions(t);
         }
+    }
+
+    /** Вызывается и перед каждым кадром: раз в секунду сервер присылает своё время, и без этого небо мигало бы. */
+    public void dayTime() {
+        ClientLevel now = Minecraft.getInstance().level;
+        if (now != null && session.fx.dayTime >= 0) now.setDayTime(Math.floorDiv(now.getDayTime(), 24000L) * 24000 + session.fx.dayTime);
     }
 
     private void weather() {

@@ -1,7 +1,7 @@
 {
  "scene": "ov_16",
  "title": "Эхо Надзирателя, часть 16",
- "duration": 354,
+ "duration": 474,
  "absolute": true,
  "anchor": [
   0,
@@ -98,7 +98,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -110,7 +110,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -121,7 +121,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -132,7 +132,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_mirror_frame",
@@ -147,7 +147,7 @@
    "id": "mirage_5",
    "type": "mirage",
    "start": 0,
-   "duration": 253,
+   "duration": 373,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_pane",
@@ -162,7 +162,7 @@
    "id": "time_6",
    "type": "time",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "from": 18000,
     "to": 18000
@@ -172,7 +172,7 @@
    "id": "fog_7",
    "type": "fog",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "color": "#140C26",
     "near": 20,
@@ -185,7 +185,7 @@
    "id": "exposure_8",
    "type": "exposure",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "brightness": 1.7,
     "tint": "#D6C8FF",
@@ -197,7 +197,7 @@
    "id": "fade_9",
    "type": "fade",
    "start": 0,
-   "duration": 138,
+   "duration": 258,
    "params": {
     "mode": "in"
    }
@@ -206,7 +206,7 @@
    "id": "animation_10",
    "type": "animation",
    "start": 0,
-   "duration": 226,
+   "duration": 346,
    "params": {
     "actor": "w",
     "animation": "stand",
@@ -217,7 +217,7 @@
    "id": "particles_11",
    "type": "particles",
    "start": 0,
-   "duration": 226,
+   "duration": 346,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -235,7 +235,7 @@
   {
    "id": "animation_12",
    "type": "animation",
-   "start": 226,
+   "start": 346,
    "duration": 128,
    "params": {
     "actor": "w",
@@ -247,7 +247,7 @@
    "id": "animation_13",
    "type": "animation",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "actor": "m0",
     "animation": "fear",
@@ -257,7 +257,7 @@
   {
    "id": "action_14",
    "type": "action",
-   "start": 152,
+   "start": 272,
    "duration": 1,
    "params": {
     "actor": "m0",
@@ -267,7 +267,7 @@
   {
    "id": "particles_15",
    "type": "particles",
-   "start": 152,
+   "start": 272,
    "duration": 10,
    "params": {
     "particle": "minecraft:end_rod",
@@ -285,7 +285,7 @@
   {
    "id": "action_16",
    "type": "action",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "actor": "m0",
@@ -305,7 +305,7 @@
    "id": "animation_17",
    "type": "animation",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "actor": "m1",
     "animation": "wonder",
@@ -315,7 +315,7 @@
   {
    "id": "action_18",
    "type": "action",
-   "start": 169,
+   "start": 289,
    "duration": 1,
    "params": {
     "actor": "m1",
@@ -325,7 +325,7 @@
   {
    "id": "particles_19",
    "type": "particles",
-   "start": 169,
+   "start": 289,
    "duration": 10,
    "params": {
     "particle": "minecraft:end_rod",
@@ -343,7 +343,7 @@
   {
    "id": "action_20",
    "type": "action",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "actor": "m1",
@@ -363,7 +363,7 @@
    "id": "animation_21",
    "type": "animation",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "actor": "m2",
     "animation": "build",
@@ -373,7 +373,7 @@
   {
    "id": "action_22",
    "type": "action",
-   "start": 185,
+   "start": 305,
    "duration": 1,
    "params": {
     "actor": "m2",
@@ -383,7 +383,7 @@
   {
    "id": "particles_23",
    "type": "particles",
-   "start": 185,
+   "start": 305,
    "duration": 10,
    "params": {
     "particle": "minecraft:end_rod",
@@ -401,7 +401,7 @@
   {
    "id": "action_24",
    "type": "action",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "actor": "m2",
@@ -421,7 +421,7 @@
    "id": "animation_25",
    "type": "animation",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "actor": "m3",
     "animation": "touch",
@@ -431,7 +431,7 @@
   {
    "id": "action_26",
    "type": "action",
-   "start": 208,
+   "start": 328,
    "duration": 1,
    "params": {
     "actor": "m3",
@@ -441,7 +441,7 @@
   {
    "id": "particles_27",
    "type": "particles",
-   "start": 208,
+   "start": 328,
    "duration": 10,
    "params": {
     "particle": "minecraft:end_rod",
@@ -459,7 +459,7 @@
   {
    "id": "action_28",
    "type": "action",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "actor": "m3",
@@ -479,7 +479,7 @@
    "id": "animation_29",
    "type": "animation",
    "start": 0,
-   "duration": 354,
+   "duration": 474,
    "params": {
     "actor": "m4",
     "animation": "wonder",
@@ -489,7 +489,7 @@
   {
    "id": "action_30",
    "type": "action",
-   "start": 227,
+   "start": 347,
    "duration": 1,
    "params": {
     "actor": "m4",
@@ -499,7 +499,7 @@
   {
    "id": "particles_31",
    "type": "particles",
-   "start": 227,
+   "start": 347,
    "duration": 10,
    "params": {
     "particle": "minecraft:end_rod",
@@ -517,7 +517,7 @@
   {
    "id": "action_32",
    "type": "action",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "actor": "m4",
@@ -537,7 +537,7 @@
    "id": "camera_33",
    "type": "camera",
    "start": 0,
-   "duration": 227,
+   "duration": 347,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -565,7 +565,7 @@
   {
    "id": "camera_34",
    "type": "camera",
-   "start": 227,
+   "start": 347,
    "duration": 26,
    "params": {
     "mode": "cinematic",
@@ -594,7 +594,7 @@
   {
    "id": "flash_35",
    "type": "flash",
-   "start": 253,
+   "start": 373,
    "duration": 16,
    "params": {
     "color": "#F0E4FF",
@@ -604,7 +604,7 @@
   {
    "id": "shake_36",
    "type": "shake",
-   "start": 253,
+   "start": 373,
    "duration": 28,
    "params": {
     "intensity": 1.3
@@ -613,7 +613,7 @@
   {
    "id": "mirage_37",
    "type": "mirage",
-   "start": 253,
+   "start": 373,
    "duration": 3,
    "params": {
     "shape": "model",
@@ -628,7 +628,7 @@
   {
    "id": "mirage_38",
    "type": "mirage",
-   "start": 256,
+   "start": 376,
    "duration": 3,
    "params": {
     "shape": "model",
@@ -643,7 +643,7 @@
   {
    "id": "mirage_39",
    "type": "mirage",
-   "start": 259,
+   "start": 379,
    "duration": 3,
    "params": {
     "shape": "model",
@@ -658,7 +658,7 @@
   {
    "id": "mirage_40",
    "type": "mirage",
-   "start": 262,
+   "start": 382,
    "duration": 3,
    "params": {
     "shape": "model",
@@ -673,7 +673,7 @@
   {
    "id": "mirage_41",
    "type": "mirage",
-   "start": 265,
+   "start": 385,
    "duration": 3,
    "params": {
     "shape": "model",
@@ -688,7 +688,7 @@
   {
    "id": "mirage_42",
    "type": "mirage",
-   "start": 268,
+   "start": 388,
    "duration": 3,
    "params": {
     "shape": "model",
@@ -703,7 +703,7 @@
   {
    "id": "mirage_43",
    "type": "mirage",
-   "start": 271,
+   "start": 391,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -718,7 +718,7 @@
   {
    "id": "mirage_44",
    "type": "mirage",
-   "start": 282,
+   "start": 402,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -733,7 +733,7 @@
   {
    "id": "mirage_45",
    "type": "mirage",
-   "start": 293,
+   "start": 413,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -748,7 +748,7 @@
   {
    "id": "mirage_46",
    "type": "mirage",
-   "start": 304,
+   "start": 424,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -763,7 +763,7 @@
   {
    "id": "mirage_47",
    "type": "mirage",
-   "start": 315,
+   "start": 435,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -778,7 +778,7 @@
   {
    "id": "mirage_48",
    "type": "mirage",
-   "start": 326,
+   "start": 446,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -793,7 +793,7 @@
   {
    "id": "mirage_49",
    "type": "mirage",
-   "start": 337,
+   "start": 457,
    "duration": 11,
    "params": {
     "shape": "model",
@@ -808,7 +808,7 @@
   {
    "id": "mirage_50",
    "type": "mirage",
-   "start": 348,
+   "start": 468,
    "duration": 6,
    "params": {
     "shape": "model",
@@ -823,7 +823,7 @@
   {
    "id": "particles_51",
    "type": "particles",
-   "start": 253,
+   "start": 373,
    "duration": 12,
    "params": {
     "particle": "minecraft:end_rod",
@@ -841,7 +841,7 @@
   {
    "id": "particles_52",
    "type": "particles",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "particle": "minecraft:end_rod",
@@ -859,7 +859,7 @@
   {
    "id": "particles_53",
    "type": "particles",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "particle": "minecraft:reverse_portal",
@@ -877,7 +877,7 @@
   {
    "id": "camera_54",
    "type": "camera",
-   "start": 253,
+   "start": 373,
    "duration": 101,
    "params": {
     "mode": "cinematic",

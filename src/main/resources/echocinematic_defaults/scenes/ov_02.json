@@ -1,11 +1,11 @@
 {
  "scene": "ov_02",
  "title": "Эхо Надзирателя, часть 2",
- "duration": 464,
+ "duration": 584,
  "absolute": true,
  "anchor": [
   0,
-  200,
+  234,
   -1
  ],
  "actors": [
@@ -159,7 +159,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -171,7 +171,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -182,7 +182,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -193,7 +193,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_hall",
@@ -208,7 +208,7 @@
    "id": "animation_5",
    "type": "animation",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "actor": "w",
     "animation": "stand",
@@ -219,7 +219,7 @@
    "id": "particles_6",
    "type": "particles",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -238,7 +238,7 @@
    "id": "time_7",
    "type": "time",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "from": 18000,
     "to": 18000
@@ -248,7 +248,7 @@
    "id": "fog_8",
    "type": "fog",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "color": "#120A22",
     "near": 14,
@@ -261,7 +261,7 @@
    "id": "exposure_9",
    "type": "exposure",
    "start": 0,
-   "duration": 464,
+   "duration": 584,
    "params": {
     "brightness": 1.7,
     "tint": "#D6C8FF",
@@ -272,7 +272,7 @@
   {
    "id": "particles_10",
    "type": "particles",
-   "start": 174,
+   "start": 294,
    "duration": 290,
    "params": {
     "particle": "minecraft:end_rod",
@@ -291,7 +291,7 @@
   {
    "id": "particles_11",
    "type": "particles",
-   "start": 174,
+   "start": 294,
    "duration": 290,
    "params": {
     "particle": "minecraft:portal",
@@ -309,7 +309,7 @@
   {
    "id": "glow_12",
    "type": "glow",
-   "start": 174,
+   "start": 294,
    "duration": 290,
    "params": {
     "at": [
@@ -326,7 +326,7 @@
    "id": "exposure_13",
    "type": "exposure",
    "start": 0,
-   "duration": 174,
+   "duration": 294,
    "params": {
     "brightness": 0.45,
     "fadeIn": 0,
@@ -336,7 +336,7 @@
   {
    "id": "flash_14",
    "type": "flash",
-   "start": 174,
+   "start": 294,
    "duration": 16,
    "params": {
     "color": "#B98CFF",
@@ -346,7 +346,7 @@
   {
    "id": "action_15",
    "type": "action",
-   "start": 332,
+   "start": 452,
    "duration": 1,
    "params": {
     "actor": "w",
@@ -357,7 +357,7 @@
    "id": "camera_16",
    "type": "camera",
    "start": 0,
-   "duration": 230,
+   "duration": 350,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -385,7 +385,7 @@
   {
    "id": "camera_17",
    "type": "camera",
-   "start": 230,
+   "start": 350,
    "duration": 102,
    "params": {
     "mode": "cinematic",
@@ -454,7 +454,7 @@
   {
    "id": "exposure_18",
    "type": "exposure",
-   "start": 332,
+   "start": 452,
    "duration": 82,
    "params": {
     "brightness": 0.3,
@@ -465,7 +465,7 @@
   {
    "id": "camera_19",
    "type": "camera",
-   "start": 332,
+   "start": 452,
    "duration": 82,
    "params": {
     "mode": "cinematic",
@@ -494,7 +494,7 @@
   {
    "id": "flash_20",
    "type": "flash",
-   "start": 415,
+   "start": 535,
    "duration": 9,
    "params": {
     "color": "#B98CFF",
@@ -504,7 +504,7 @@
   {
    "id": "camera_21",
    "type": "camera",
-   "start": 414,
+   "start": 534,
    "duration": 50,
    "params": {
     "mode": "cinematic",
@@ -533,7 +533,7 @@
   {
    "id": "distort_22",
    "type": "distort",
-   "start": 414,
+   "start": 534,
    "duration": 50,
    "params": {
     "intensity": 0.25,

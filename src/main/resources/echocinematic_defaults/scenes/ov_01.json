@@ -1,12 +1,12 @@
 {
  "scene": "ov_01",
  "title": "Эхо Надзирателя, часть 1",
- "duration": 470,
+ "duration": 590,
  "absolute": true,
  "anchor": [
   0,
-  200,
-  -10
+  230,
+  10
  ],
  "actors": [],
  "timeline": [
@@ -14,7 +14,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -26,7 +26,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -37,7 +37,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -48,7 +48,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_ruins",
@@ -63,7 +63,7 @@
    "id": "time_5",
    "type": "time",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "from": 18000,
     "to": 18000
@@ -73,11 +73,11 @@
    "id": "fog_6",
    "type": "fog",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "color": "#1B1030",
-    "near": 20,
-    "far": 150,
+    "near": 24,
+    "far": 170,
     "fadeIn": 0,
     "fadeOut": 0
    }
@@ -86,9 +86,9 @@
    "id": "exposure_7",
    "type": "exposure",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
-    "brightness": 1.9,
+    "brightness": 2.3,
     "tint": "#D6C8FF",
     "fadeIn": 0,
     "fadeOut": 0
@@ -98,7 +98,7 @@
    "id": "fade_8",
    "type": "fade",
    "start": 0,
-   "duration": 120,
+   "duration": 240,
    "params": {
     "mode": "hold"
    }
@@ -107,7 +107,7 @@
    "id": "fade_9",
    "type": "fade",
    "start": 0,
-   "duration": 220,
+   "duration": 340,
    "params": {
     "mode": "in"
    }
@@ -116,7 +116,7 @@
    "id": "camera_10",
    "type": "camera",
    "start": 0,
-   "duration": 340,
+   "duration": 460,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -152,7 +152,7 @@
   {
    "id": "camera_11",
    "type": "camera",
-   "start": 340,
+   "start": 460,
    "duration": 130,
    "params": {
     "mode": "cinematic",
@@ -191,7 +191,7 @@
    "id": "particles_12",
    "type": "particles",
    "start": 0,
-   "duration": 340,
+   "duration": 460,
    "params": {
     "particle": "minecraft:white_ash",
     "shape": "sphere",
@@ -207,7 +207,7 @@
   {
    "id": "particles_13",
    "type": "particles",
-   "start": 340,
+   "start": 460,
    "duration": 130,
    "params": {
     "particle": "minecraft:white_ash",
@@ -225,7 +225,7 @@
    "id": "smoke_14",
    "type": "smoke",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "at": [
      -12,
@@ -241,7 +241,7 @@
    "id": "smoke_15",
    "type": "smoke",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "at": [
      12,
@@ -257,7 +257,7 @@
    "id": "smoke_16",
    "type": "smoke",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "at": [
      -14,
@@ -273,7 +273,7 @@
    "id": "smoke_17",
    "type": "smoke",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "at": [
      12,
@@ -289,7 +289,7 @@
    "id": "smoke_18",
    "type": "smoke",
    "start": 0,
-   "duration": 470,
+   "duration": 590,
    "params": {
     "at": [
      0,

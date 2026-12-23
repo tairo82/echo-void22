@@ -1,7 +1,7 @@
 {
  "scene": "ov_06",
  "title": "Эхо Надзирателя, часть 6",
- "duration": 302,
+ "duration": 422,
  "absolute": true,
  "anchor": [
   0,
@@ -82,7 +82,7 @@
    "id": "weather_1",
    "type": "weather",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "rain": 0,
     "thunder": 0,
@@ -94,7 +94,7 @@
    "id": "vignette_2",
    "type": "vignette",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "intensity": 0.4,
     "fadeIn": 0,
@@ -105,7 +105,7 @@
    "id": "letterbox_3",
    "type": "letterbox",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "size": 0.1,
     "fadeIn": 0,
@@ -116,7 +116,7 @@
    "id": "mirage_4",
    "type": "mirage",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "shape": "model",
     "model": "echocinematic:hz_village",
@@ -131,7 +131,7 @@
    "id": "time_5",
    "type": "time",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "from": 18000,
     "to": 18000
@@ -141,7 +141,7 @@
    "id": "fog_6",
    "type": "fog",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "color": "#1B1030",
     "near": 34,
@@ -154,7 +154,7 @@
    "id": "exposure_7",
    "type": "exposure",
    "start": 0,
-   "duration": 302,
+   "duration": 422,
    "params": {
     "brightness": 1.7,
     "tint": "#D6C8FF",
@@ -165,7 +165,7 @@
   {
    "id": "fog_8",
    "type": "fog",
-   "start": 188,
+   "start": 308,
    "duration": 114,
    "params": {
     "color": "#160A2A",
@@ -179,7 +179,7 @@
    "id": "animation_9",
    "type": "animation",
    "start": 0,
-   "duration": 188,
+   "duration": 308,
    "params": {
     "actor": "ref",
     "animation": "invert",
@@ -190,7 +190,7 @@
    "id": "particles_10",
    "type": "particles",
    "start": 0,
-   "duration": 188,
+   "duration": 308,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -209,7 +209,7 @@
    "id": "animation_11",
    "type": "animation",
    "start": 0,
-   "duration": 188,
+   "duration": 308,
    "params": {
     "actor": "w0",
     "animation": "stand",
@@ -220,7 +220,7 @@
    "id": "particles_12",
    "type": "particles",
    "start": 0,
-   "duration": 188,
+   "duration": 308,
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
@@ -248,7 +248,7 @@
   {
    "id": "action_14",
    "type": "action",
-   "start": 187,
+   "start": 307,
    "duration": 1,
    "params": {
     "actor": "ref",
@@ -268,7 +268,7 @@
   {
    "id": "action_16",
    "type": "action",
-   "start": 187,
+   "start": 307,
    "duration": 1,
    "params": {
     "actor": "w0",
@@ -279,7 +279,7 @@
    "id": "camera_17",
    "type": "camera",
    "start": 0,
-   "duration": 188,
+   "duration": 308,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -307,7 +307,7 @@
   {
    "id": "mirage_18",
    "type": "mirage",
-   "start": 188,
+   "start": 308,
    "duration": 114,
    "params": {
     "shape": "model",
@@ -322,7 +322,7 @@
   {
    "id": "wave_19",
    "type": "wave",
-   "start": 188,
+   "start": 308,
    "duration": 28,
    "params": {
     "at": [
@@ -338,7 +338,7 @@
   {
    "id": "shake_20",
    "type": "shake",
-   "start": 188,
+   "start": 308,
    "duration": 14,
    "params": {
     "intensity": 0.5
@@ -347,7 +347,7 @@
   {
    "id": "mirage_21",
    "type": "mirage",
-   "start": 222,
+   "start": 342,
    "duration": 80,
    "params": {
     "shape": "model",
@@ -362,7 +362,7 @@
   {
    "id": "wave_22",
    "type": "wave",
-   "start": 222,
+   "start": 342,
    "duration": 28,
    "params": {
     "at": [
@@ -378,7 +378,7 @@
   {
    "id": "shake_23",
    "type": "shake",
-   "start": 222,
+   "start": 342,
    "duration": 14,
    "params": {
     "intensity": 0.7
@@ -387,7 +387,7 @@
   {
    "id": "mirage_24",
    "type": "mirage",
-   "start": 256,
+   "start": 376,
    "duration": 46,
    "params": {
     "shape": "model",
@@ -402,7 +402,7 @@
   {
    "id": "wave_25",
    "type": "wave",
-   "start": 256,
+   "start": 376,
    "duration": 28,
    "params": {
     "at": [
@@ -418,7 +418,7 @@
   {
    "id": "shake_26",
    "type": "shake",
-   "start": 256,
+   "start": 376,
    "duration": 14,
    "params": {
     "intensity": 0.9
@@ -427,7 +427,7 @@
   {
    "id": "mirage_27",
    "type": "mirage",
-   "start": 288,
+   "start": 408,
    "duration": 14,
    "params": {
     "shape": "model",
@@ -442,7 +442,7 @@
   {
    "id": "wave_28",
    "type": "wave",
-   "start": 288,
+   "start": 408,
    "duration": 28,
    "params": {
     "at": [
@@ -458,7 +458,7 @@
   {
    "id": "shake_29",
    "type": "shake",
-   "start": 288,
+   "start": 408,
    "duration": 14,
    "params": {
     "intensity": 1.1
@@ -467,7 +467,7 @@
   {
    "id": "animation_30",
    "type": "animation",
-   "start": 188,
+   "start": 308,
    "duration": 114,
    "params": {
     "actor": "c0",
@@ -478,7 +478,7 @@
   {
    "id": "animation_31",
    "type": "animation",
-   "start": 188,
+   "start": 308,
    "duration": 114,
    "params": {
     "actor": "c1",
@@ -489,7 +489,7 @@
   {
    "id": "animation_32",
    "type": "animation",
-   "start": 188,
+   "start": 308,
    "duration": 114,
    "params": {
     "actor": "c2",
@@ -500,7 +500,7 @@
   {
    "id": "camera_33",
    "type": "camera",
-   "start": 188,
+   "start": 308,
    "duration": 68,
    "params": {
     "mode": "cinematic",
@@ -529,7 +529,7 @@
   {
    "id": "particles_34",
    "type": "particles",
-   "start": 210,
+   "start": 330,
    "duration": 92,
    "params": {
     "particle": "minecraft:reverse_portal",
@@ -547,7 +547,7 @@
   {
    "id": "particles_35",
    "type": "particles",
-   "start": 188,
+   "start": 308,
    "duration": 114,
    "params": {
     "particle": "minecraft:end_rod",
@@ -566,7 +566,7 @@
   {
    "id": "camera_36",
    "type": "camera",
-   "start": 256,
+   "start": 376,
    "duration": 46,
    "params": {
     "mode": "cinematic",
@@ -595,7 +595,7 @@
   {
    "id": "flash_37",
    "type": "flash",
-   "start": 300,
+   "start": 420,
    "duration": 8,
    "params": {
     "color": "#B98CFF",
