@@ -1,0 +1,305 @@
+{
+ "scene": "ov_07",
+ "title": "Эхо Надзирателя, часть 7",
+ "duration": 300,
+ "absolute": true,
+ "anchor": [
+  0,
+  200,
+  0
+ ],
+ "actors": [
+  {
+   "id": "w",
+   "name": "w",
+   "skin": "echocinematic:textures/npc/overseer.png",
+   "slim": false,
+   "pos": [
+    0,
+    200,
+    -7.5
+   ],
+   "yaw": 0,
+   "scale": 2.6
+  }
+ ],
+ "timeline": [
+  {
+   "id": "weather_1",
+   "type": "weather",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "rain": 0,
+    "thunder": 0,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "vignette_2",
+   "type": "vignette",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "intensity": 0.4,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "letterbox_3",
+   "type": "letterbox",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "size": 0.1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_4",
+   "type": "mirage",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:hz_beyond",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "time_5",
+   "type": "time",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "fog_6",
+   "type": "fog",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "color": "#1B1030",
+    "near": 24,
+    "far": 120,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_7",
+   "type": "exposure",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "brightness": 1.7,
+    "tint": "#E6E0FF",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "flash_8",
+   "type": "flash",
+   "start": 0,
+   "duration": 129,
+   "params": {
+    "color": "#B98CFF",
+    "intensity": 0.5
+   }
+  },
+  {
+   "id": "animation_9",
+   "type": "animation",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "actor": "w",
+    "animation": "stand",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "particles_10",
+   "type": "particles",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "particle": "minecraft:reverse_portal",
+    "shape": "sphere",
+    "actor": "w",
+    "at": [
+     0,
+     2.6,
+     0
+    ],
+    "size": 3.6399999999999997,
+    "count": 5.6,
+    "speed": 0.03
+   }
+  },
+  {
+   "id": "action_11",
+   "type": "action",
+   "start": 0,
+   "duration": 200,
+   "params": {
+    "actor": "w",
+    "action": "walk",
+    "points": [
+     [
+      0,
+      200,
+      -1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "camera_12",
+   "type": "camera",
+   "start": 0,
+   "duration": 200,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 4.4,
+      "y": 201.2,
+      "z": -15,
+      "yaw": 18.699,
+      "pitch": -11.531,
+      "roll": 0.0
+     },
+     {
+      "x": 2.4,
+      "y": 202,
+      "z": -14,
+      "yaw": 6.843,
+      "pitch": -8.471,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_13",
+   "type": "camera",
+   "start": 200,
+   "duration": 100,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -15,
+      "y": 220,
+      "z": -24,
+      "yaw": -15.524,
+      "pitch": 12.085,
+      "roll": 0.0
+     },
+     {
+      "x": 12,
+      "y": 216,
+      "z": -26,
+      "yaw": 12.095,
+      "pitch": 5.981,
+      "roll": 0.0
+     }
+    ],
+    "fov": 66,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "particles_14",
+   "type": "particles",
+   "start": 0,
+   "duration": 300,
+   "params": {
+    "particle": "minecraft:end_rod",
+    "shape": "sphere",
+    "at": [
+     0,
+     210,
+     10
+    ],
+    "size": 16,
+    "count": 4,
+    "speed": 0.01
+   }
+  }
+ ],
+ "animations": {
+  "stand": {
+   "length": 90,
+   "loop": true,
+   "bones": {
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -8,
+       0,
+       10
+      ]
+     },
+     {
+      "t": 45.0,
+      "rot": [
+       -11,
+       0,
+       13
+      ]
+     },
+     {
+      "t": 90,
+      "rot": [
+       -8,
+       0,
+       10
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -8,
+       0,
+       -10
+      ]
+     },
+     {
+      "t": 45.0,
+      "rot": [
+       -11,
+       0,
+       -13
+      ]
+     },
+     {
+      "t": 90,
+      "rot": [
+       -8,
+       0,
+       -10
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

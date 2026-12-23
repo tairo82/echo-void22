@@ -1,1 +1,0 @@
-overseer_look 10 1280 720 high 2

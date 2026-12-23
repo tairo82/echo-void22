@@ -15,7 +15,7 @@ import net.neoforged.fml.loading.FMLPaths;
 /** Файлы сцен, проектов и NPC в config/echocinematic. Битый файл не мешает загрузке остальных. */
 public final class SceneStore {
     public static final SceneStore INSTANCE = new SceneStore();
-    private static final String[] DEFAULTS = {"scenes/rift_awakening", "scenes/echo_intro", "scenes/two_voices", "scenes/battle", "scenes/season1_trailer", "scenes/mona_liza", "scenes/overseer_look", "projects/echo_void_trailer",
+    private static final String[] DEFAULTS = {"scenes/rift_awakening", "scenes/echo_intro", "scenes/two_voices", "scenes/battle", "scenes/season1_trailer", "scenes/mona_liza", "scenes/ov_01", "scenes/ov_02", "scenes/ov_03", "scenes/ov_04", "scenes/ov_05", "scenes/ov_06", "scenes/ov_07", "scenes/ov_08", "scenes/ov_09", "scenes/ov_10", "scenes/ov_11", "scenes/ov_12", "scenes/ov_13", "scenes/ov_14", "projects/echo_void_trailer",
         "npcs/wanderer", "npcs/echo", "npcs/guardian"};
 
     private final Map<String, Scene> scenes = new TreeMap<>();
