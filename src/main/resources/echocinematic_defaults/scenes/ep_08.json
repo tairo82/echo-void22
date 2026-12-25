@@ -15,9 +15,9 @@
    "skin": "echocinematic:textures/npc/ep_s7.png",
    "slim": true,
    "pos": [
-    0,
+    0.1,
     200,
-    3.3
+    2.9
    ],
    "yaw": 180,
    "scale": 1
@@ -41,9 +41,9 @@
    "skin": "echocinematic:textures/npc/ep_shadow.png",
    "slim": false,
    "pos": [
-    5,
+    5.2,
     200,
-    -2.5
+    -0.6
    ],
    "yaw": 90,
    "scale": 1.55,
@@ -173,7 +173,7 @@
    "start": 0,
    "duration": 280,
    "params": {
-    "brightness": 2.3,
+    "brightness": 2.9,
     "tint": "#FF9A8C",
     "fadeIn": 0,
     "fadeOut": 0
@@ -259,9 +259,9 @@
     "action": "walk",
     "points": [
      [
-      -6,
+      -5.2,
       200,
-      -2.5
+      -0.6
      ]
     ],
     "yaw": 90
@@ -276,19 +276,19 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 2.4,
-      "y": 201.7,
-      "z": -7.6,
-      "yaw": 13.782,
-      "pitch": -0.525,
+      "x": 1.2,
+      "y": 201.8,
+      "z": -5.6,
+      "yaw": 7.943,
+      "pitch": 1.319,
       "roll": 0.0
      },
      {
-      "x": 1.6,
+      "x": 0.8,
       "y": 201.7,
-      "z": -7.0,
-      "yaw": 11.31,
-      "pitch": -0.0,
+      "z": -4.4,
+      "yaw": 6.17,
+      "pitch": 1.539,
       "roll": 0.0
      }
     ],

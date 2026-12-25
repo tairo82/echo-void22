@@ -41,11 +41,11 @@
    "skin": "echocinematic:textures/npc/ep_s8.png",
    "slim": false,
    "pos": [
-    3.4,
+    -7.2,
     200,
-    -1.5
+    0.5
    ],
-   "yaw": 200,
+   "yaw": 60,
    "scale": 1
   }
  ],
