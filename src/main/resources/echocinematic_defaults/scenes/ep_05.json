@@ -142,7 +142,7 @@
    "start": 0,
    "duration": 320,
    "params": {
-    "brightness": 1.5,
+    "brightness": 1.7,
     "tint": "#D8E4F0",
     "fadeIn": 0,
     "fadeOut": 0
@@ -164,31 +164,6 @@
    }
   },
   {
-   "id": "mirage_9",
-   "type": "mirage",
-   "start": 280,
-   "duration": 40,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_scr_c0",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "flash_10",
-   "type": "flash",
-   "start": 280,
-   "duration": 4,
-   "params": {
-    "color": "#6FF3FF",
-    "intensity": 0.18
-   }
-  },
-  {
    "id": "mirage_11",
    "type": "mirage",
    "start": 0,
@@ -204,31 +179,6 @@
    }
   },
   {
-   "id": "mirage_12",
-   "type": "mirage",
-   "start": 290,
-   "duration": 30,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_scr_c1",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "flash_13",
-   "type": "flash",
-   "start": 290,
-   "duration": 4,
-   "params": {
-    "color": "#6FF3FF",
-    "intensity": 0.18
-   }
-  },
-  {
    "id": "mirage_14",
    "type": "mirage",
    "start": 0,
@@ -241,31 +191,6 @@
      200,
      0
     ]
-   }
-  },
-  {
-   "id": "mirage_15",
-   "type": "mirage",
-   "start": 270,
-   "duration": 50,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_scr_c2",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "flash_16",
-   "type": "flash",
-   "start": 270,
-   "duration": 4,
-   "params": {
-    "color": "#6FF3FF",
-    "intensity": 0.18
    }
   },
   {
@@ -342,6 +267,31 @@
    }
   },
   {
+   "id": "mirage_15",
+   "type": "mirage",
+   "start": 270,
+   "duration": 50,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_scr_c2",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "flash_16",
+   "type": "flash",
+   "start": 270,
+   "duration": 3,
+   "params": {
+    "color": "#6FF3FF",
+    "intensity": 0.08
+   }
+  },
+  {
    "id": "camera_22",
    "type": "camera",
    "start": 270,
@@ -368,6 +318,56 @@
     ],
     "fov": 56,
     "easing": "linear"
+   }
+  },
+  {
+   "id": "mirage_9",
+   "type": "mirage",
+   "start": 280,
+   "duration": 40,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_scr_c0",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "flash_10",
+   "type": "flash",
+   "start": 280,
+   "duration": 3,
+   "params": {
+    "color": "#6FF3FF",
+    "intensity": 0.08
+   }
+  },
+  {
+   "id": "mirage_12",
+   "type": "mirage",
+   "start": 290,
+   "duration": 30,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_scr_c1",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "flash_13",
+   "type": "flash",
+   "start": 290,
+   "duration": 3,
+   "params": {
+    "color": "#6FF3FF",
+    "intensity": 0.08
    }
   },
   {

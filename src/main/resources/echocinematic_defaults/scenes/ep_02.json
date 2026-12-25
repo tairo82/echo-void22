@@ -248,7 +248,7 @@
    "start": 0,
    "duration": 360,
    "params": {
-    "brightness": 1.25,
+    "brightness": 2.0,
     "tint": "#C9DCE8",
     "fadeIn": 0,
     "fadeOut": 0
@@ -404,24 +404,24 @@
     "points": [
      {
       "x": 0,
-      "y": 207.5,
-      "z": -17,
+      "y": 206.2,
+      "z": -10,
       "yaw": 0.0,
-      "pitch": 4.253,
+      "pitch": 5.001,
       "roll": 0.0
      },
      {
       "x": 0,
-      "y": 203.2,
-      "z": -6.5,
+      "y": 202.7,
+      "z": -0.6,
       "yaw": 0.0,
-      "pitch": -3.414,
+      "pitch": -4.806,
       "roll": 0.0
      }
     ],
-    "fov": 64,
+    "fov": 66,
     "easing": "ease_out",
-    "fovTo": 56
+    "fovTo": 62
    }
   },
   {
@@ -499,14 +499,33 @@
    }
   },
   {
-   "id": "exposure_27",
-   "type": "exposure",
-   "start": 365,
-   "duration": 45,
+   "id": "camera_59",
+   "type": "camera",
+   "start": 356,
+   "duration": 28,
    "params": {
-    "brightness": 9.5,
-    "fadeIn": 0,
-    "fadeOut": 0
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -3,
+      "y": 201.7,
+      "z": 14,
+      "yaw": 180.0,
+      "pitch": 0.955,
+      "roll": 0.0
+     },
+     {
+      "x": -3,
+      "y": 201.8,
+      "z": 12.8,
+      "yaw": 180.0,
+      "pitch": -1.193,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear",
+    "shake": 0.3
    }
   },
   {
@@ -569,14 +588,14 @@
    }
   },
   {
-   "id": "animation_32",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
+   "id": "exposure_27",
+   "type": "exposure",
+   "start": 365,
+   "duration": 45,
    "params": {
-    "actor": "s0",
-    "animation": "fear",
-    "animSpeed": 1
+    "brightness": 17,
+    "fadeIn": 0,
+    "fadeOut": 0
    }
   },
   {
@@ -586,6 +605,94 @@
    "duration": 4,
    "params": {
     "actor": "s0",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_36",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s1",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_39",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s2",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_42",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s3",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_45",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s4",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_48",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s5",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_51",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s7",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_54",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s8",
+    "action": "turn",
+    "target": "t"
+   }
+  },
+  {
+   "id": "action_57",
+   "type": "action",
+   "start": 366,
+   "duration": 4,
+   "params": {
+    "actor": "s9",
     "action": "turn",
     "target": "t"
    }
@@ -608,28 +715,6 @@
    }
   },
   {
-   "id": "animation_35",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s1",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_36",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s1",
-    "action": "turn",
-    "target": "t"
-   }
-  },
-  {
    "id": "action_37",
    "type": "action",
    "start": 370,
@@ -644,28 +729,6 @@
       5.5
      ]
     ]
-   }
-  },
-  {
-   "id": "animation_38",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s2",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_39",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s2",
-    "action": "turn",
-    "target": "t"
    }
   },
   {
@@ -686,28 +749,6 @@
    }
   },
   {
-   "id": "animation_41",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s3",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_42",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s3",
-    "action": "turn",
-    "target": "t"
-   }
-  },
-  {
    "id": "action_43",
    "type": "action",
    "start": 370,
@@ -722,28 +763,6 @@
       5.5
      ]
     ]
-   }
-  },
-  {
-   "id": "animation_44",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s4",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_45",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s4",
-    "action": "turn",
-    "target": "t"
    }
   },
   {
@@ -764,28 +783,6 @@
    }
   },
   {
-   "id": "animation_47",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s5",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_48",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s5",
-    "action": "turn",
-    "target": "t"
-   }
-  },
-  {
    "id": "action_49",
    "type": "action",
    "start": 370,
@@ -800,28 +797,6 @@
       5.5
      ]
     ]
-   }
-  },
-  {
-   "id": "animation_50",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s7",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_51",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s7",
-    "action": "turn",
-    "target": "t"
    }
   },
   {
@@ -842,28 +817,6 @@
    }
   },
   {
-   "id": "animation_53",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s8",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_54",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s8",
-    "action": "turn",
-    "target": "t"
-   }
-  },
-  {
    "id": "action_55",
    "type": "action",
    "start": 370,
@@ -878,28 +831,6 @@
       7.0
      ]
     ]
-   }
-  },
-  {
-   "id": "animation_56",
-   "type": "animation",
-   "start": 360,
-   "duration": 50,
-   "params": {
-    "actor": "s9",
-    "animation": "fear",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_57",
-   "type": "action",
-   "start": 366,
-   "duration": 4,
-   "params": {
-    "actor": "s9",
-    "action": "turn",
-    "target": "t"
    }
   },
   {
@@ -920,33 +851,102 @@
    }
   },
   {
-   "id": "camera_59",
-   "type": "camera",
-   "start": 356,
-   "duration": 28,
+   "id": "animation_32",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
    "params": {
-    "mode": "cinematic",
-    "points": [
-     {
-      "x": -3,
-      "y": 201.7,
-      "z": 14,
-      "yaw": 180.0,
-      "pitch": 0.955,
-      "roll": 0.0
-     },
-     {
-      "x": -3,
-      "y": 201.8,
-      "z": 12.8,
-      "yaw": 180.0,
-      "pitch": -1.193,
-      "roll": 0.0
-     }
-    ],
-    "fov": 58,
-    "easing": "linear",
-    "shake": 0.3
+    "actor": "s0",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_35",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s1",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_38",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s2",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_41",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s3",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_44",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s4",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_47",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s5",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_50",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s7",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_53",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s8",
+    "animation": "fear",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_56",
+   "type": "animation",
+   "start": 371,
+   "duration": 39,
+   "params": {
+    "actor": "s9",
+    "animation": "fear",
+    "animSpeed": 1
    }
   },
   {

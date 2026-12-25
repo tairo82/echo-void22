@@ -143,7 +143,7 @@
    "start": 0,
    "duration": 300,
    "params": {
-    "brightness": 1.6,
+    "brightness": 2.5,
     "tint": "#C9DCE8",
     "fadeIn": 0,
     "fadeOut": 0
@@ -180,6 +180,35 @@
     "actor": "c",
     "animation": "scared",
     "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_25",
+   "type": "camera",
+   "start": 0,
+   "duration": 274,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -5.6,
+      "y": 202.7,
+      "z": -4.6,
+      "yaw": -30.174,
+      "pitch": 4.598,
+      "roll": 0.0
+     },
+     {
+      "x": -3.4,
+      "y": 202.2,
+      "z": -2.2,
+      "yaw": -26.565,
+      "pitch": 4.126,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear"
    }
   },
   {
@@ -319,21 +348,9 @@
      202,
      3.2
     ],
-    "count": 2,
-    "size": 2,
-    "rise": 0.05
-   }
-  },
-  {
-   "id": "exposure_21",
-   "type": "exposure",
-   "start": 279,
-   "duration": 21,
-   "params": {
-    "brightness": 0.8,
-    "tint": "#FF8A78",
-    "fadeIn": 0,
-    "fadeOut": 0
+    "count": 0.5,
+    "size": 1,
+    "rise": 0.06
    }
   },
   {
@@ -359,6 +376,36 @@
    }
   },
   {
+   "id": "camera_26",
+   "type": "camera",
+   "start": 274,
+   "duration": 26,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 4.6,
+      "y": 201.8,
+      "z": -1.4,
+      "yaw": 51.843,
+      "pitch": 1.609,
+      "roll": 0.0
+     },
+     {
+      "x": 5.2,
+      "y": 201.9,
+      "z": -2,
+      "yaw": 51.116,
+      "pitch": 2.157,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear",
+    "shake": 0.4
+   }
+  },
+  {
    "id": "animation_24",
    "type": "animation",
    "start": 278,
@@ -370,62 +417,15 @@
    }
   },
   {
-   "id": "camera_25",
-   "type": "camera",
-   "start": 0,
-   "duration": 274,
+   "id": "exposure_21",
+   "type": "exposure",
+   "start": 279,
+   "duration": 21,
    "params": {
-    "mode": "cinematic",
-    "points": [
-     {
-      "x": -2.6,
-      "y": 201.9,
-      "z": -1.2,
-      "yaw": -29.476,
-      "pitch": 3.25,
-      "roll": 0.0
-     },
-     {
-      "x": -1.7,
-      "y": 201.7,
-      "z": 0.4,
-      "yaw": -29.539,
-      "pitch": 1.661,
-      "roll": 0.0
-     }
-    ],
-    "fov": 54,
-    "easing": "linear"
-   }
-  },
-  {
-   "id": "camera_26",
-   "type": "camera",
-   "start": 274,
-   "duration": 26,
-   "params": {
-    "mode": "cinematic",
-    "points": [
-     {
-      "x": 2.6,
-      "y": 201.6,
-      "z": 2.2,
-      "yaw": 86.424,
-      "pitch": -0.0,
-      "roll": 0.0
-     },
-     {
-      "x": 3.2,
-      "y": 201.7,
-      "z": 1.6,
-      "yaw": 79.216,
-      "pitch": 1.34,
-      "roll": 0.0
-     }
-    ],
-    "fov": 60,
-    "easing": "linear",
-    "shake": 0.4
+    "brightness": 0.75,
+    "tint": "#FF8A78",
+    "fadeIn": 0,
+    "fadeOut": 0
    }
   }
  ],

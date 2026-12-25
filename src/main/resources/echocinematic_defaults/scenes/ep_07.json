@@ -129,21 +129,6 @@
    }
   },
   {
-   "id": "mirage_6",
-   "type": "mirage",
-   "start": 254,
-   "duration": 46,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_gen_on",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
    "id": "time_7",
    "type": "time",
    "start": 0,
@@ -172,43 +157,8 @@
    "start": 0,
    "duration": 254,
    "params": {
-    "brightness": 0.9,
+    "brightness": 2.0,
     "tint": "#FFB0A0",
-    "fadeIn": 0,
-    "fadeOut": 0
-   }
-  },
-  {
-   "id": "time_10",
-   "type": "time",
-   "start": 254,
-   "duration": 46,
-   "params": {
-    "from": 18000,
-    "to": 18000
-   }
-  },
-  {
-   "id": "fog_11",
-   "type": "fog",
-   "start": 254,
-   "duration": 46,
-   "params": {
-    "color": "#07090C",
-    "near": 14,
-    "far": 60,
-    "fadeIn": 0,
-    "fadeOut": 0
-   }
-  },
-  {
-   "id": "exposure_12",
-   "type": "exposure",
-   "start": 254,
-   "duration": 46,
-   "params": {
-    "brightness": 1.25,
-    "tint": "#EAF6FF",
     "fadeIn": 0,
     "fadeOut": 0
    }
@@ -252,28 +202,6 @@
    }
   },
   {
-   "id": "animation_15",
-   "type": "animation",
-   "start": 0,
-   "duration": 256,
-   "params": {
-    "actor": "t",
-    "animation": "claws",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "animation_16",
-   "type": "animation",
-   "start": 256,
-   "duration": 44,
-   "params": {
-    "actor": "t",
-    "animation": "burn",
-    "animSpeed": 1
-   }
-  },
-  {
    "id": "action_17",
    "type": "action",
    "start": 0,
@@ -286,24 +214,6 @@
       0,
       200,
       -3.6
-     ]
-    ],
-    "yaw": 0
-   }
-  },
-  {
-   "id": "action_18",
-   "type": "action",
-   "start": 258,
-   "duration": 42,
-   "params": {
-    "actor": "t",
-    "action": "walk",
-    "points": [
-     [
-      0,
-      200,
-      -7.6
      ]
     ],
     "yaw": 0
@@ -332,17 +242,6 @@
    }
   },
   {
-   "id": "animation_21",
-   "type": "animation",
-   "start": 256,
-   "duration": 44,
-   "params": {
-    "actor": "b",
-    "animation": "point",
-    "animSpeed": 1
-   }
-  },
-  {
    "id": "animation_22",
    "type": "animation",
    "start": 0,
@@ -351,6 +250,96 @@
     "actor": "c",
     "animation": "scared",
     "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_40",
+   "type": "camera",
+   "start": 0,
+   "duration": 270,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 3.4,
+      "y": 202.0,
+      "z": 3.6,
+      "yaw": 157.286,
+      "pitch": 1.843,
+      "roll": 0.0
+     },
+     {
+      "x": 2.9,
+      "y": 201.9,
+      "z": 3.2,
+      "yaw": 159.291,
+      "pitch": 1.307,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "animation_15",
+   "type": "animation",
+   "start": 1,
+   "duration": 255,
+   "params": {
+    "actor": "t",
+    "animation": "claws",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "mirage_6",
+   "type": "mirage",
+   "start": 254,
+   "duration": 46,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_gen_on",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "time_10",
+   "type": "time",
+   "start": 254,
+   "duration": 46,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "fog_11",
+   "type": "fog",
+   "start": 254,
+   "duration": 46,
+   "params": {
+    "color": "#07090C",
+    "near": 14,
+    "far": 60,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_12",
+   "type": "exposure",
+   "start": 254,
+   "duration": 46,
+   "params": {
+    "brightness": 1.8,
+    "tint": "#EAF6FF",
+    "fadeIn": 0,
+    "fadeOut": 0
    }
   },
   {
@@ -370,6 +359,46 @@
    "duration": 12,
    "params": {
     "intensity": 0.9
+   }
+  },
+  {
+   "id": "animation_21",
+   "type": "animation",
+   "start": 256,
+   "duration": 44,
+   "params": {
+    "actor": "b",
+    "animation": "point",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "action_18",
+   "type": "action",
+   "start": 258,
+   "duration": 42,
+   "params": {
+    "actor": "t",
+    "action": "walk",
+    "points": [
+     [
+      0,
+      200,
+      -7.6
+     ]
+    ],
+    "yaw": 0
+   }
+  },
+  {
+   "id": "animation_16",
+   "type": "animation",
+   "start": 259,
+   "duration": 41,
+   "params": {
+    "actor": "t",
+    "animation": "burn",
+    "animSpeed": 1
    }
   },
   {
@@ -624,35 +653,6 @@
    }
   },
   {
-   "id": "camera_40",
-   "type": "camera",
-   "start": 0,
-   "duration": 270,
-   "params": {
-    "mode": "cinematic",
-    "points": [
-     {
-      "x": 3.4,
-      "y": 202.0,
-      "z": 3.6,
-      "yaw": 157.286,
-      "pitch": 1.843,
-      "roll": 0.0
-     },
-     {
-      "x": 2.9,
-      "y": 201.9,
-      "z": 3.2,
-      "yaw": 159.291,
-      "pitch": 1.307,
-      "roll": 0.0
-     }
-    ],
-    "fov": 62,
-    "easing": "linear"
-   }
-  },
-  {
    "id": "camera_41",
    "type": "camera",
    "start": 270,
@@ -661,19 +661,19 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -3.6,
+      "x": -2.9,
       "y": 201.5,
-      "z": -2.2,
-      "yaw": -127.117,
-      "pitch": -3.699,
+      "z": -0.6,
+      "yaw": -143.973,
+      "pitch": -4.205,
       "roll": 0.0
      },
      {
-      "x": -3.0,
+      "x": -2.5,
       "y": 201.4,
-      "z": -2.8,
-      "yaw": -136.848,
-      "pitch": -6.503,
+      "z": -1.2,
+      "yaw": -150.642,
+      "pitch": -5.703,
       "roll": 0.0
      }
     ],

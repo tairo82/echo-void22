@@ -17,10 +17,10 @@
    "pos": [
     0,
     200,
-    27
+    1
    ],
    "yaw": 180,
-   "scale": 1.7,
+   "scale": 1.9,
    "hidden": true
   }
  ],
@@ -103,203 +103,14 @@
    "start": 0,
    "duration": 320,
    "params": {
-    "brightness": 1.25,
+    "brightness": 1.9,
     "tint": "#C9DCE8",
     "fadeIn": 0,
     "fadeOut": 0
    }
   },
   {
-   "id": "mirage_8",
-   "type": "mirage",
-   "start": 250,
-   "duration": 70,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp1",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_9",
-   "type": "mirage",
-   "start": 260,
-   "duration": 45,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp3",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_10",
-   "type": "mirage",
-   "start": 308,
-   "duration": 12,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp3",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_11",
-   "type": "mirage",
-   "start": 270,
-   "duration": 35,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp5",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_12",
-   "type": "mirage",
-   "start": 308,
-   "duration": 12,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp5",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_13",
-   "type": "mirage",
-   "start": 280,
-   "duration": 25,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp7",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_14",
-   "type": "mirage",
-   "start": 308,
-   "duration": 12,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp7",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "mirage_15",
-   "type": "mirage",
-   "start": 290,
-   "duration": 15,
-   "params": {
-    "shape": "model",
-    "model": "echocinematic:ep_lamp8",
-    "at": [
-     0,
-     200,
-     0
-    ]
-   }
-  },
-  {
-   "id": "action_16",
-   "type": "action",
-   "start": 288,
-   "duration": 1,
-   "params": {
-    "actor": "t",
-    "action": "appear"
-   }
-  },
-  {
-   "id": "action_17",
-   "type": "action",
-   "start": 305,
-   "duration": 1,
-   "params": {
-    "actor": "t",
-    "action": "vanish"
-   }
-  },
-  {
-   "id": "animation_18",
-   "type": "animation",
-   "start": 288,
-   "duration": 18,
-   "params": {
-    "actor": "t",
-    "animation": "stand",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "particles_19",
-   "type": "particles",
-   "start": 288,
-   "duration": 18,
-   "params": {
-    "particle": "minecraft:squid_ink",
-    "shape": "sphere",
-    "actor": "t",
-    "at": [
-     0,
-     1,
-     0
-    ],
-    "size": 1.1,
-    "count": 1.3,
-    "speed": 0.01
-   }
-  },
-  {
-   "id": "particles_20",
-   "type": "particles",
-   "start": 288,
-   "duration": 18,
-   "params": {
-    "particle": "minecraft:large_smoke",
-    "shape": "disc",
-    "actor": "t",
-    "at": [
-     0,
-     0.1,
-     0
-    ],
-    "size": 1.3,
-    "count": 1.6,
-    "speed": 0.01
-   }
-  },
-  {
-   "id": "camera_21",
+   "id": "camera_22",
    "type": "camera",
    "start": 0,
    "duration": 320,
@@ -329,12 +140,216 @@
    }
   },
   {
-   "id": "shake_22",
+   "id": "mirage_8",
+   "type": "mirage",
+   "start": 250,
+   "duration": 70,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp1",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_9",
+   "type": "mirage",
+   "start": 260,
+   "duration": 45,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp2",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_11",
+   "type": "mirage",
+   "start": 270,
+   "duration": 35,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp3",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_13",
+   "type": "mirage",
+   "start": 280,
+   "duration": 25,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp4",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "action_17",
+   "type": "action",
+   "start": 288,
+   "duration": 1,
+   "params": {
+    "actor": "t",
+    "action": "appear"
+   }
+  },
+  {
+   "id": "animation_19",
+   "type": "animation",
+   "start": 288,
+   "duration": 18,
+   "params": {
+    "actor": "t",
+    "animation": "stand",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "particles_20",
+   "type": "particles",
+   "start": 288,
+   "duration": 18,
+   "params": {
+    "particle": "minecraft:squid_ink",
+    "shape": "sphere",
+    "actor": "t",
+    "at": [
+     0,
+     1,
+     0
+    ],
+    "size": 1.1,
+    "count": 1.3,
+    "speed": 0.01
+   }
+  },
+  {
+   "id": "particles_21",
+   "type": "particles",
+   "start": 288,
+   "duration": 18,
+   "params": {
+    "particle": "minecraft:large_smoke",
+    "shape": "disc",
+    "actor": "t",
+    "at": [
+     0,
+     0.1,
+     0
+    ],
+    "size": 1.3,
+    "count": 1.6,
+    "speed": 0.01
+   }
+  },
+  {
+   "id": "mirage_15",
+   "type": "mirage",
+   "start": 290,
+   "duration": 15,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp5",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_16",
+   "type": "mirage",
+   "start": 290,
+   "duration": 15,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp7",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "shake_23",
    "type": "shake",
    "start": 290,
    "duration": 6,
    "params": {
     "intensity": 0.4
+   }
+  },
+  {
+   "id": "action_18",
+   "type": "action",
+   "start": 305,
+   "duration": 1,
+   "params": {
+    "actor": "t",
+    "action": "vanish"
+   }
+  },
+  {
+   "id": "mirage_10",
+   "type": "mirage",
+   "start": 308,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp2",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_12",
+   "type": "mirage",
+   "start": 308,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp3",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_14",
+   "type": "mirage",
+   "start": 308,
+   "duration": 12,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:ep_lamp4",
+    "at": [
+     0,
+     200,
+     0
+    ]
    }
   }
  ],

@@ -132,7 +132,7 @@
    "start": 0,
    "duration": 290,
    "params": {
-    "brightness": 1.05,
+    "brightness": 1.9,
     "tint": "#FFB0A0",
     "fadeIn": 0,
     "fadeOut": 0
@@ -177,18 +177,6 @@
    }
   },
   {
-   "id": "animation_12",
-   "type": "animation",
-   "start": 240,
-   "duration": 50,
-   "params": {
-    "actor": "t",
-    "animation": "snap",
-    "animSpeed": 1,
-    "hold": true
-   }
-  },
-  {
    "id": "camera_13",
    "type": "camera",
    "start": 0,
@@ -215,6 +203,30 @@
     ],
     "fov": 50,
     "easing": "linear"
+   }
+  },
+  {
+   "id": "animation_12",
+   "type": "animation",
+   "start": 240,
+   "duration": 50,
+   "params": {
+    "actor": "t",
+    "animation": "snap",
+    "animSpeed": 1,
+    "hold": true
+   }
+  },
+  {
+   "id": "distort_15",
+   "type": "distort",
+   "start": 256,
+   "duration": 34,
+   "params": {
+    "intensity": 0.35,
+    "chromatic": 0.8,
+    "fadeIn": 4,
+    "fadeOut": 0
    }
   },
   {
@@ -246,18 +258,6 @@
     "easing": "linear",
     "fovTo": 38,
     "shake": 0.35
-   }
-  },
-  {
-   "id": "distort_15",
-   "type": "distort",
-   "start": 256,
-   "duration": 34,
-   "params": {
-    "intensity": 0.35,
-    "chromatic": 0.8,
-    "fadeIn": 4,
-    "fadeOut": 0
    }
   }
  ],
