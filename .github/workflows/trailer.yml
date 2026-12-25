@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: [{scene: ep_01, frames: 40}, {scene: ep_02, frames: 85}, {scene: ep_03, frames: 30}, {scene: ep_04, frames: 25}, {scene: ep_05, frames: 40}, {scene: ep_06, frames: 60}, {scene: ep_07, frames: 30}, {scene: ep_08, frames: 45}, {scene: ep_09, frames: 80}]
+        include: [{scene: ep_01, frames: 120}, {scene: ep_02, frames: 255}, {scene: ep_03, frames: 90}, {scene: ep_04, frames: 75}, {scene: ep_05, frames: 120}, {scene: ep_06, frames: 180}, {scene: ep_07, frames: 90}, {scene: ep_08, frames: 135}, {scene: ep_09, frames: 240}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -19,7 +19,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg xvfb libgl1-mesa-dri libopenal1
       - name: record
-        env: { LIBGL_ALWAYS_SOFTWARE: "1", ALSOFT_DRIVERS: "null", MOVIE: "${{ matrix.scene }} 10 640 360 draft 1" }
+        env: { LIBGL_ALWAYS_SOFTWARE: "1", ALSOFT_DRIVERS: "null", MOVIE: "${{ matrix.scene }} 30 1920 1080 high 12" }
         run: |
           mkdir -p run-client
           printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\ngamma:0.6\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
@@ -29,4 +29,4 @@ jobs:
         run: |
           grep -hE 'SMOKE|Декорация|Запись|/(ERROR|FATAL)\]' run-client/logs/latest.log | cut -c1-300 | head -60 || true
           cat run-client/crash-reports/*.txt 2>/dev/null | head -80 || true
-          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -frames:v ${{ matrix.frames }} -c:v libx264 -preset medium -crf 18 -maxrate 2500k -bufsize 5000k -pix_fmt yuv420p -g 10 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; ffmpeg -i /tmp/out.mp4 -vf scale=480:-1,mpdecimate=hi=200:lo=100:frac=0.05 -an -f null - 2>&1 | grep -o 'frame= *[0-9]*' | tail -1 | sed 's/^/UNIQ /'; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done
+          for f in run-client/cinematics/*.mp4; do ls -la "$f"; ffmpeg -v error -y -ss 12 -i "$f" -an -frames:v ${{ matrix.frames }} -c:v libx264 -preset medium -crf 18 -maxrate 16000k -bufsize 32000k -pix_fmt yuv420p -g 30 /tmp/out.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:format=size -of compact /tmp/out.mp4; ffmpeg -i /tmp/out.mp4 -vf scale=480:-1,mpdecimate=hi=200:lo=100:frac=0.05 -an -f null - 2>&1 | grep -o 'frame= *[0-9]*' | tail -1 | sed 's/^/UNIQ /'; base64 -w 3000 /tmp/out.mp4 | sed 's/^/VID /'; done

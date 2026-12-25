@@ -529,7 +529,7 @@
    }
   },
   {
-   "id": "camera_60",
+   "id": "camera_59",
    "type": "camera",
    "start": 356,
    "duration": 28,
@@ -580,44 +580,6 @@
    }
   },
   {
-   "id": "particles_31",
-   "type": "particles",
-   "start": 364,
-   "duration": 46,
-   "params": {
-    "particle": "minecraft:squid_ink",
-    "shape": "sphere",
-    "actor": "t",
-    "at": [
-     0,
-     1,
-     0
-    ],
-    "size": 1.1,
-    "count": 1.3,
-    "speed": 0.01
-   }
-  },
-  {
-   "id": "particles_32",
-   "type": "particles",
-   "start": 364,
-   "duration": 46,
-   "params": {
-    "particle": "minecraft:large_smoke",
-    "shape": "disc",
-    "actor": "t",
-    "at": [
-     0,
-     0.1,
-     0
-    ],
-    "size": 1.3,
-    "count": 1.6,
-    "speed": 0.01
-   }
-  },
-  {
    "id": "exposure_28",
    "type": "exposure",
    "start": 365,
@@ -629,7 +591,24 @@
    }
   },
   {
-   "id": "action_34",
+   "id": "particles_31",
+   "type": "particles",
+   "start": 365,
+   "duration": 45,
+   "params": {
+    "particle": "minecraft:large_smoke",
+    "shape": "disc",
+    "at": [
+     -3,
+     200.1,
+     8.2
+    ],
+    "size": 1.6,
+    "count": 2
+   }
+  },
+  {
+   "id": "action_33",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -640,7 +619,7 @@
    }
   },
   {
-   "id": "action_37",
+   "id": "action_36",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -651,7 +630,7 @@
    }
   },
   {
-   "id": "action_40",
+   "id": "action_39",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -662,7 +641,7 @@
    }
   },
   {
-   "id": "action_43",
+   "id": "action_42",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -673,7 +652,7 @@
    }
   },
   {
-   "id": "action_46",
+   "id": "action_45",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -684,7 +663,7 @@
    }
   },
   {
-   "id": "action_49",
+   "id": "action_48",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -695,7 +674,7 @@
    }
   },
   {
-   "id": "action_52",
+   "id": "action_51",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -706,7 +685,7 @@
    }
   },
   {
-   "id": "action_55",
+   "id": "action_54",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -717,7 +696,7 @@
    }
   },
   {
-   "id": "action_58",
+   "id": "action_57",
    "type": "action",
    "start": 366,
    "duration": 4,
@@ -728,7 +707,7 @@
    }
   },
   {
-   "id": "action_35",
+   "id": "action_34",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -745,7 +724,7 @@
    }
   },
   {
-   "id": "action_38",
+   "id": "action_37",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -762,7 +741,7 @@
    }
   },
   {
-   "id": "action_41",
+   "id": "action_40",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -779,7 +758,7 @@
    }
   },
   {
-   "id": "action_44",
+   "id": "action_43",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -796,7 +775,7 @@
    }
   },
   {
-   "id": "action_47",
+   "id": "action_46",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -813,7 +792,7 @@
    }
   },
   {
-   "id": "action_50",
+   "id": "action_49",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -830,7 +809,7 @@
    }
   },
   {
-   "id": "action_53",
+   "id": "action_52",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -847,7 +826,7 @@
    }
   },
   {
-   "id": "action_56",
+   "id": "action_55",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -864,7 +843,7 @@
    }
   },
   {
-   "id": "action_59",
+   "id": "action_58",
    "type": "action",
    "start": 370,
    "duration": 18,
@@ -881,7 +860,7 @@
    }
   },
   {
-   "id": "animation_33",
+   "id": "animation_32",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -892,7 +871,7 @@
    }
   },
   {
-   "id": "animation_36",
+   "id": "animation_35",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -903,7 +882,7 @@
    }
   },
   {
-   "id": "animation_39",
+   "id": "animation_38",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -914,7 +893,7 @@
    }
   },
   {
-   "id": "animation_42",
+   "id": "animation_41",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -925,7 +904,7 @@
    }
   },
   {
-   "id": "animation_45",
+   "id": "animation_44",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -936,7 +915,7 @@
    }
   },
   {
-   "id": "animation_48",
+   "id": "animation_47",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -947,7 +926,7 @@
    }
   },
   {
-   "id": "animation_51",
+   "id": "animation_50",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -958,7 +937,7 @@
    }
   },
   {
-   "id": "animation_54",
+   "id": "animation_53",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -969,7 +948,7 @@
    }
   },
   {
-   "id": "animation_57",
+   "id": "animation_56",
    "type": "animation",
    "start": 371,
    "duration": 39,
@@ -980,7 +959,7 @@
    }
   },
   {
-   "id": "camera_61",
+   "id": "camera_60",
    "type": "camera",
    "start": 384,
    "duration": 26,
@@ -1011,7 +990,7 @@
    }
   },
   {
-   "id": "distort_62",
+   "id": "distort_61",
    "type": "distort",
    "start": 392,
    "duration": 18,
