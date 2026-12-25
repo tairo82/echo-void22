@@ -212,6 +212,17 @@
    }
   },
   {
+   "id": "animation_17",
+   "type": "animation",
+   "start": 0,
+   "duration": 280,
+   "params": {
+    "actor": "t",
+    "animation": "prowl",
+    "animSpeed": 1
+   }
+  },
+  {
    "id": "particles_18",
    "type": "particles",
    "start": 0,
@@ -250,10 +261,39 @@
    }
   },
   {
+   "id": "camera_29",
+   "type": "camera",
+   "start": 0,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 1.2,
+      "y": 201.8,
+      "z": -5.6,
+      "yaw": 7.943,
+      "pitch": 1.319,
+      "roll": 0.0
+     },
+     {
+      "x": 1.2,
+      "y": 201.8,
+      "z": -5.6,
+      "yaw": 7.943,
+      "pitch": 1.319,
+      "roll": 0.0
+     }
+    ],
+    "fov": 54,
+    "easing": "linear"
+   }
+  },
+  {
    "id": "action_20",
    "type": "action",
-   "start": 0,
-   "duration": 280,
+   "start": 240,
+   "duration": 40,
    "params": {
     "actor": "t",
     "action": "walk",
@@ -268,10 +308,10 @@
    }
   },
   {
-   "id": "camera_29",
+   "id": "camera_30",
    "type": "camera",
-   "start": 0,
-   "duration": 280,
+   "start": 240,
+   "duration": 40,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -297,10 +337,10 @@
    }
   },
   {
-   "id": "animation_17",
+   "id": "animation_32",
    "type": "animation",
-   "start": 1,
-   "duration": 279,
+   "start": 241,
+   "duration": 39,
    "params": {
     "actor": "t",
     "animation": "prowl",
@@ -380,7 +420,7 @@
    }
   },
   {
-   "id": "camera_30",
+   "id": "camera_31",
    "type": "camera",
    "start": 280,
    "duration": 50,

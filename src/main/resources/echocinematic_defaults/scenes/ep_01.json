@@ -113,24 +113,54 @@
    "id": "camera_22",
    "type": "camera",
    "start": 0,
-   "duration": 320,
+   "duration": 240,
    "params": {
     "mode": "cinematic",
     "points": [
      {
       "x": 0.5,
       "y": 201.7,
-      "z": -38,
-      "yaw": 0.494,
-      "pitch": -0.198,
+      "z": -31,
+      "yaw": 0.562,
+      "pitch": -0.225,
+      "roll": 0.0
+     },
+     {
+      "x": 0.5,
+      "y": 201.7,
+      "z": -31,
+      "yaw": 0.562,
+      "pitch": -0.225,
+      "roll": 0.0
+     }
+    ],
+    "fov": 48,
+    "easing": "linear",
+    "fovTo": 40
+   }
+  },
+  {
+   "id": "camera_23",
+   "type": "camera",
+   "start": 240,
+   "duration": 80,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 0.5,
+      "y": 201.7,
+      "z": -31,
+      "yaw": 0.562,
+      "pitch": -0.225,
       "roll": 0.0
      },
      {
       "x": 0.2,
       "y": 201.75,
-      "z": -27,
-      "yaw": 0.225,
-      "pitch": -0.281,
+      "z": -26,
+      "yaw": 0.229,
+      "pitch": -0.286,
       "roll": 0.0
      }
     ],
@@ -289,7 +319,7 @@
    }
   },
   {
-   "id": "shake_23",
+   "id": "shake_24",
    "type": "shake",
    "start": 290,
    "duration": 6,

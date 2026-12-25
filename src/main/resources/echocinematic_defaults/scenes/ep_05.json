@@ -241,7 +241,36 @@
    "id": "camera_21",
    "type": "camera",
    "start": 0,
-   "duration": 270,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -9,
+      "y": 203.6,
+      "z": -5,
+      "yaw": -37.569,
+      "pitch": 4.185,
+      "roll": 0.0
+     },
+     {
+      "x": -9,
+      "y": 203.6,
+      "z": -5,
+      "yaw": -37.569,
+      "pitch": 4.185,
+      "roll": 0.0
+     }
+    ],
+    "fov": 60,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_22",
+   "type": "camera",
+   "start": 240,
+   "duration": 30,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -292,7 +321,7 @@
    }
   },
   {
-   "id": "camera_22",
+   "id": "camera_23",
    "type": "camera",
    "start": 270,
    "duration": 26,
@@ -371,7 +400,7 @@
    }
   },
   {
-   "id": "camera_23",
+   "id": "camera_24",
    "type": "camera",
    "start": 296,
    "duration": 24,

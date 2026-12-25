@@ -180,7 +180,48 @@
    "id": "camera_13",
    "type": "camera",
    "start": 0,
-   "duration": 262,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 1.4,
+      "y": 202.2,
+      "z": -3.6,
+      "yaw": 14.036,
+      "pitch": -1.489,
+      "roll": 0.0
+     },
+     {
+      "x": 1.4,
+      "y": 202.2,
+      "z": -3.6,
+      "yaw": 14.036,
+      "pitch": -1.489,
+      "roll": 0.0
+     }
+    ],
+    "fov": 50,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "animation_12",
+   "type": "animation",
+   "start": 240,
+   "duration": 50,
+   "params": {
+    "actor": "t",
+    "animation": "snap",
+    "animSpeed": 1,
+    "hold": true
+   }
+  },
+  {
+   "id": "camera_14",
+   "type": "camera",
+   "start": 240,
+   "duration": 22,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -206,19 +247,7 @@
    }
   },
   {
-   "id": "animation_12",
-   "type": "animation",
-   "start": 240,
-   "duration": 50,
-   "params": {
-    "actor": "t",
-    "animation": "snap",
-    "animSpeed": 1,
-    "hold": true
-   }
-  },
-  {
-   "id": "distort_15",
+   "id": "distort_16",
    "type": "distort",
    "start": 256,
    "duration": 34,
@@ -230,7 +259,7 @@
    }
   },
   {
-   "id": "camera_14",
+   "id": "camera_15",
    "type": "camera",
    "start": 262,
    "duration": 28,

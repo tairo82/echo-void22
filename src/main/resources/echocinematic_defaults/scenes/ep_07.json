@@ -164,21 +164,14 @@
    }
   },
   {
-   "id": "action_16",
-   "type": "action",
+   "id": "animation_14",
+   "type": "animation",
    "start": 0,
-   "duration": 254,
+   "duration": 256,
    "params": {
     "actor": "t",
-    "action": "walk",
-    "points": [
-     [
-      0,
-      200,
-      -3.6
-     ]
-    ],
-    "yaw": 1
+    "animation": "claws",
+    "animSpeed": 1
    }
   },
   {
@@ -218,7 +211,54 @@
    "id": "camera_39",
    "type": "camera",
    "start": 0,
-   "duration": 270,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 3.4,
+      "y": 202.0,
+      "z": 3.6,
+      "yaw": 157.286,
+      "pitch": 1.843,
+      "roll": 0.0
+     },
+     {
+      "x": 3.4,
+      "y": 202.0,
+      "z": 3.6,
+      "yaw": 157.286,
+      "pitch": 1.843,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "action_16",
+   "type": "action",
+   "start": 240,
+   "duration": 14,
+   "params": {
+    "actor": "t",
+    "action": "walk",
+    "points": [
+     [
+      0,
+      200,
+      -4.4
+     ]
+    ],
+    "yaw": 1
+   }
+  },
+  {
+   "id": "camera_40",
+   "type": "camera",
+   "start": 240,
+   "duration": 30,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -244,10 +284,10 @@
    }
   },
   {
-   "id": "animation_14",
+   "id": "animation_42",
    "type": "animation",
-   "start": 1,
-   "duration": 255,
+   "start": 241,
+   "duration": 15,
    "params": {
     "actor": "t",
     "animation": "claws",
@@ -324,6 +364,28 @@
    }
   },
   {
+   "id": "action_17",
+   "type": "action",
+   "start": 255,
+   "duration": 1,
+   "params": {
+    "actor": "t",
+    "action": "turn",
+    "target": "a"
+   }
+  },
+  {
+   "id": "animation_15",
+   "type": "animation",
+   "start": 256,
+   "duration": 44,
+   "params": {
+    "actor": "t",
+    "animation": "burn",
+    "animSpeed": 1
+   }
+  },
+  {
    "id": "animation_20",
    "type": "animation",
    "start": 256,
@@ -331,35 +393,6 @@
    "params": {
     "actor": "b",
     "animation": "point",
-    "animSpeed": 1
-   }
-  },
-  {
-   "id": "action_17",
-   "type": "action",
-   "start": 258,
-   "duration": 42,
-   "params": {
-    "actor": "t",
-    "action": "walk",
-    "points": [
-     [
-      0,
-      200,
-      -6.4
-     ]
-    ],
-    "yaw": 1
-   }
-  },
-  {
-   "id": "animation_15",
-   "type": "animation",
-   "start": 259,
-   "duration": 41,
-   "params": {
-    "actor": "t",
-    "animation": "burn",
     "animSpeed": 1
    }
   },
@@ -633,7 +666,7 @@
    }
   },
   {
-   "id": "camera_40",
+   "id": "camera_41",
    "type": "camera",
    "start": 270,
    "duration": 30,

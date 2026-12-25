@@ -186,16 +186,45 @@
    "id": "camera_25",
    "type": "camera",
    "start": 0,
-   "duration": 274,
+   "duration": 240,
    "params": {
     "mode": "cinematic",
     "points": [
      {
-      "x": -5.6,
-      "y": 202.7,
-      "z": -4.6,
-      "yaw": -30.174,
-      "pitch": 4.598,
+      "x": -4.4,
+      "y": 202.5,
+      "z": -3.2,
+      "yaw": -28.443,
+      "pitch": 4.886,
+      "roll": 0.0
+     },
+     {
+      "x": -4.4,
+      "y": 202.5,
+      "z": -3.2,
+      "yaw": -28.443,
+      "pitch": 4.886,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_26",
+   "type": "camera",
+   "start": 240,
+   "duration": 34,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -4.4,
+      "y": 202.5,
+      "z": -3.2,
+      "yaw": -28.443,
+      "pitch": 4.886,
       "roll": 0.0
      },
      {
@@ -376,7 +405,7 @@
    }
   },
   {
-   "id": "camera_26",
+   "id": "camera_27",
    "type": "camera",
    "start": 274,
    "duration": 26,
