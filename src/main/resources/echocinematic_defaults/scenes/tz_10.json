@@ -236,7 +236,7 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "particle": "minecraft:small_flame",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "disc",
     "actor": "zerion_over",
     "at": [
@@ -329,8 +329,8 @@
     ],
     "height": 15,
     "width": 3.2,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "fadeIn": 1
    }
   },
@@ -365,8 +365,8 @@
     ],
     "height": 19,
     "width": 3.2,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "fadeIn": 1
    }
   },
@@ -401,8 +401,8 @@
     ],
     "height": 23,
     "width": 3.2,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "fadeIn": 1
    }
   },
@@ -598,7 +598,7 @@
      0.0
     ],
     "width": 0.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "core": "#FFFFFF",
     "grow": 17.59999999999991,
     "fadeOut": 7
@@ -662,8 +662,8 @@
     "yaw": 90.0,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -732,7 +732,7 @@
     "size": 0.3,
     "sizeTo": 8,
     "fill": 0,
-    "color": "#FFD8A0"
+    "color": "#B4E8FF"
    }
   },
   {
@@ -868,7 +868,7 @@
      7.135560105224897
     ],
     "width": 0.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "core": "#FFFFFF",
     "grow": 25.199999999999818,
     "fadeOut": 7
@@ -994,8 +994,8 @@
     "yaw": -161.1,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1200,7 +1200,7 @@
      -6.734229469131263
     ],
     "width": 0.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "core": "#FFFFFF",
     "grow": 23.199999999999932,
     "fadeOut": 7
@@ -1350,8 +1350,8 @@
     "yaw": -52.3,
     "roll": 12,
     "sweep": 190,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1420,7 +1420,7 @@
     "size": 0.3,
     "sizeTo": 8,
     "fill": 0,
-    "color": "#FFD8A0"
+    "color": "#B4E8FF"
    }
   },
   {
@@ -1556,7 +1556,7 @@
      3.339177348882833
     ],
     "width": 0.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "core": "#FFFFFF",
     "grow": 21.199999999999477,
     "fadeOut": 7
@@ -1620,8 +1620,8 @@
     "yaw": 56.6,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1826,7 +1826,7 @@
      5.161503606437783
     ],
     "width": 0.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "core": "#FFFFFF",
     "grow": 17.199999999999704,
     "fadeOut": 7
@@ -1968,8 +1968,8 @@
     "yaw": 165.4,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2038,7 +2038,7 @@
     "size": 0.3,
     "sizeTo": 8,
     "fill": 0,
-    "color": "#FFD8A0"
+    "color": "#B4E8FF"
    }
   },
   {
@@ -2174,7 +2174,7 @@
      -6.090181344554171
     ],
     "width": 0.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "core": "#FFFFFF",
     "grow": 15.199999999999818,
     "fadeOut": 7
@@ -2238,8 +2238,8 @@
     "yaw": -85.7,
     "roll": 12,
     "sweep": 190,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2530,8 +2530,8 @@
     "yaw": 90.0,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2736,8 +2736,8 @@
     "yaw": 90.0,
     "roll": 8,
     "sweep": 165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2942,8 +2942,8 @@
     "yaw": 90.0,
     "roll": 80,
     "sweep": -50,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3148,8 +3148,8 @@
     "yaw": 90.0,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3354,8 +3354,8 @@
     "yaw": 90.0,
     "roll": 74,
     "sweep": 175,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3560,8 +3560,8 @@
     "yaw": 90.0,
     "roll": 8,
     "sweep": 165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3748,23 +3748,55 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -9.0,
-      "y": 233,
-      "z": -8.0,
-      "yaw": -46.975,
-      "pitch": 11.031,
+      "x": 0.802,
+      "y": 231.85,
+      "z": -6.638,
+      "yaw": 20.0,
+      "pitch": 3.814,
       "roll": 0.0
      },
      {
-      "x": -16.0,
-      "y": 217,
-      "z": -12.0,
-      "yaw": -46.668,
-      "pitch": 28.766,
+      "x": 0.298,
+      "y": 232.01,
+      "z": -7.21,
+      "yaw": 14.0,
+      "pitch": 5.001,
+      "roll": 0.0
+     },
+     {
+      "x": -1.235,
+      "y": 227.313,
+      "z": -7.896,
+      "yaw": 8.0,
+      "pitch": 6.044,
+      "roll": 0.0
+     },
+     {
+      "x": -3.353,
+      "y": 220.044,
+      "z": -8.605,
+      "yaw": 2.0,
+      "pitch": 6.968,
+      "roll": 0.0
+     },
+     {
+      "x": -5.559,
+      "y": 212.776,
+      "z": -9.239,
+      "yaw": -4.0,
+      "pitch": 7.792,
+      "roll": 0.0
+     },
+     {
+      "x": -7.842,
+      "y": 205.507,
+      "z": -9.783,
+      "yaw": -10.0,
+      "pitch": 8.531,
       "roll": 0.0
      }
     ],
-    "fov": 60,
+    "fov": 64,
     "easing": "linear",
     "shake": 0.3
    }
@@ -3785,8 +3817,8 @@
     "yaw": 90.0,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3876,7 +3908,7 @@
    "start": 460,
    "duration": 3,
    "params": {
-    "color": "#FFE9B0",
+    "color": "#DDF8FF",
     "intensity": 0.35
    }
   },
@@ -4257,23 +4289,23 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -5.322,
-      "y": 202.8,
-      "z": -21.347,
-      "yaw": -14.0,
-      "pitch": 1.042,
+      "x": 0.0,
+      "y": 203.3,
+      "z": -14.0,
+      "yaw": -0.0,
+      "pitch": 5.711,
       "roll": 0.0
      },
      {
-      "x": -4.113,
-      "y": 202.2,
-      "z": -16.495,
-      "yaw": -14.0,
-      "pitch": -1.348,
+      "x": 0.0,
+      "y": 203.0,
+      "z": -11.6,
+      "yaw": -0.0,
+      "pitch": 4.927,
       "roll": 0.0
      }
     ],
-    "fov": 54,
+    "fov": 58,
     "easing": "linear"
    }
   }

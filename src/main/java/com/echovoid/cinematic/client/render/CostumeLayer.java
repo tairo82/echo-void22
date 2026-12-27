@@ -19,13 +19,15 @@ import net.minecraft.resources.ResourceLocation;
 
 /**
  * Дополнения к скину NPC, которые включаются наличием файлов рядом с ним:
- * name_glow.png — светящиеся в темноте глаза и знаки, name_armor.png — корона, наплечники и плащ.
+ * name_glow.png — светящиеся в темноте глаза и знаки, name_armor.png — корона, наплечники и плащ,
+ * name_crown.png — только корона, name_halo.png — нимб над головой (к ним есть пары _glow).
  */
 final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<CinematicNpc>> {
     private static final Map<ResourceLocation, Optional<ResourceLocation>> FOUND = new HashMap<>();
     private final ModelPart head;
     private final ModelPart body;
     private final ModelPart cloak;
+    private final ModelPart halo;
     private final ModelPart[] wings = new ModelPart[2];
 
     CostumeLayer(RenderLayerParent<CinematicNpc, PlayerModel<CinematicNpc>> parent) {
@@ -42,10 +44,15 @@ final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<Cinematic
             .texOffs(40, 0).addBox(-9.8F, -6.2F, -0.5F, 1, 5, 1).texOffs(40, 0).addBox(8.8F, -6.2F, -0.5F, 1, 5, 1)
             .texOffs(0, 26).addBox(-4.5F, 1, -3.1F, 9, 7, 1), PartPose.ZERO);
         root.addOrReplaceChild("cloak", CubeListBuilder.create().texOffs(28, 20).addBox(-8, 0, 0, 16, 24, 1), PartPose.ZERO);
+        PartDefinition ring = root.addOrReplaceChild("halo", CubeListBuilder.create(), PartPose.ZERO);
+        for (int i = 0; i < 16; i++)
+            ring.addOrReplaceChild("s" + i, CubeListBuilder.create().texOffs(0, 0).addBox(-1.15F, -0.4F, 4.9F, 2.3F, 0.8F, 0.9F),
+                PartPose.offsetAndRotation(0, -11.5F, 0, 0, (float) (i * Math.PI / 8), 0));
         ModelPart baked = LayerDefinition.create(mesh, 64, 64).bakeRoot();
         head = baked.getChild("head");
         body = baked.getChild("body");
         cloak = baked.getChild("cloak");
+        halo = baked.getChild("halo");
     }
 
     private void wings(PoseStack pose, MultiBufferSource buffers, RenderType type, int light, float age) {
@@ -86,6 +93,8 @@ final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<Cinematic
             ResourceLocation lit = extra(skin, "_armor_glow");
             if (lit != null) parts(pose, buffers, RenderType.eyes(lit), 15728640, age);
         }
+        onHead(head, extra(skin, "_crown"), extra(skin, "_crown_glow"), m, pose, buffers, light);
+        onHead(halo, extra(skin, "_halo"), extra(skin, "_halo_glow"), m, pose, buffers, light);
         ResourceLocation wing = extra(skin, "_wings");
         if (wing != null) {
             body.copyFrom(m.body);
@@ -95,6 +104,13 @@ final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<Cinematic
         }
         ResourceLocation glow = extra(skin, "_glow");
         if (glow != null) m.renderToBuffer(pose, buffers.getBuffer(RenderType.eyes(glow)), 15728640, OverlayTexture.NO_OVERLAY);
+    }
+
+    private static void onHead(ModelPart part, ResourceLocation base, ResourceLocation lit, PlayerModel<CinematicNpc> m, PoseStack pose, MultiBufferSource buffers, int light) {
+        if (base == null) return;
+        part.copyFrom(m.head);
+        part.render(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(base)), light, OverlayTexture.NO_OVERLAY);
+        if (lit != null) part.render(pose, buffers.getBuffer(RenderType.eyes(lit)), 15728640, OverlayTexture.NO_OVERLAY);
     }
 
     private void parts(PoseStack pose, MultiBufferSource buffers, RenderType type, int light, float age) {

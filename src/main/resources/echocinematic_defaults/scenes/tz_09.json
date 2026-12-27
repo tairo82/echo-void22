@@ -207,7 +207,7 @@
    "duration": 264,
    "params": {
     "mode": "in",
-    "color": "#FFF2DC"
+    "color": "#EAF8FF"
    }
   },
   {
@@ -291,7 +291,7 @@
    "start": 0,
    "duration": 706,
    "params": {
-    "particle": "minecraft:small_flame",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "disc",
     "actor": "zerion_over",
     "at": [
@@ -766,8 +766,8 @@
     "yaw": 90.0,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1024,8 +1024,8 @@
     "yaw": 90.0,
     "roll": 8,
     "sweep": 165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1308,8 +1308,8 @@
     "yaw": 90.0,
     "roll": 80,
     "sweep": -50,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1592,8 +1592,8 @@
     "yaw": 90.0,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1787,8 +1787,8 @@
     "yaw": 90.0,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2200,7 +2200,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -2286,7 +2286,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -2367,8 +2367,8 @@
     ],
     "height": 15,
     "width": 3.2,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "fadeIn": 16
    }
   },
@@ -2459,8 +2459,8 @@
     ],
     "height": 19,
     "width": 3.2,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "fadeIn": 16
    }
   },
@@ -2548,7 +2548,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -2575,8 +2575,8 @@
     ],
     "height": 23,
     "width": 3.2,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "fadeIn": 16
    }
   },
@@ -2748,7 +2748,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -2978,7 +2978,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -3100,7 +3100,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -3246,8 +3246,8 @@
     "yaw": 90.0,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3316,7 +3316,7 @@
     "size": 0.5,
     "sizeTo": 12,
     "fill": 0,
-    "color": "#FFD8F0"
+    "color": "#DCE4FF"
    }
   },
   {
@@ -3448,28 +3448,28 @@
    "id": "camera_194",
    "type": "camera",
    "start": 645,
-   "duration": 61,
+   "duration": 31,
    "params": {
     "mode": "cinematic",
     "points": [
      {
-      "x": 33.325,
-      "y": 233,
-      "z": 15.539,
-      "yaw": 115.0,
-      "pitch": 13.754,
+      "x": -2.95,
+      "y": 230.2,
+      "z": 24.456,
+      "yaw": -168.996,
+      "pitch": 11.339,
       "roll": 0.0
      },
      {
-      "x": 36.911,
-      "y": 231,
-      "z": 7.849,
-      "yaw": 102.005,
-      "pitch": 10.509,
+      "x": 0.06,
+      "y": 229.4,
+      "z": 24.85,
+      "yaw": -168.366,
+      "pitch": 8.876,
       "roll": 0.0
      }
     ],
-    "fov": 56,
+    "fov": 50,
     "easing": "linear"
    }
   },
@@ -3491,7 +3491,7 @@
     ],
     "width": 0.35,
     "spread": 0.06,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -3503,6 +3503,35 @@
    "params": {
     "color": "#D8C8FF",
     "intensity": 0.22
+   }
+  },
+  {
+   "id": "camera_195",
+   "type": "camera",
+   "start": 676,
+   "duration": 30,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 22.632,
+      "y": 227.0,
+      "z": -0.375,
+      "yaw": 84.904,
+      "pitch": 1.286,
+      "roll": 0.0
+     },
+     {
+      "x": 22.126,
+      "y": 226.4,
+      "z": 2.444,
+      "yaw": 85.151,
+      "pitch": -0.379,
+      "roll": 0.0
+     }
+    ],
+    "fov": 50,
+    "easing": "linear"
    }
   },
   {

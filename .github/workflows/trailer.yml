@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: [{scene: tz_04, frames: 900}, {scene: tz_06, frames: 600}, {scene: tz_08, frames: 561}, {scene: tz_09, frames: 699}, {scene: tz_10, frames: 660}]
+        include: [{scene: tz_01, frames: 660}, {scene: tz_02, frames: 900}, {scene: tz_03, frames: 900}, {scene: tz_04, frames: 900}, {scene: tz_05, frames: 600}, {scene: tz_06, frames: 600}, {scene: tz_07, frames: 660}, {scene: tz_08, frames: 561}, {scene: tz_09, frames: 699}, {scene: tz_10, frames: 660}, {scene: tz_11, frames: 720}, {scene: tz_12, frames: 720}, {scene: tz_13, frames: 600}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4

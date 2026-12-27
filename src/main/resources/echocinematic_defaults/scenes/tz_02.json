@@ -600,7 +600,7 @@
      0.0
     ],
     "size": 2.2,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "intensity": 1
    }
   },
@@ -621,7 +621,7 @@
    "start": 684,
    "duration": 8,
    "params": {
-    "particle": "minecraft:small_flame",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "sphere",
     "at": [
      6.5,
@@ -639,7 +639,7 @@
    "start": 684,
    "duration": 4,
    "params": {
-    "color": "#FFE9B0",
+    "color": "#DDF8FF",
     "intensity": 0.25
    }
   },

@@ -431,8 +431,8 @@
     "yaw": 90.0,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -696,8 +696,8 @@
     "yaw": 92.5,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -883,8 +883,8 @@
     "yaw": 96.6,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1016,8 +1016,8 @@
     "yaw": 98.1,
     "roll": 12,
     "sweep": 190,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1036,8 +1036,8 @@
     "yaw": 0,
     "roll": 0,
     "sweep": 170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -1764,8 +1764,8 @@
     "yaw": 124.2,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2074,8 +2074,8 @@
     "yaw": 124.2,
     "roll": 8,
     "sweep": 165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2384,8 +2384,8 @@
     "yaw": 124.2,
     "roll": 80,
     "sweep": -50,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -2694,8 +2694,8 @@
     "yaw": 124.2,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3074,8 +3074,8 @@
     "yaw": 124.2,
     "roll": 74,
     "sweep": 175,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -3263,7 +3263,7 @@
    "start": 439,
    "duration": 3,
    "params": {
-    "color": "#FFE9B0",
+    "color": "#DDF8FF",
     "intensity": 0.35
    }
   },
@@ -3746,8 +3746,8 @@
     "yaw": 107.1,
     "roll": 6,
     "sweep": 190,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -4398,8 +4398,8 @@
     "yaw": 107.1,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -4467,7 +4467,7 @@
     ],
     "radius": 16,
     "height": 1.6,
-    "color": "#FFE9C0"
+    "color": "#E4F4FF"
    }
   },
   {
@@ -4766,8 +4766,8 @@
     "yaw": 107.1,
     "roll": 8,
     "sweep": 165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -5024,8 +5024,8 @@
     "yaw": 107.1,
     "roll": 88,
     "sweep": -170,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -5308,8 +5308,8 @@
     "yaw": 107.1,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -5592,8 +5592,8 @@
     "yaw": 107.1,
     "roll": 8,
     "sweep": 165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -5876,8 +5876,8 @@
     "yaw": 107.1,
     "roll": 80,
     "sweep": -50,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -6160,8 +6160,8 @@
     "yaw": 107.1,
     "roll": -10,
     "sweep": -165,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -6379,8 +6379,8 @@
     "yaw": 107.1,
     "roll": 12,
     "sweep": 190,
-    "color": "#FF6A12",
-    "core": "#FFE9B0"
+    "color": "#18A8FF",
+    "core": "#DDF8FF"
    }
   },
   {
@@ -6457,7 +6457,7 @@
     ],
     "radius": 9,
     "height": 1.4400000000000002,
-    "color": "#FFE2B8"
+    "color": "#DCEEFF"
    }
   },
   {

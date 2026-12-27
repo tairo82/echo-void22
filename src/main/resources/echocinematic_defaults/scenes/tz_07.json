@@ -283,7 +283,7 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "particle": "minecraft:small_flame",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "disc",
     "actor": "zerion_over",
     "at": [
@@ -399,8 +399,8 @@
     "size": 0.1,
     "sizeTo": 1.1,
     "fill": 0.5,
-    "color": "#FF7A18",
-    "core": "#FFE9B0",
+    "color": "#20B0FF",
+    "core": "#DDF8FF",
     "fadeOut": 1
    }
   },
@@ -473,8 +473,8 @@
      -5.4
     ],
     "width": 0.75,
-    "color": "#FF6A12",
-    "core": "#FFF4D0",
+    "color": "#18A8FF",
+    "core": "#EAFCFF",
     "grow": 5
    }
   },
@@ -529,7 +529,7 @@
    "start": 292,
    "duration": 36,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "sphere",
     "at": [
      -4.6,
@@ -617,7 +617,7 @@
     ],
     "radius": 8,
     "height": 1.7600000000000002,
-    "color": "#FF8A30"
+    "color": "#40C6FF"
    }
   },
   {
@@ -660,7 +660,7 @@
    "start": 330,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      -9,
@@ -692,17 +692,18 @@
    "id": "particles_43",
    "type": "particles",
    "start": 330,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      -9,
-     200.9,
+     201.4,
      -7.6
     ],
-    "size": 1.2,
-    "count": 5.5
+    "size": 1.6,
+    "count": 33.0,
+    "speed": 0.9
    }
   },
   {
@@ -916,7 +917,7 @@
    "start": 390,
    "duration": 130,
    "params": {
-    "color": "#2A1C34",
+    "color": "#16203A",
     "near": 26,
     "far": 100,
     "fadeIn": 30,
@@ -941,8 +942,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -988,8 +989,8 @@
     "size": 0.2,
     "sizeTo": 2.8,
     "fill": 0.55,
-    "color": "#FF8A20",
-    "core": "#FFE9B0",
+    "color": "#30C0FF",
+    "core": "#DDF8FF",
     "easing": "ease_in",
     "fadeOut": 1
    }
@@ -1006,7 +1007,7 @@
      -6
     ],
     "size": 11,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "intensity": 1
    }
   },
@@ -1028,8 +1029,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1050,8 +1051,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1072,8 +1073,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1094,8 +1095,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1116,8 +1117,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1138,8 +1139,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1160,8 +1161,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1212,8 +1213,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1234,8 +1235,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1256,8 +1257,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1278,8 +1279,8 @@
     ],
     "width": 0.16,
     "spread": 0.1,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1436,7 +1437,7 @@
     ],
     "width": 0.55,
     "spread": 0.05,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -1458,7 +1459,7 @@
     ],
     "width": 0.25,
     "spread": 0.05,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -1468,7 +1469,7 @@
    "start": 483,
    "duration": 14,
    "params": {
-    "color": "#FFF4D8",
+    "color": "#EAFCFF",
     "intensity": 1
    }
   },
@@ -1533,7 +1534,7 @@
     ],
     "width": 0.25,
     "spread": 0.05,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -1559,7 +1560,7 @@
     ],
     "radius": 17,
     "height": 3.2,
-    "color": "#FF8A20"
+    "color": "#30C0FF"
    }
   },
   {
@@ -1602,7 +1603,7 @@
    "start": 484,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      -6,
@@ -1618,17 +1619,18 @@
    "id": "particles_83",
    "type": "particles",
    "start": 484,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      -6,
-     200.5,
+     201,
      -8
     ],
-    "size": 2.55,
-    "count": 10.0
+    "size": 3.4000000000000004,
+    "count": 60.0,
+    "speed": 0.9
    }
   },
   {
@@ -1649,7 +1651,7 @@
     ],
     "width": 0.25,
     "spread": 0.05,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -1671,7 +1673,7 @@
     ],
     "width": 0.25,
     "spread": 0.05,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -1693,8 +1695,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1715,8 +1717,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1737,8 +1739,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1759,8 +1761,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1781,8 +1783,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1803,8 +1805,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1825,8 +1827,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1847,8 +1849,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1869,8 +1871,8 @@
     ],
     "width": 0.12,
     "spread": 0.13,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -2001,7 +2003,7 @@
     ],
     "radius": 44,
     "height": 6.0,
-    "color": "#FF5A10"
+    "color": "#0A8CFF"
    }
   },
   {
@@ -2018,8 +2020,8 @@
     "size": 1,
     "sizeTo": 46,
     "fill": 0.1,
-    "color": "#FF6A12",
-    "core": "#2A0A04",
+    "color": "#18A8FF",
+    "core": "#041A2C",
     "easing": "linear",
     "fadeOut": 16
    }
@@ -2046,7 +2048,7 @@
     ],
     "radius": 30,
     "height": 3.04,
-    "color": "#FF6A12"
+    "color": "#18A8FF"
    }
   },
   {
@@ -2089,7 +2091,7 @@
    "start": 579,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      -5,
@@ -2121,17 +2123,18 @@
    "id": "particles_122",
    "type": "particles",
    "start": 579,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      -5,
-     200.5,
+     201,
      -7.4
     ],
-    "size": 4.5,
-    "count": 9.5
+    "size": 6.0,
+    "count": 57.0,
+    "speed": 0.9
    }
   },
   {
@@ -2140,7 +2143,7 @@
    "start": 579,
    "duration": 10,
    "params": {
-    "color": "#FFE0B0",
+    "color": "#D8F4FF",
     "intensity": 0.8
    }
   },
@@ -2168,7 +2171,7 @@
     ],
     "radius": 44,
     "height": 5.3,
-    "color": "#FFC060"
+    "color": "#8AE4FF"
    }
   },
   {
@@ -2202,7 +2205,7 @@
     ],
     "radius": 44,
     "height": 4.6,
-    "color": "#FF5A10"
+    "color": "#0A8CFF"
    }
   },
   {
@@ -2255,7 +2258,7 @@
     ],
     "radius": 44,
     "height": 3.9000000000000004,
-    "color": "#FFC060"
+    "color": "#8AE4FF"
    }
   },
   {
@@ -2271,7 +2274,7 @@
     ],
     "radius": 44,
     "height": 3.2,
-    "color": "#FF5A10"
+    "color": "#0A8CFF"
    }
   },
   {
@@ -2287,7 +2290,7 @@
     ],
     "radius": 44,
     "height": 2.5,
-    "color": "#FFC060"
+    "color": "#8AE4FF"
    }
   },
   {
@@ -2312,7 +2315,7 @@
     ],
     "radius": 6,
     "height": 1.1199999999999999,
-    "color": "#FF8A30"
+    "color": "#40C6FF"
    }
   },
   {
@@ -2355,7 +2358,7 @@
    "start": 600,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      14,
@@ -2387,17 +2390,18 @@
    "id": "particles_133",
    "type": "particles",
    "start": 600,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      14,
-     200.5,
+     201,
      -14
     ],
-    "size": 0.8999999999999999,
-    "count": 3.5
+    "size": 1.2000000000000002,
+    "count": 21.0,
+    "speed": 0.9
    }
   },
   {
@@ -2422,7 +2426,7 @@
     ],
     "radius": 6,
     "height": 1.1199999999999999,
-    "color": "#FF8A30"
+    "color": "#40C6FF"
    }
   },
   {
@@ -2465,7 +2469,7 @@
    "start": 601,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      -18,
@@ -2497,17 +2501,18 @@
    "id": "particles_140",
    "type": "particles",
    "start": 601,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      -18,
-     200.5,
+     201,
      12
     ],
-    "size": 0.8999999999999999,
-    "count": 3.5
+    "size": 1.2000000000000002,
+    "count": 21.0,
+    "speed": 0.9
    }
   },
   {
@@ -2532,7 +2537,7 @@
     ],
     "radius": 6,
     "height": 1.1199999999999999,
-    "color": "#FF8A30"
+    "color": "#40C6FF"
    }
   },
   {
@@ -2575,7 +2580,7 @@
    "start": 603,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      20,
@@ -2607,17 +2612,18 @@
    "id": "particles_147",
    "type": "particles",
    "start": 603,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      20,
-     200.5,
+     201,
      4
     ],
-    "size": 0.8999999999999999,
-    "count": 3.5
+    "size": 1.2000000000000002,
+    "count": 21.0,
+    "speed": 0.9
    }
   },
   {
@@ -2642,7 +2648,7 @@
     ],
     "radius": 6,
     "height": 1.1199999999999999,
-    "color": "#FF8A30"
+    "color": "#40C6FF"
    }
   },
   {
@@ -2685,7 +2691,7 @@
    "start": 603,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      2,
@@ -2717,17 +2723,18 @@
    "id": "particles_154",
    "type": "particles",
    "start": 603,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      2,
-     200.5,
+     201,
      20
     ],
-    "size": 0.8999999999999999,
-    "count": 3.5
+    "size": 1.2000000000000002,
+    "count": 21.0,
+    "speed": 0.9
    }
   },
   {

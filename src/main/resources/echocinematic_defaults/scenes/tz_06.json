@@ -1111,7 +1111,7 @@
      8
     ],
     "size": 5,
-    "color": "#FF6A12",
+    "color": "#18A8FF",
     "intensity": 1
    }
   },
@@ -1121,7 +1121,7 @@
    "start": 440,
    "duration": 88,
    "params": {
-    "particle": "minecraft:small_flame",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "disc",
     "at": [
      24,
@@ -1198,8 +1198,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1230,8 +1230,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1252,8 +1252,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1274,8 +1274,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1296,8 +1296,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1357,8 +1357,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1379,8 +1379,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1401,8 +1401,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1423,8 +1423,8 @@
     ],
     "width": 0.12,
     "spread": 0.09,
-    "color": "#FF8A20",
-    "core": "#FFF4D0"
+    "color": "#30C0FF",
+    "core": "#EAFCFF"
    }
   },
   {
@@ -1485,7 +1485,7 @@
     ],
     "width": 0.5,
     "spread": 0.05,
-    "color": "#FF8A20",
+    "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
@@ -1515,7 +1515,7 @@
    "start": 528,
    "duration": 112,
    "params": {
-    "particle": "minecraft:small_flame",
+    "particle": "minecraft:soul_fire_flame",
     "shape": "disc",
     "actor": "zerion_over",
     "at": [
@@ -1570,7 +1570,7 @@
     ],
     "radius": 15,
     "height": 2.5600000000000005,
-    "color": "#FF6A12"
+    "color": "#18A8FF"
    }
   },
   {
@@ -1613,7 +1613,7 @@
    "start": 528,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      24,
@@ -1629,17 +1629,18 @@
    "id": "particles_85",
    "type": "particles",
    "start": 528,
-   "duration": 4,
+   "duration": 6,
    "params": {
-    "particle": "minecraft:lava",
+    "particle": "minecraft:electric_spark",
     "shape": "sphere",
     "at": [
      24,
-     201.5,
+     202,
      8
     ],
-    "size": 2.25,
-    "count": 8.0
+    "size": 3.0,
+    "count": 48.0,
+    "speed": 0.9
    }
   },
   {
@@ -1656,8 +1657,8 @@
     "size": 0.5,
     "sizeTo": 13,
     "fill": 0.12,
-    "color": "#FF7A18",
-    "core": "#3A0C04"
+    "color": "#20B0FF",
+    "core": "#04223C"
    }
   },
   {
@@ -1666,7 +1667,7 @@
    "start": 528,
    "duration": 12,
    "params": {
-    "color": "#FFE9C0",
+    "color": "#E4F4FF",
     "intensity": 1
    }
   },
@@ -1764,8 +1765,8 @@
      0.3
     ],
     "width": 0.4,
-    "color": "#FF6A12",
-    "core": "#FFE9B0",
+    "color": "#18A8FF",
+    "core": "#DDF8FF",
     "grow": 9,
     "fadeOut": 6
    }
@@ -1896,7 +1897,7 @@
     ],
     "radius": 6,
     "height": 1.2800000000000002,
-    "color": "#FFB060"
+    "color": "#90DCFF"
    }
   },
   {
@@ -1957,7 +1958,7 @@
    "start": 617,
    "duration": 6,
    "params": {
-    "color": "#FFE9C0",
+    "color": "#E4F4FF",
     "intensity": 0.6
    }
   },
