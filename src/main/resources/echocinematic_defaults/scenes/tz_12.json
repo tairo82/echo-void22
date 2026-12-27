@@ -149,7 +149,7 @@
    "start": 0,
    "duration": 720,
    "params": {
-    "brightness": 2.1,
+    "brightness": 1.5,
     "tint": "#DCCBF6",
     "fadeIn": 0,
     "fadeOut": 0
@@ -272,7 +272,7 @@
    }
   },
   {
-   "id": "camera_80",
+   "id": "camera_79",
    "type": "camera",
    "start": 0,
    "duration": 240,
@@ -280,23 +280,23 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 4.838,
-      "y": 203.2,
-      "z": -19.406,
+      "x": 4.113,
+      "y": 203.0,
+      "z": -16.495,
       "yaw": 14.0,
-      "pitch": 1.718,
+      "pitch": 1.348,
       "roll": 0.0
      },
      {
-      "x": 4.838,
-      "y": 203.2,
-      "z": -19.406,
+      "x": 4.113,
+      "y": 203.0,
+      "z": -16.495,
       "yaw": 14.0,
-      "pitch": 1.718,
+      "pitch": 1.348,
       "roll": 0.0
      }
     ],
-    "fov": 62,
+    "fov": 58,
     "easing": "ease_out",
     "shake": 0.3
    }
@@ -392,7 +392,7 @@
    }
   },
   {
-   "id": "camera_81",
+   "id": "camera_80",
    "type": "camera",
    "start": 240,
    "duration": 52,
@@ -400,23 +400,23 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 4.838,
-      "y": 203.2,
-      "z": -19.406,
+      "x": 4.113,
+      "y": 203.0,
+      "z": -16.495,
       "yaw": 14.0,
-      "pitch": 1.718,
+      "pitch": 1.348,
       "roll": 0.0
      },
      {
-      "x": 6.29,
-      "y": 204.0,
-      "z": -25.228,
+      "x": 5.322,
+      "y": 203.8,
+      "z": -21.347,
       "yaw": 14.0,
-      "pitch": 2.203,
+      "pitch": 2.083,
       "roll": 0.0
      }
     ],
-    "fov": 62,
+    "fov": 58,
     "easing": "ease_out",
     "shake": 0.3
    }
@@ -432,9 +432,9 @@
      201.7,
      0
     ],
-    "size": 1.2,
-    "sizeTo": 2,
-    "fill": 0.2,
+    "size": 0.8,
+    "sizeTo": 1.1,
+    "fill": 0.15,
     "color": "#8B3DFF",
     "core": "#E9D2FF"
    }
@@ -450,9 +450,9 @@
      201.7,
      0
     ],
-    "size": 1.2,
-    "sizeTo": 2,
-    "fill": 0.2,
+    "size": 0.8,
+    "sizeTo": 1.1,
+    "fill": 0.15,
     "color": "#FF6A12",
     "core": "#FFF0C8"
    }
@@ -649,7 +649,7 @@
    "start": 260,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      0,
@@ -662,24 +662,7 @@
    }
   },
   {
-   "id": "particles_36",
-   "type": "particles",
-   "start": 260,
-   "duration": 4,
-   "params": {
-    "particle": "minecraft:lava",
-    "shape": "sphere",
-    "at": [
-     0,
-     200.9,
-     0
-    ],
-    "size": 3.9,
-    "count": 10.0
-   }
-  },
-  {
-   "id": "particles_38",
+   "id": "particles_37",
    "type": "particles",
    "start": 260,
    "duration": 340,
@@ -697,7 +680,7 @@
    }
   },
   {
-   "id": "particles_39",
+   "id": "particles_38",
    "type": "particles",
    "start": 260,
    "duration": 340,
@@ -710,12 +693,12 @@
      0
     ],
     "size": 2,
-    "count": 16,
+    "count": 12,
     "speed": 0.6
    }
   },
   {
-   "id": "particles_40",
+   "id": "particles_39",
    "type": "particles",
    "start": 260,
    "duration": 340,
@@ -728,11 +711,11 @@
      0
     ],
     "size": 6,
-    "count": 1.4
+    "count": 0.4
    }
   },
   {
-   "id": "bolt_41",
+   "id": "bolt_40",
    "type": "bolt",
    "start": 264,
    "duration": 8,
@@ -753,7 +736,7 @@
    }
   },
   {
-   "id": "shake_37",
+   "id": "shake_36",
    "type": "shake",
    "start": 270,
    "duration": 330,
@@ -762,7 +745,7 @@
    }
   },
   {
-   "id": "bolt_42",
+   "id": "bolt_41",
    "type": "bolt",
    "start": 274,
    "duration": 8,
@@ -783,7 +766,7 @@
    }
   },
   {
-   "id": "wave_71",
+   "id": "wave_70",
    "type": "wave",
    "start": 280,
    "duration": 32,
@@ -799,7 +782,7 @@
    }
   },
   {
-   "id": "bolt_43",
+   "id": "bolt_42",
    "type": "bolt",
    "start": 285,
    "duration": 8,
@@ -820,7 +803,7 @@
    }
   },
   {
-   "id": "camera_82",
+   "id": "camera_81",
    "type": "camera",
    "start": 292,
    "duration": 60,
@@ -850,7 +833,7 @@
    }
   },
   {
-   "id": "bolt_44",
+   "id": "bolt_43",
    "type": "bolt",
    "start": 295,
    "duration": 8,
@@ -871,7 +854,7 @@
    }
   },
   {
-   "id": "bolt_45",
+   "id": "bolt_44",
    "type": "bolt",
    "start": 306,
    "duration": 8,
@@ -892,7 +875,7 @@
    }
   },
   {
-   "id": "wave_72",
+   "id": "wave_71",
    "type": "wave",
    "start": 312,
    "duration": 32,
@@ -908,7 +891,7 @@
    }
   },
   {
-   "id": "bolt_46",
+   "id": "bolt_45",
    "type": "bolt",
    "start": 316,
    "duration": 8,
@@ -929,7 +912,7 @@
    }
   },
   {
-   "id": "bolt_47",
+   "id": "bolt_46",
    "type": "bolt",
    "start": 326,
    "duration": 8,
@@ -950,7 +933,7 @@
    }
   },
   {
-   "id": "bolt_48",
+   "id": "bolt_47",
    "type": "bolt",
    "start": 337,
    "duration": 8,
@@ -971,7 +954,7 @@
    }
   },
   {
-   "id": "wave_73",
+   "id": "wave_72",
    "type": "wave",
    "start": 344,
    "duration": 32,
@@ -987,7 +970,7 @@
    }
   },
   {
-   "id": "bolt_49",
+   "id": "bolt_48",
    "type": "bolt",
    "start": 347,
    "duration": 8,
@@ -1008,7 +991,7 @@
    }
   },
   {
-   "id": "camera_83",
+   "id": "camera_82",
    "type": "camera",
    "start": 352,
    "duration": 60,
@@ -1038,7 +1021,7 @@
    }
   },
   {
-   "id": "bolt_50",
+   "id": "bolt_49",
    "type": "bolt",
    "start": 358,
    "duration": 8,
@@ -1059,7 +1042,7 @@
    }
   },
   {
-   "id": "bolt_51",
+   "id": "bolt_50",
    "type": "bolt",
    "start": 368,
    "duration": 8,
@@ -1080,7 +1063,7 @@
    }
   },
   {
-   "id": "wave_74",
+   "id": "wave_73",
    "type": "wave",
    "start": 376,
    "duration": 32,
@@ -1096,7 +1079,7 @@
    }
   },
   {
-   "id": "bolt_52",
+   "id": "bolt_51",
    "type": "bolt",
    "start": 378,
    "duration": 8,
@@ -1117,7 +1100,7 @@
    }
   },
   {
-   "id": "bolt_53",
+   "id": "bolt_52",
    "type": "bolt",
    "start": 389,
    "duration": 8,
@@ -1138,7 +1121,7 @@
    }
   },
   {
-   "id": "bolt_54",
+   "id": "bolt_53",
    "type": "bolt",
    "start": 399,
    "duration": 8,
@@ -1159,7 +1142,7 @@
    }
   },
   {
-   "id": "wave_75",
+   "id": "wave_74",
    "type": "wave",
    "start": 408,
    "duration": 32,
@@ -1175,7 +1158,7 @@
    }
   },
   {
-   "id": "bolt_55",
+   "id": "bolt_54",
    "type": "bolt",
    "start": 410,
    "duration": 8,
@@ -1196,7 +1179,7 @@
    }
   },
   {
-   "id": "camera_84",
+   "id": "camera_83",
    "type": "camera",
    "start": 412,
    "duration": 32,
@@ -1204,37 +1187,37 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -9.837,
+      "x": -10.846,
       "y": 201.48,
-      "z": -3.195,
-      "yaw": 20.0,
-      "pitch": -1.179,
+      "z": -4.397,
+      "yaw": 2.0,
+      "pitch": -0.911,
       "roll": 0.0
      },
      {
-      "x": -9.94,
+      "x": -10.86,
       "y": 201.48,
-      "z": -2.913,
-      "yaw": 20.0,
-      "pitch": -1.294,
+      "z": -3.998,
+      "yaw": 2.0,
+      "pitch": -1.003,
       "roll": 0.0
      },
      {
-      "x": -10.042,
+      "x": -10.874,
       "y": 201.48,
-      "z": -2.631,
-      "yaw": 20.0,
-      "pitch": -1.432,
+      "z": -3.598,
+      "yaw": 2.0,
+      "pitch": -1.114,
       "roll": 0.0
      }
     ],
-    "fov": 40,
+    "fov": 38,
     "easing": "linear",
     "shake": 0.5
    }
   },
   {
-   "id": "bolt_56",
+   "id": "bolt_55",
    "type": "bolt",
    "start": 420,
    "duration": 8,
@@ -1255,7 +1238,7 @@
    }
   },
   {
-   "id": "bolt_57",
+   "id": "bolt_56",
    "type": "bolt",
    "start": 430,
    "duration": 8,
@@ -1276,7 +1259,7 @@
    }
   },
   {
-   "id": "wave_76",
+   "id": "wave_75",
    "type": "wave",
    "start": 440,
    "duration": 32,
@@ -1292,7 +1275,7 @@
    }
   },
   {
-   "id": "bolt_58",
+   "id": "bolt_57",
    "type": "bolt",
    "start": 441,
    "duration": 8,
@@ -1313,7 +1296,7 @@
    }
   },
   {
-   "id": "camera_85",
+   "id": "camera_84",
    "type": "camera",
    "start": 444,
    "duration": 32,
@@ -1321,37 +1304,37 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 9.837,
+      "x": 10.846,
       "y": 201.48,
-      "z": 3.195,
-      "yaw": -160.0,
-      "pitch": -1.179,
+      "z": 4.397,
+      "yaw": -178.0,
+      "pitch": -0.911,
       "roll": 0.0
      },
      {
-      "x": 9.94,
+      "x": 10.86,
       "y": 201.48,
-      "z": 2.913,
-      "yaw": -160.0,
-      "pitch": -1.294,
+      "z": 3.998,
+      "yaw": -178.0,
+      "pitch": -1.003,
       "roll": 0.0
      },
      {
-      "x": 10.042,
+      "x": 10.874,
       "y": 201.48,
-      "z": 2.631,
-      "yaw": -160.0,
-      "pitch": -1.432,
+      "z": 3.598,
+      "yaw": -178.0,
+      "pitch": -1.114,
       "roll": 0.0
      }
     ],
-    "fov": 40,
+    "fov": 38,
     "easing": "linear",
     "shake": 0.5
    }
   },
   {
-   "id": "bolt_59",
+   "id": "bolt_58",
    "type": "bolt",
    "start": 451,
    "duration": 8,
@@ -1372,7 +1355,7 @@
    }
   },
   {
-   "id": "bolt_60",
+   "id": "bolt_59",
    "type": "bolt",
    "start": 462,
    "duration": 8,
@@ -1393,7 +1376,7 @@
    }
   },
   {
-   "id": "bolt_61",
+   "id": "bolt_60",
    "type": "bolt",
    "start": 472,
    "duration": 8,
@@ -1414,7 +1397,7 @@
    }
   },
   {
-   "id": "wave_77",
+   "id": "wave_76",
    "type": "wave",
    "start": 472,
    "duration": 32,
@@ -1430,7 +1413,7 @@
    }
   },
   {
-   "id": "camera_86",
+   "id": "camera_85",
    "type": "camera",
    "start": 476,
    "duration": 124,
@@ -1500,7 +1483,7 @@
    }
   },
   {
-   "id": "bolt_62",
+   "id": "bolt_61",
    "type": "bolt",
    "start": 482,
    "duration": 8,
@@ -1521,7 +1504,7 @@
    }
   },
   {
-   "id": "fade_87",
+   "id": "fade_86",
    "type": "fade",
    "start": 492,
    "duration": 100,
@@ -1532,7 +1515,7 @@
    }
   },
   {
-   "id": "bolt_63",
+   "id": "bolt_62",
    "type": "bolt",
    "start": 493,
    "duration": 8,
@@ -1553,7 +1536,7 @@
    }
   },
   {
-   "id": "bolt_64",
+   "id": "bolt_63",
    "type": "bolt",
    "start": 503,
    "duration": 8,
@@ -1574,7 +1557,7 @@
    }
   },
   {
-   "id": "wave_78",
+   "id": "wave_77",
    "type": "wave",
    "start": 504,
    "duration": 32,
@@ -1590,7 +1573,7 @@
    }
   },
   {
-   "id": "bolt_65",
+   "id": "bolt_64",
    "type": "bolt",
    "start": 514,
    "duration": 8,
@@ -1611,7 +1594,7 @@
    }
   },
   {
-   "id": "bolt_66",
+   "id": "bolt_65",
    "type": "bolt",
    "start": 524,
    "duration": 8,
@@ -1632,7 +1615,7 @@
    }
   },
   {
-   "id": "bolt_67",
+   "id": "bolt_66",
    "type": "bolt",
    "start": 534,
    "duration": 8,
@@ -1653,7 +1636,7 @@
    }
   },
   {
-   "id": "wave_79",
+   "id": "wave_78",
    "type": "wave",
    "start": 536,
    "duration": 32,
@@ -1669,7 +1652,7 @@
    }
   },
   {
-   "id": "bolt_68",
+   "id": "bolt_67",
    "type": "bolt",
    "start": 545,
    "duration": 8,
@@ -1690,7 +1673,7 @@
    }
   },
   {
-   "id": "bolt_69",
+   "id": "bolt_68",
    "type": "bolt",
    "start": 555,
    "duration": 8,
@@ -1711,7 +1694,7 @@
    }
   },
   {
-   "id": "bolt_70",
+   "id": "bolt_69",
    "type": "bolt",
    "start": 566,
    "duration": 8,
@@ -1732,7 +1715,7 @@
    }
   },
   {
-   "id": "fade_88",
+   "id": "fade_87",
    "type": "fade",
    "start": 592,
    "duration": 128,

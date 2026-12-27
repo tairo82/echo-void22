@@ -240,7 +240,7 @@
    }
   },
   {
-   "id": "action_43",
+   "id": "action_42",
    "type": "action",
    "start": 0,
    "duration": 640,
@@ -251,7 +251,7 @@
    }
   },
   {
-   "id": "camera_44",
+   "id": "camera_43",
    "type": "camera",
    "start": 0,
    "duration": 240,
@@ -280,7 +280,7 @@
    }
   },
   {
-   "id": "camera_45",
+   "id": "camera_44",
    "type": "camera",
    "start": 240,
    "duration": 48,
@@ -450,7 +450,7 @@
    }
   },
   {
-   "id": "camera_46",
+   "id": "camera_45",
    "type": "camera",
    "start": 288,
    "duration": 40,
@@ -540,7 +540,7 @@
    }
   },
   {
-   "id": "camera_47",
+   "id": "camera_46",
    "type": "camera",
    "start": 328,
    "duration": 44,
@@ -733,24 +733,7 @@
    }
   },
   {
-   "id": "particles_40",
-   "type": "particles",
-   "start": 332,
-   "duration": 4,
-   "params": {
-    "particle": "minecraft:lava",
-    "shape": "sphere",
-    "at": [
-     -7.5,
-     200.5,
-     -1.0
-    ],
-    "size": 1.95,
-    "count": 6.0
-   }
-  },
-  {
-   "id": "flash_41",
+   "id": "flash_40",
    "type": "flash",
    "start": 332,
    "duration": 10,
@@ -760,7 +743,7 @@
    }
   },
   {
-   "id": "animation_42",
+   "id": "animation_41",
    "type": "animation",
    "start": 332,
    "duration": 36,
@@ -808,7 +791,7 @@
    }
   },
   {
-   "id": "animation_49",
+   "id": "animation_48",
    "type": "animation",
    "start": 368,
    "duration": 152,
@@ -819,7 +802,7 @@
    }
   },
   {
-   "id": "camera_48",
+   "id": "camera_47",
    "type": "camera",
    "start": 372,
    "duration": 48,
@@ -848,7 +831,7 @@
    }
   },
   {
-   "id": "camera_131",
+   "id": "camera_130",
    "type": "camera",
    "start": 420,
    "duration": 38,
@@ -856,67 +839,67 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 1.396,
-      "y": 202.6,
-      "z": 6.348,
+      "x": 8.832,
+      "y": 201.85,
+      "z": 7.055,
       "yaw": 167.595,
-      "pitch": 5.274,
+      "pitch": 3.691,
       "roll": 0.0
      },
      {
-      "x": 0.987,
-      "y": 202.557,
-      "z": 6.352,
+      "x": 8.439,
+      "y": 201.836,
+      "z": 7.042,
       "yaw": 171.166,
-      "pitch": 4.953,
+      "pitch": 3.61,
       "roll": 0.0
      },
      {
-      "x": 0.583,
-      "y": 202.514,
-      "z": 6.33,
+      "x": 8.053,
+      "y": 201.821,
+      "z": 7.003,
       "yaw": 174.738,
-      "pitch": 4.625,
+      "pitch": 3.526,
       "roll": 0.0
      },
      {
-      "x": 6.732,
-      "y": 201.721,
-      "z": 8.278,
+      "x": 7.675,
+      "y": 201.807,
+      "z": 6.94,
       "yaw": 178.309,
-      "pitch": 4.289,
+      "pitch": 3.439,
       "roll": 0.0
      },
      {
-      "x": 6.605,
-      "y": 201.679,
-      "z": 7.932,
+      "x": 7.518,
+      "y": 201.793,
+      "z": 6.635,
       "yaw": 181.88,
-      "pitch": 3.945,
+      "pitch": 3.35,
       "roll": 0.0
      },
      {
-      "x": 6.294,
-      "y": 201.636,
-      "z": 7.765,
+      "x": 7.298,
+      "y": 201.779,
+      "z": 6.384,
       "yaw": 185.452,
-      "pitch": 3.593,
+      "pitch": 3.258,
       "roll": 0.0
      },
      {
-      "x": 7.838,
-      "y": 201.593,
-      "z": 5.844,
+      "x": 6.954,
+      "y": 201.764,
+      "z": 6.254,
       "yaw": 189.023,
-      "pitch": 3.232,
+      "pitch": 3.164,
       "roll": 0.0
      },
      {
-      "x": 7.331,
-      "y": 201.55,
-      "z": 5.829,
+      "x": 6.449,
+      "y": 201.75,
+      "z": 6.252,
       "yaw": 192.595,
-      "pitch": 2.862,
+      "pitch": 3.066,
       "roll": 0.0
      }
     ],
@@ -926,7 +909,7 @@
    }
   },
   {
-   "id": "action_50",
+   "id": "action_49",
    "type": "action",
    "start": 430,
    "duration": 1,
@@ -936,7 +919,7 @@
    }
   },
   {
-   "id": "beam_53",
+   "id": "beam_52",
    "type": "beam",
    "start": 430,
    "duration": 7,
@@ -959,7 +942,7 @@
    }
   },
   {
-   "id": "particles_54",
+   "id": "particles_53",
    "type": "particles",
    "start": 430,
    "duration": 2,
@@ -977,7 +960,7 @@
    }
   },
   {
-   "id": "action_52",
+   "id": "action_51",
    "type": "action",
    "start": 431,
    "duration": 1,
@@ -995,7 +978,7 @@
    }
   },
   {
-   "id": "action_51",
+   "id": "action_50",
    "type": "action",
    "start": 433,
    "duration": 1,
@@ -1005,7 +988,7 @@
    }
   },
   {
-   "id": "particles_55",
+   "id": "particles_54",
    "type": "particles",
    "start": 433,
    "duration": 2,
@@ -1023,7 +1006,7 @@
    }
   },
   {
-   "id": "action_56",
+   "id": "action_55",
    "type": "action",
    "start": 434,
    "duration": 4,
@@ -1049,7 +1032,7 @@
    }
   },
   {
-   "id": "animation_57",
+   "id": "animation_56",
    "type": "animation",
    "start": 434,
    "duration": 12,
@@ -1060,7 +1043,7 @@
    }
   },
   {
-   "id": "animation_59",
+   "id": "animation_58",
    "type": "animation",
    "start": 435,
    "duration": 12,
@@ -1071,7 +1054,7 @@
    }
   },
   {
-   "id": "slash_58",
+   "id": "slash_57",
    "type": "slash",
    "start": 436,
    "duration": 5,
@@ -1091,7 +1074,7 @@
    }
   },
   {
-   "id": "particles_60",
+   "id": "particles_59",
    "type": "particles",
    "start": 438,
    "duration": 3,
@@ -1109,7 +1092,7 @@
    }
   },
   {
-   "id": "particles_61",
+   "id": "particles_60",
    "type": "particles",
    "start": 438,
    "duration": 2,
@@ -1127,7 +1110,7 @@
    }
   },
   {
-   "id": "glow_62",
+   "id": "glow_61",
    "type": "glow",
    "start": 438,
    "duration": 4,
@@ -1143,7 +1126,7 @@
    }
   },
   {
-   "id": "shake_63",
+   "id": "shake_62",
    "type": "shake",
    "start": 438,
    "duration": 5,
@@ -1152,7 +1135,7 @@
    }
   },
   {
-   "id": "action_64",
+   "id": "action_63",
    "type": "action",
    "start": 439,
    "duration": 5,
@@ -1170,15 +1153,15 @@
     "smooth": false,
     "easing": "linear",
     "at": [
-     5.908617664558086,
+     5.91,
      200.0,
-     2.660572871765476
+     2.66
     ],
     "keep": true
    }
   },
   {
-   "id": "action_65",
+   "id": "action_64",
    "type": "action",
    "start": 447,
    "duration": 1,
@@ -1188,7 +1171,7 @@
    }
   },
   {
-   "id": "beam_68",
+   "id": "beam_67",
    "type": "beam",
    "start": 447,
    "duration": 7,
@@ -1211,7 +1194,7 @@
    }
   },
   {
-   "id": "particles_69",
+   "id": "particles_68",
    "type": "particles",
    "start": 447,
    "duration": 2,
@@ -1229,7 +1212,7 @@
    }
   },
   {
-   "id": "action_67",
+   "id": "action_66",
    "type": "action",
    "start": 448,
    "duration": 1,
@@ -1247,7 +1230,7 @@
    }
   },
   {
-   "id": "action_66",
+   "id": "action_65",
    "type": "action",
    "start": 450,
    "duration": 1,
@@ -1257,7 +1240,7 @@
    }
   },
   {
-   "id": "particles_70",
+   "id": "particles_69",
    "type": "particles",
    "start": 450,
    "duration": 2,
@@ -1275,7 +1258,7 @@
    }
   },
   {
-   "id": "action_71",
+   "id": "action_70",
    "type": "action",
    "start": 451,
    "duration": 4,
@@ -1293,15 +1276,15 @@
     "smooth": false,
     "easing": "linear",
     "at": [
-     7.845952681617807,
+     7.85,
      200.0,
-     0.6390058974422879
+     0.64
     ],
     "keep": true
    }
   },
   {
-   "id": "animation_72",
+   "id": "animation_71",
    "type": "animation",
    "start": 451,
    "duration": 12,
@@ -1312,7 +1295,7 @@
    }
   },
   {
-   "id": "animation_74",
+   "id": "animation_73",
    "type": "animation",
    "start": 452,
    "duration": 12,
@@ -1323,7 +1306,7 @@
    }
   },
   {
-   "id": "slash_73",
+   "id": "slash_72",
    "type": "slash",
    "start": 453,
    "duration": 5,
@@ -1343,7 +1326,7 @@
    }
   },
   {
-   "id": "particles_75",
+   "id": "particles_74",
    "type": "particles",
    "start": 455,
    "duration": 3,
@@ -1361,7 +1344,7 @@
    }
   },
   {
-   "id": "particles_76",
+   "id": "particles_75",
    "type": "particles",
    "start": 455,
    "duration": 2,
@@ -1379,7 +1362,7 @@
    }
   },
   {
-   "id": "glow_77",
+   "id": "glow_76",
    "type": "glow",
    "start": 455,
    "duration": 4,
@@ -1395,7 +1378,7 @@
    }
   },
   {
-   "id": "shake_78",
+   "id": "shake_77",
    "type": "shake",
    "start": 455,
    "duration": 5,
@@ -1404,7 +1387,7 @@
    }
   },
   {
-   "id": "action_79",
+   "id": "action_78",
    "type": "action",
    "start": 456,
    "duration": 5,
@@ -1422,15 +1405,15 @@
     "smooth": false,
     "easing": "linear",
     "at": [
-     9.608136616352848,
+     9.61,
      200.0,
-     -0.8390698043273235
+     -0.84
     ],
     "keep": true
    }
   },
   {
-   "id": "camera_132",
+   "id": "camera_131",
    "type": "camera",
    "start": 458,
    "duration": 32,
@@ -1500,7 +1483,7 @@
    }
   },
   {
-   "id": "action_80",
+   "id": "action_79",
    "type": "action",
    "start": 464,
    "duration": 1,
@@ -1510,7 +1493,7 @@
    }
   },
   {
-   "id": "beam_83",
+   "id": "beam_82",
    "type": "beam",
    "start": 464,
    "duration": 7,
@@ -1533,7 +1516,7 @@
    }
   },
   {
-   "id": "particles_84",
+   "id": "particles_83",
    "type": "particles",
    "start": 464,
    "duration": 2,
@@ -1551,7 +1534,7 @@
    }
   },
   {
-   "id": "action_82",
+   "id": "action_81",
    "type": "action",
    "start": 465,
    "duration": 1,
@@ -1569,7 +1552,7 @@
    }
   },
   {
-   "id": "action_81",
+   "id": "action_80",
    "type": "action",
    "start": 467,
    "duration": 1,
@@ -1579,7 +1562,7 @@
    }
   },
   {
-   "id": "particles_85",
+   "id": "particles_84",
    "type": "particles",
    "start": 467,
    "duration": 2,
@@ -1597,7 +1580,7 @@
    }
   },
   {
-   "id": "action_86",
+   "id": "action_85",
    "type": "action",
    "start": 468,
    "duration": 4,
@@ -1615,15 +1598,15 @@
     "smooth": false,
     "easing": "linear",
     "at": [
-     7.462869217544972,
+     7.46,
      200.0,
-     0.9603267021748121
+     0.96
     ],
     "keep": true
    }
   },
   {
-   "id": "animation_87",
+   "id": "animation_86",
    "type": "animation",
    "start": 468,
    "duration": 12,
@@ -1634,7 +1617,7 @@
    }
   },
   {
-   "id": "animation_89",
+   "id": "animation_88",
    "type": "animation",
    "start": 469,
    "duration": 12,
@@ -1645,7 +1628,7 @@
    }
   },
   {
-   "id": "slash_88",
+   "id": "slash_87",
    "type": "slash",
    "start": 470,
    "duration": 5,
@@ -1665,7 +1648,7 @@
    }
   },
   {
-   "id": "particles_90",
+   "id": "particles_89",
    "type": "particles",
    "start": 472,
    "duration": 3,
@@ -1683,7 +1666,7 @@
    }
   },
   {
-   "id": "particles_91",
+   "id": "particles_90",
    "type": "particles",
    "start": 472,
    "duration": 2,
@@ -1701,7 +1684,7 @@
    }
   },
   {
-   "id": "glow_92",
+   "id": "glow_91",
    "type": "glow",
    "start": 472,
    "duration": 4,
@@ -1717,7 +1700,7 @@
    }
   },
   {
-   "id": "shake_93",
+   "id": "shake_92",
    "type": "shake",
    "start": 472,
    "duration": 5,
@@ -1726,7 +1709,7 @@
    }
   },
   {
-   "id": "action_94",
+   "id": "action_93",
    "type": "action",
    "start": 473,
    "duration": 5,
@@ -1744,15 +1727,15 @@
     "smooth": false,
     "easing": "linear",
     "at": [
-     5.628507882812075,
+     5.63,
      200.0,
-     -0.42715969186188074
+     -0.43
     ],
     "keep": true
    }
   },
   {
-   "id": "action_95",
+   "id": "action_94",
    "type": "action",
    "start": 478,
    "duration": 1,
@@ -1762,7 +1745,7 @@
    }
   },
   {
-   "id": "beam_98",
+   "id": "beam_97",
    "type": "beam",
    "start": 478,
    "duration": 7,
@@ -1785,7 +1768,7 @@
    }
   },
   {
-   "id": "particles_99",
+   "id": "particles_98",
    "type": "particles",
    "start": 478,
    "duration": 2,
@@ -1803,7 +1786,7 @@
    }
   },
   {
-   "id": "action_97",
+   "id": "action_96",
    "type": "action",
    "start": 479,
    "duration": 1,
@@ -1821,7 +1804,7 @@
    }
   },
   {
-   "id": "action_96",
+   "id": "action_95",
    "type": "action",
    "start": 481,
    "duration": 1,
@@ -1831,7 +1814,7 @@
    }
   },
   {
-   "id": "particles_100",
+   "id": "particles_99",
    "type": "particles",
    "start": 481,
    "duration": 2,
@@ -1849,7 +1832,7 @@
    }
   },
   {
-   "id": "animation_101",
+   "id": "animation_100",
    "type": "animation",
    "start": 482,
    "duration": 12,
@@ -1860,7 +1843,7 @@
    }
   },
   {
-   "id": "slash_102",
+   "id": "slash_101",
    "type": "slash",
    "start": 484,
    "duration": 5,
@@ -1880,7 +1863,7 @@
    }
   },
   {
-   "id": "animation_103",
+   "id": "animation_102",
    "type": "animation",
    "start": 486,
    "duration": 12,
@@ -1891,7 +1874,7 @@
    }
   },
   {
-   "id": "particles_104",
+   "id": "particles_103",
    "type": "particles",
    "start": 486,
    "duration": 3,
@@ -1909,7 +1892,7 @@
    }
   },
   {
-   "id": "particles_105",
+   "id": "particles_104",
    "type": "particles",
    "start": 486,
    "duration": 3,
@@ -1927,7 +1910,7 @@
    }
   },
   {
-   "id": "particles_106",
+   "id": "particles_105",
    "type": "particles",
    "start": 486,
    "duration": 2,
@@ -1945,7 +1928,7 @@
    }
   },
   {
-   "id": "glow_107",
+   "id": "glow_106",
    "type": "glow",
    "start": 486,
    "duration": 4,
@@ -1961,7 +1944,7 @@
    }
   },
   {
-   "id": "flash_108",
+   "id": "flash_107",
    "type": "flash",
    "start": 486,
    "duration": 4,
@@ -1971,7 +1954,7 @@
    }
   },
   {
-   "id": "shake_109",
+   "id": "shake_108",
    "type": "shake",
    "start": 486,
    "duration": 7,
@@ -1980,7 +1963,7 @@
    }
   },
   {
-   "id": "action_110",
+   "id": "action_109",
    "type": "action",
    "start": 487,
    "duration": 8,
@@ -1999,14 +1982,14 @@
     "easing": "ease_out",
     "at": [
      9.6,
-     200.0,
+     200,
      2.6
     ],
     "keep": true
    }
   },
   {
-   "id": "camera_133",
+   "id": "camera_132",
    "type": "camera",
    "start": 490,
    "duration": 32,
@@ -2076,7 +2059,7 @@
    }
   },
   {
-   "id": "action_111",
+   "id": "action_110",
    "type": "action",
    "start": 492,
    "duration": 1,
@@ -2086,7 +2069,7 @@
    }
   },
   {
-   "id": "beam_114",
+   "id": "beam_113",
    "type": "beam",
    "start": 492,
    "duration": 7,
@@ -2109,7 +2092,7 @@
    }
   },
   {
-   "id": "particles_115",
+   "id": "particles_114",
    "type": "particles",
    "start": 492,
    "duration": 2,
@@ -2127,7 +2110,7 @@
    }
   },
   {
-   "id": "action_113",
+   "id": "action_112",
    "type": "action",
    "start": 493,
    "duration": 1,
@@ -2145,7 +2128,7 @@
    }
   },
   {
-   "id": "action_112",
+   "id": "action_111",
    "type": "action",
    "start": 495,
    "duration": 1,
@@ -2155,7 +2138,7 @@
    }
   },
   {
-   "id": "particles_116",
+   "id": "particles_115",
    "type": "particles",
    "start": 495,
    "duration": 2,
@@ -2173,7 +2156,7 @@
    }
   },
   {
-   "id": "action_117",
+   "id": "action_116",
    "type": "action",
    "start": 496,
    "duration": 4,
@@ -2191,15 +2174,15 @@
     "smooth": false,
     "easing": "linear",
     "at": [
-     7.46542490236138,
+     7.47,
      200.0,
-     0.9569773182339463
+     0.96
     ],
     "keep": true
    }
   },
   {
-   "id": "animation_118",
+   "id": "animation_117",
    "type": "animation",
    "start": 496,
    "duration": 12,
@@ -2210,7 +2193,7 @@
    }
   },
   {
-   "id": "slash_119",
+   "id": "slash_118",
    "type": "slash",
    "start": 498,
    "duration": 5,
@@ -2230,7 +2213,7 @@
    }
   },
   {
-   "id": "animation_120",
+   "id": "animation_119",
    "type": "animation",
    "start": 500,
    "duration": 12,
@@ -2241,7 +2224,7 @@
    }
   },
   {
-   "id": "particles_121",
+   "id": "particles_120",
    "type": "particles",
    "start": 500,
    "duration": 3,
@@ -2259,7 +2242,7 @@
    }
   },
   {
-   "id": "particles_122",
+   "id": "particles_121",
    "type": "particles",
    "start": 500,
    "duration": 3,
@@ -2277,7 +2260,7 @@
    }
   },
   {
-   "id": "particles_123",
+   "id": "particles_122",
    "type": "particles",
    "start": 500,
    "duration": 2,
@@ -2295,7 +2278,7 @@
    }
   },
   {
-   "id": "glow_124",
+   "id": "glow_123",
    "type": "glow",
    "start": 500,
    "duration": 4,
@@ -2311,7 +2294,7 @@
    }
   },
   {
-   "id": "flash_125",
+   "id": "flash_124",
    "type": "flash",
    "start": 500,
    "duration": 4,
@@ -2321,7 +2304,7 @@
    }
   },
   {
-   "id": "shake_126",
+   "id": "shake_125",
    "type": "shake",
    "start": 500,
    "duration": 7,
@@ -2330,7 +2313,7 @@
    }
   },
   {
-   "id": "action_127",
+   "id": "action_126",
    "type": "action",
    "start": 501,
    "duration": 8,
@@ -2348,15 +2331,15 @@
     "smooth": false,
     "easing": "ease_out",
     "at": [
-     7.406594485321259,
+     7.41,
      200.0,
-     -1.342270163450199
+     -1.34
     ],
     "keep": true
    }
   },
   {
-   "id": "action_128",
+   "id": "action_127",
    "type": "action",
    "start": 501,
    "duration": 17,
@@ -2409,15 +2392,15 @@
     "smooth": true,
     "easing": "linear",
     "at": [
-     7.406594485321259,
+     7.41,
      200.0,
-     -1.342270163450199
+     -1.34
     ],
     "keep": true
    }
   },
   {
-   "id": "animation_129",
+   "id": "animation_128",
    "type": "animation",
    "start": 501,
    "duration": 17,
@@ -2428,7 +2411,7 @@
    }
   },
   {
-   "id": "animation_130",
+   "id": "animation_129",
    "type": "animation",
    "start": 518,
    "duration": 34,
@@ -2439,7 +2422,7 @@
    }
   },
   {
-   "id": "camera_168",
+   "id": "camera_166",
    "type": "camera",
    "start": 522,
    "duration": 44,
@@ -2468,7 +2451,7 @@
    }
   },
   {
-   "id": "action_134",
+   "id": "action_133",
    "type": "action",
    "start": 524,
    "duration": 1,
@@ -2478,7 +2461,7 @@
    }
   },
   {
-   "id": "beam_137",
+   "id": "beam_136",
    "type": "beam",
    "start": 524,
    "duration": 7,
@@ -2501,7 +2484,7 @@
    }
   },
   {
-   "id": "particles_138",
+   "id": "particles_137",
    "type": "particles",
    "start": 524,
    "duration": 2,
@@ -2519,7 +2502,7 @@
    }
   },
   {
-   "id": "action_136",
+   "id": "action_135",
    "type": "action",
    "start": 525,
    "duration": 1,
@@ -2537,7 +2520,7 @@
    }
   },
   {
-   "id": "action_135",
+   "id": "action_134",
    "type": "action",
    "start": 527,
    "duration": 1,
@@ -2547,7 +2530,7 @@
    }
   },
   {
-   "id": "particles_139",
+   "id": "particles_138",
    "type": "particles",
    "start": 527,
    "duration": 2,
@@ -2565,7 +2548,7 @@
    }
   },
   {
-   "id": "animation_140",
+   "id": "animation_139",
    "type": "animation",
    "start": 530,
    "duration": 32,
@@ -2576,7 +2559,7 @@
    }
   },
   {
-   "id": "glow_141",
+   "id": "glow_140",
    "type": "glow",
    "start": 530,
    "duration": 38,
@@ -2592,7 +2575,7 @@
    }
   },
   {
-   "id": "animation_142",
+   "id": "animation_141",
    "type": "animation",
    "start": 552,
    "duration": 20,
@@ -2603,7 +2586,7 @@
    }
   },
   {
-   "id": "animation_143",
+   "id": "animation_142",
    "type": "animation",
    "start": 561,
    "duration": 14,
@@ -2614,7 +2597,7 @@
    }
   },
   {
-   "id": "camera_169",
+   "id": "camera_167",
    "type": "camera",
    "start": 566,
    "duration": 34,
@@ -2651,7 +2634,7 @@
    }
   },
   {
-   "id": "slash_144",
+   "id": "slash_143",
    "type": "slash",
    "start": 567,
    "duration": 20,
@@ -2677,7 +2660,7 @@
    }
   },
   {
-   "id": "shake_146",
+   "id": "shake_145",
    "type": "shake",
    "start": 567,
    "duration": 25,
@@ -2686,7 +2669,7 @@
    }
   },
   {
-   "id": "slash_145",
+   "id": "slash_144",
    "type": "slash",
    "start": 568,
    "duration": 20,
@@ -2712,7 +2695,7 @@
    }
   },
   {
-   "id": "flash_147",
+   "id": "flash_146",
    "type": "flash",
    "start": 568,
    "duration": 6,
@@ -2722,7 +2705,7 @@
    }
   },
   {
-   "id": "rift_148",
+   "id": "rift_147",
    "type": "rift",
    "start": 570,
    "duration": 58,
@@ -2742,7 +2725,7 @@
    }
   },
   {
-   "id": "rift_149",
+   "id": "rift_148",
    "type": "rift",
    "start": 572,
    "duration": 56,
@@ -2762,7 +2745,7 @@
    }
   },
   {
-   "id": "rift_150",
+   "id": "rift_149",
    "type": "rift",
    "start": 574,
    "duration": 54,
@@ -2782,7 +2765,7 @@
    }
   },
   {
-   "id": "animation_157",
+   "id": "animation_156",
    "type": "animation",
    "start": 574,
    "duration": 8,
@@ -2793,7 +2776,7 @@
    }
   },
   {
-   "id": "rift_151",
+   "id": "rift_150",
    "type": "rift",
    "start": 575,
    "duration": 53,
@@ -2813,7 +2796,7 @@
    }
   },
   {
-   "id": "action_158",
+   "id": "action_157",
    "type": "action",
    "start": 575,
    "duration": 19,
@@ -2866,15 +2849,15 @@
     "smooth": true,
     "easing": "linear",
     "at": [
-     -4.0,
-     200.0,
-     -2.0
+     -4,
+     200,
+     -2
     ],
     "keep": true
    }
   },
   {
-   "id": "rift_152",
+   "id": "rift_151",
    "type": "rift",
    "start": 577,
    "duration": 51,
@@ -2894,7 +2877,7 @@
    }
   },
   {
-   "id": "animation_159",
+   "id": "animation_158",
    "type": "animation",
    "start": 577,
    "duration": 17,
@@ -2905,7 +2888,7 @@
    }
   },
   {
-   "id": "rift_153",
+   "id": "rift_152",
    "type": "rift",
    "start": 579,
    "duration": 49,
@@ -2925,7 +2908,7 @@
    }
   },
   {
-   "id": "rift_154",
+   "id": "rift_153",
    "type": "rift",
    "start": 581,
    "duration": 47,
@@ -2945,7 +2928,7 @@
    }
   },
   {
-   "id": "rift_155",
+   "id": "rift_154",
    "type": "rift",
    "start": 582,
    "duration": 46,
@@ -2965,7 +2948,7 @@
    }
   },
   {
-   "id": "rift_156",
+   "id": "rift_155",
    "type": "rift",
    "start": 584,
    "duration": 44,
@@ -2985,7 +2968,7 @@
    }
   },
   {
-   "id": "shake_160",
+   "id": "shake_159",
    "type": "shake",
    "start": 592,
    "duration": 14,
@@ -2994,7 +2977,7 @@
    }
   },
   {
-   "id": "wave_161",
+   "id": "wave_160",
    "type": "wave",
    "start": 592,
    "duration": 16,
@@ -3010,7 +2993,7 @@
    }
   },
   {
-   "id": "particles_162",
+   "id": "particles_161",
    "type": "particles",
    "start": 592,
    "duration": 1,
@@ -3027,7 +3010,7 @@
    }
   },
   {
-   "id": "particles_163",
+   "id": "particles_162",
    "type": "particles",
    "start": 592,
    "duration": 2,
@@ -3044,7 +3027,7 @@
    }
   },
   {
-   "id": "particles_164",
+   "id": "particles_163",
    "type": "particles",
    "start": 592,
    "duration": 3,
@@ -3062,7 +3045,7 @@
    }
   },
   {
-   "id": "smoke_165",
+   "id": "smoke_164",
    "type": "smoke",
    "start": 592,
    "duration": 29,
@@ -3078,24 +3061,7 @@
    }
   },
   {
-   "id": "particles_166",
-   "type": "particles",
-   "start": 592,
-   "duration": 4,
-   "params": {
-    "particle": "minecraft:lava",
-    "shape": "sphere",
-    "at": [
-     22,
-     201.5,
-     9
-    ],
-    "size": 1.05,
-    "count": 4.5
-   }
-  },
-  {
-   "id": "animation_167",
+   "id": "animation_165",
    "type": "animation",
    "start": 594,
    "duration": 46,
@@ -3106,7 +3072,7 @@
    }
   },
   {
-   "id": "camera_170",
+   "id": "camera_168",
    "type": "camera",
    "start": 600,
    "duration": 40,

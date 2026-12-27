@@ -289,7 +289,7 @@
    }
   },
   {
-   "id": "camera_54",
+   "id": "camera_52",
    "type": "camera",
    "start": 0,
    "duration": 240,
@@ -344,7 +344,7 @@
    }
   },
   {
-   "id": "camera_55",
+   "id": "camera_53",
    "type": "camera",
    "start": 240,
    "duration": 32,
@@ -445,7 +445,7 @@
    }
   },
   {
-   "id": "camera_56",
+   "id": "camera_54",
    "type": "camera",
    "start": 272,
    "duration": 30,
@@ -486,7 +486,7 @@
    }
   },
   {
-   "id": "camera_57",
+   "id": "camera_55",
    "type": "camera",
    "start": 302,
    "duration": 46,
@@ -534,7 +534,7 @@
    }
   },
   {
-   "id": "flash_34",
+   "id": "flash_33",
    "type": "flash",
    "start": 303,
    "duration": 12,
@@ -652,24 +652,7 @@
    }
   },
   {
-   "id": "particles_33",
-   "type": "particles",
-   "start": 304,
-   "duration": 4,
-   "params": {
-    "particle": "minecraft:lava",
-    "shape": "sphere",
-    "at": [
-     3,
-     200.5,
-     -2
-    ],
-    "size": 3.0,
-    "count": 9.0
-   }
-  },
-  {
-   "id": "bolt_35",
+   "id": "bolt_34",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -690,7 +673,7 @@
    }
   },
   {
-   "id": "bolt_36",
+   "id": "bolt_35",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -711,7 +694,7 @@
    }
   },
   {
-   "id": "bolt_37",
+   "id": "bolt_36",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -732,7 +715,7 @@
    }
   },
   {
-   "id": "bolt_38",
+   "id": "bolt_37",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -753,7 +736,7 @@
    }
   },
   {
-   "id": "bolt_39",
+   "id": "bolt_38",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -774,7 +757,7 @@
    }
   },
   {
-   "id": "bolt_40",
+   "id": "bolt_39",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -795,7 +778,7 @@
    }
   },
   {
-   "id": "bolt_41",
+   "id": "bolt_40",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -816,7 +799,7 @@
    }
   },
   {
-   "id": "bolt_42",
+   "id": "bolt_41",
    "type": "bolt",
    "start": 304,
    "duration": 14,
@@ -837,7 +820,7 @@
    }
   },
   {
-   "id": "animation_44",
+   "id": "animation_43",
    "type": "animation",
    "start": 304,
    "duration": 26,
@@ -848,7 +831,7 @@
    }
   },
   {
-   "id": "action_43",
+   "id": "action_42",
    "type": "action",
    "start": 305,
    "duration": 25,
@@ -909,7 +892,7 @@
    }
   },
   {
-   "id": "animation_53",
+   "id": "animation_51",
    "type": "animation",
    "start": 324,
    "duration": 316,
@@ -920,7 +903,7 @@
    }
   },
   {
-   "id": "shake_45",
+   "id": "shake_44",
    "type": "shake",
    "start": 330,
    "duration": 14,
@@ -929,7 +912,7 @@
    }
   },
   {
-   "id": "wave_46",
+   "id": "wave_45",
    "type": "wave",
    "start": 330,
    "duration": 16,
@@ -945,7 +928,7 @@
    }
   },
   {
-   "id": "particles_47",
+   "id": "particles_46",
    "type": "particles",
    "start": 330,
    "duration": 1,
@@ -962,7 +945,7 @@
    }
   },
   {
-   "id": "particles_48",
+   "id": "particles_47",
    "type": "particles",
    "start": 330,
    "duration": 2,
@@ -979,12 +962,12 @@
    }
   },
   {
-   "id": "particles_49",
+   "id": "particles_48",
    "type": "particles",
    "start": 330,
    "duration": 3,
    "params": {
-    "particle": "minecraft:witch",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      26,
@@ -997,7 +980,7 @@
    }
   },
   {
-   "id": "smoke_50",
+   "id": "smoke_49",
    "type": "smoke",
    "start": 330,
    "duration": 29,
@@ -1013,24 +996,7 @@
    }
   },
   {
-   "id": "particles_51",
-   "type": "particles",
-   "start": 330,
-   "duration": 4,
-   "params": {
-    "particle": "minecraft:lava",
-    "shape": "sphere",
-    "at": [
-     26,
-     202.5,
-     8
-    ],
-    "size": 0.8999999999999999,
-    "count": 4.5
-   }
-  },
-  {
-   "id": "animation_52",
+   "id": "animation_50",
    "type": "animation",
    "start": 330,
    "duration": 110,
@@ -1041,23 +1007,23 @@
    }
   },
   {
-   "id": "smoke_59",
+   "id": "smoke_57",
    "type": "smoke",
    "start": 330,
    "duration": 190,
    "params": {
     "at": [
-     25,
+     29,
      201,
-     8
+     11
     ],
-    "count": 1.6,
+    "count": 0.35,
     "size": 4,
     "rise": 0.05
    }
   },
   {
-   "id": "camera_58",
+   "id": "camera_56",
    "type": "camera",
    "start": 348,
    "duration": 44,
@@ -1086,7 +1052,7 @@
    }
   },
   {
-   "id": "camera_60",
+   "id": "camera_58",
    "type": "camera",
    "start": 392,
    "duration": 56,
@@ -1094,28 +1060,36 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 19.0,
-      "y": 201.0,
-      "z": 5.0,
-      "yaw": -59.036,
-      "pitch": -8.774,
+      "x": 21.0,
+      "y": 202.16,
+      "z": 8.028,
+      "yaw": -90.537,
+      "pitch": -7.407,
       "roll": 0.0
      },
      {
-      "x": 20.4,
-      "y": 201.2,
-      "z": 5.9,
-      "yaw": -59.744,
-      "pitch": -10.866,
+      "x": 21.3,
+      "y": 202.16,
+      "z": 8.025,
+      "yaw": -90.537,
+      "pitch": -8.219,
+      "roll": 0.0
+     },
+     {
+      "x": 21.6,
+      "y": 202.16,
+      "z": 8.022,
+      "yaw": -90.537,
+      "pitch": -9.23,
       "roll": 0.0
      }
     ],
-    "fov": 46,
+    "fov": 40,
     "easing": "linear"
    }
   },
   {
-   "id": "animation_61",
+   "id": "animation_59",
    "type": "animation",
    "start": 440,
    "duration": 88,
@@ -1126,7 +1100,7 @@
    }
   },
   {
-   "id": "glow_62",
+   "id": "glow_60",
    "type": "glow",
    "start": 440,
    "duration": 88,
@@ -1142,7 +1116,7 @@
    }
   },
   {
-   "id": "particles_63",
+   "id": "particles_61",
    "type": "particles",
    "start": 440,
    "duration": 88,
@@ -1155,12 +1129,12 @@
      8
     ],
     "size": 1.9,
-    "count": 7,
+    "count": 4,
     "rise": 0.18
    }
   },
   {
-   "id": "particles_64",
+   "id": "particles_62",
    "type": "particles",
    "start": 440,
    "duration": 88,
@@ -1178,7 +1152,7 @@
    }
   },
   {
-   "id": "camera_90",
+   "id": "camera_88",
    "type": "camera",
    "start": 448,
    "duration": 44,
@@ -1207,7 +1181,7 @@
    }
   },
   {
-   "id": "bolt_66",
+   "id": "bolt_64",
    "type": "bolt",
    "start": 452,
    "duration": 7,
@@ -1229,7 +1203,7 @@
    }
   },
   {
-   "id": "shake_65",
+   "id": "shake_63",
    "type": "shake",
    "start": 460,
    "duration": 68,
@@ -1239,7 +1213,7 @@
    }
   },
   {
-   "id": "bolt_67",
+   "id": "bolt_65",
    "type": "bolt",
    "start": 460,
    "duration": 7,
@@ -1261,7 +1235,7 @@
    }
   },
   {
-   "id": "bolt_68",
+   "id": "bolt_66",
    "type": "bolt",
    "start": 469,
    "duration": 7,
@@ -1283,7 +1257,7 @@
    }
   },
   {
-   "id": "bolt_69",
+   "id": "bolt_67",
    "type": "bolt",
    "start": 477,
    "duration": 7,
@@ -1305,7 +1279,7 @@
    }
   },
   {
-   "id": "bolt_70",
+   "id": "bolt_68",
    "type": "bolt",
    "start": 486,
    "duration": 7,
@@ -1327,7 +1301,7 @@
    }
   },
   {
-   "id": "camera_91",
+   "id": "camera_89",
    "type": "camera",
    "start": 492,
    "duration": 34,
@@ -1366,7 +1340,7 @@
    }
   },
   {
-   "id": "bolt_71",
+   "id": "bolt_69",
    "type": "bolt",
    "start": 494,
    "duration": 7,
@@ -1388,7 +1362,7 @@
    }
   },
   {
-   "id": "bolt_72",
+   "id": "bolt_70",
    "type": "bolt",
    "start": 502,
    "duration": 7,
@@ -1410,7 +1384,7 @@
    }
   },
   {
-   "id": "bolt_73",
+   "id": "bolt_71",
    "type": "bolt",
    "start": 511,
    "duration": 7,
@@ -1432,7 +1406,7 @@
    }
   },
   {
-   "id": "bolt_74",
+   "id": "bolt_72",
    "type": "bolt",
    "start": 519,
    "duration": 7,
@@ -1454,7 +1428,7 @@
    }
   },
   {
-   "id": "animation_77",
+   "id": "animation_75",
    "type": "animation",
    "start": 526,
    "duration": 20,
@@ -1465,7 +1439,7 @@
    }
   },
   {
-   "id": "camera_92",
+   "id": "camera_90",
    "type": "camera",
    "start": 526,
    "duration": 50,
@@ -1494,7 +1468,7 @@
    }
   },
   {
-   "id": "bolt_81",
+   "id": "bolt_79",
    "type": "bolt",
    "start": 527,
    "duration": 13,
@@ -1516,7 +1490,7 @@
    }
   },
   {
-   "id": "action_75",
+   "id": "action_73",
    "type": "action",
    "start": 528,
    "duration": 1,
@@ -1526,7 +1500,7 @@
    }
   },
   {
-   "id": "action_76",
+   "id": "action_74",
    "type": "action",
    "start": 528,
    "duration": 1,
@@ -1536,7 +1510,7 @@
    }
   },
   {
-   "id": "particles_79",
+   "id": "particles_77",
    "type": "particles",
    "start": 528,
    "duration": 112,
@@ -1556,7 +1530,7 @@
    }
   },
   {
-   "id": "particles_80",
+   "id": "particles_78",
    "type": "particles",
    "start": 528,
    "duration": 112,
@@ -1575,7 +1549,7 @@
    }
   },
   {
-   "id": "shake_82",
+   "id": "shake_80",
    "type": "shake",
    "start": 528,
    "duration": 26,
@@ -1584,7 +1558,7 @@
    }
   },
   {
-   "id": "wave_83",
+   "id": "wave_81",
    "type": "wave",
    "start": 528,
    "duration": 29,
@@ -1600,7 +1574,7 @@
    }
   },
   {
-   "id": "particles_84",
+   "id": "particles_82",
    "type": "particles",
    "start": 528,
    "duration": 1,
@@ -1617,7 +1591,7 @@
    }
   },
   {
-   "id": "particles_85",
+   "id": "particles_83",
    "type": "particles",
    "start": 528,
    "duration": 2,
@@ -1634,7 +1608,7 @@
    }
   },
   {
-   "id": "particles_86",
+   "id": "particles_84",
    "type": "particles",
    "start": 528,
    "duration": 3,
@@ -1652,7 +1626,7 @@
    }
   },
   {
-   "id": "particles_87",
+   "id": "particles_85",
    "type": "particles",
    "start": 528,
    "duration": 4,
@@ -1669,7 +1643,7 @@
    }
   },
   {
-   "id": "sphere_88",
+   "id": "sphere_86",
    "type": "sphere",
    "start": 528,
    "duration": 24,
@@ -1687,7 +1661,7 @@
    }
   },
   {
-   "id": "flash_89",
+   "id": "flash_87",
    "type": "flash",
    "start": 528,
    "duration": 12,
@@ -1697,7 +1671,7 @@
    }
   },
   {
-   "id": "animation_78",
+   "id": "animation_76",
    "type": "animation",
    "start": 546,
    "duration": 54,
@@ -1708,7 +1682,7 @@
    }
   },
   {
-   "id": "camera_109",
+   "id": "camera_106",
    "type": "camera",
    "start": 576,
    "duration": 30,
@@ -1737,7 +1711,7 @@
    }
   },
   {
-   "id": "action_93",
+   "id": "action_91",
    "type": "action",
    "start": 604,
    "duration": 11,
@@ -1763,7 +1737,7 @@
    }
   },
   {
-   "id": "animation_94",
+   "id": "animation_92",
    "type": "animation",
    "start": 604,
    "duration": 10,
@@ -1774,7 +1748,7 @@
    }
   },
   {
-   "id": "beam_95",
+   "id": "beam_93",
    "type": "beam",
    "start": 605,
    "duration": 15,
@@ -1797,7 +1771,7 @@
    }
   },
   {
-   "id": "camera_110",
+   "id": "camera_107",
    "type": "camera",
    "start": 606,
    "duration": 34,
@@ -1827,7 +1801,7 @@
    }
   },
   {
-   "id": "animation_96",
+   "id": "animation_94",
    "type": "animation",
    "start": 612,
    "duration": 12,
@@ -1838,7 +1812,7 @@
    }
   },
   {
-   "id": "animation_97",
+   "id": "animation_95",
    "type": "animation",
    "start": 612,
    "duration": 14,
@@ -1849,7 +1823,7 @@
    }
   },
   {
-   "id": "glow_100",
+   "id": "glow_98",
    "type": "glow",
    "start": 616,
    "duration": 5,
@@ -1865,7 +1839,7 @@
    }
   },
   {
-   "id": "particles_98",
+   "id": "particles_96",
    "type": "particles",
    "start": 617,
    "duration": 2,
@@ -1883,7 +1857,7 @@
    }
   },
   {
-   "id": "particles_99",
+   "id": "particles_97",
    "type": "particles",
    "start": 617,
    "duration": 2,
@@ -1901,7 +1875,7 @@
    }
   },
   {
-   "id": "shake_101",
+   "id": "shake_99",
    "type": "shake",
    "start": 617,
    "duration": 13,
@@ -1910,7 +1884,7 @@
    }
   },
   {
-   "id": "wave_102",
+   "id": "wave_100",
    "type": "wave",
    "start": 617,
    "duration": 14,
@@ -1926,7 +1900,7 @@
    }
   },
   {
-   "id": "particles_103",
+   "id": "particles_101",
    "type": "particles",
    "start": 617,
    "duration": 1,
@@ -1943,7 +1917,7 @@
    }
   },
   {
-   "id": "particles_104",
+   "id": "particles_102",
    "type": "particles",
    "start": 617,
    "duration": 2,
@@ -1960,12 +1934,12 @@
    }
   },
   {
-   "id": "particles_105",
+   "id": "particles_103",
    "type": "particles",
    "start": 617,
    "duration": 3,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:crit",
     "shape": "sphere",
     "at": [
      4.5,
@@ -1978,24 +1952,7 @@
    }
   },
   {
-   "id": "particles_106",
-   "type": "particles",
-   "start": 617,
-   "duration": 4,
-   "params": {
-    "particle": "minecraft:lava",
-    "shape": "sphere",
-    "at": [
-     4.5,
-     203.9,
-     -0.9
-    ],
-    "size": 0.8999999999999999,
-    "count": 4.0
-   }
-  },
-  {
-   "id": "flash_108",
+   "id": "flash_105",
    "type": "flash",
    "start": 617,
    "duration": 6,
@@ -2005,7 +1962,7 @@
    }
   },
   {
-   "id": "action_107",
+   "id": "action_104",
    "type": "action",
    "start": 618,
    "duration": 16,
