@@ -26,6 +26,7 @@ final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<Cinematic
     private final ModelPart head;
     private final ModelPart body;
     private final ModelPart cloak;
+    private final ModelPart[] wings = new ModelPart[2];
 
     CostumeLayer(RenderLayerParent<CinematicNpc, PlayerModel<CinematicNpc>> parent) {
         super(parent);
@@ -47,6 +48,27 @@ final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<Cinematic
         cloak = baked.getChild("cloak");
     }
 
+    private void wings(PoseStack pose, MultiBufferSource buffers, RenderType type, int light, float age) {
+        var out = buffers.getBuffer(type);
+        for (int i = 0; i < 2; i++) {
+            if (wings[i] == null) {
+                MeshDefinition mesh = new MeshDefinition();
+                CubeListBuilder wing = CubeListBuilder.create().texOffs(0, 0);
+                if (i == 1) wing = wing.mirror();
+                mesh.getRoot().addOrReplaceChild("wing", wing.addBox(i == 0 ? 0 : -30, -16, 0, 30, 32, 0.01F), PartPose.ZERO);
+                wings[i] = LayerDefinition.create(mesh, 64, 64).bakeRoot().getChild("wing");
+            }
+            int side = i == 0 ? 1 : -1;
+            pose.pushPose();
+            body.translateAndRotate(pose);
+            pose.translate(side * 1.5F / 16, 3F / 16, 2.3F / 16);
+            pose.mulPose(com.mojang.math.Axis.YP.rotationDegrees(-side * (24 + 13 * (float) Math.sin(age * 0.16F))));
+            pose.mulPose(com.mojang.math.Axis.ZP.rotationDegrees(-side * (10 + 6 * (float) Math.sin(age * 0.16F + 0.7F))));
+            wings[i].render(pose, out, light, OverlayTexture.NO_OVERLAY);
+            pose.popPose();
+        }
+    }
+
     private static ResourceLocation extra(ResourceLocation skin, String suffix) {
         ResourceLocation id = skin.withPath(p -> p.endsWith(".png") ? p.substring(0, p.length() - 4) + suffix + ".png" : p + suffix);
         return FOUND.computeIfAbsent(id, k -> Minecraft.getInstance().getResourceManager().getResource(k).isPresent() ? Optional.of(k) : Optional.empty()).orElse(null);
@@ -63,6 +85,13 @@ final class CostumeLayer extends RenderLayer<CinematicNpc, PlayerModel<Cinematic
             parts(pose, buffers, RenderType.entityCutoutNoCull(armor), light, age);
             ResourceLocation lit = extra(skin, "_armor_glow");
             if (lit != null) parts(pose, buffers, RenderType.eyes(lit), 15728640, age);
+        }
+        ResourceLocation wing = extra(skin, "_wings");
+        if (wing != null) {
+            body.copyFrom(m.body);
+            wings(pose, buffers, RenderType.entityCutoutNoCull(wing), light, age);
+            ResourceLocation lit = extra(skin, "_wings_glow");
+            if (lit != null) wings(pose, buffers, RenderType.eyes(lit), 15728640, age);
         }
         ResourceLocation glow = extra(skin, "_glow");
         if (glow != null) m.renderToBuffer(pose, buffers.getBuffer(RenderType.eyes(glow)), 15728640, OverlayTexture.NO_OVERLAY);

@@ -5,5 +5,9 @@
   "key.echocinematic.point": "Place point (free camera)",
   "entity.echocinematic.npc": "NPC",
   "echocinematic.skip": "%s to skip",
-  "echocinematic.freecam": "%s: add point (%s) · WASD: fly · Q/E: roll · Z/X: zoom · Esc: done"
+  "echocinematic.freecam": "%s: add point (%s) · WASD: fly · Q/E: roll · Z/X: zoom · Esc: done",
+  "item.echocinematic.void_blade": "Void Blade",
+  "item.echocinematic.energy_blade": "Destruction Blade",
+  "item.echocinematic.void_blade_broken": "Broken Void Blade",
+  "item.echocinematic.energy_blade_broken": "Broken Destruction Blade"
 }

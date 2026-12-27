@@ -1,0 +1,1858 @@
+{
+ "scene": "tz_12",
+ "title": "The Final Conflict, часть 12",
+ "duration": 720,
+ "absolute": true,
+ "anchor": [
+  0,
+  236,
+  0
+ ],
+ "actors": [
+  {
+   "id": "TV",
+   "name": "TV",
+   "skin": "echocinematic:textures/npc/tairo_82_void.png",
+   "slim": false,
+   "pos": [
+    -11,
+    200,
+    0
+   ],
+   "yaw": -90.0,
+   "scale": 1,
+   "emotion": "angry",
+   "mainHand": "echocinematic:void_blade"
+  },
+  {
+   "id": "ZO",
+   "name": "ZO",
+   "skin": "echocinematic:textures/npc/zerion_82_over.png",
+   "slim": false,
+   "pos": [
+    11,
+    200,
+    0
+   ],
+   "yaw": 90.0,
+   "scale": 1,
+   "emotion": "angry",
+   "mainHand": "echocinematic:energy_blade"
+  }
+ ],
+ "timeline": [
+  {
+   "id": "weather_1",
+   "type": "weather",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "rain": 0,
+    "thunder": 0,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "vignette_2",
+   "type": "vignette",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "intensity": 0.4,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "letterbox_3",
+   "type": "letterbox",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "size": 0.1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_4",
+   "type": "mirage",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:tz_split",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_5",
+   "type": "mirage",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:tz_rock5",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_6",
+   "type": "mirage",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:tz_light",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "time_7",
+   "type": "time",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "from": 18000,
+    "to": 18000
+   }
+  },
+  {
+   "id": "fog_8",
+   "type": "fog",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "color": "#1A0F2C",
+    "near": 36,
+    "far": 150,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_9",
+   "type": "exposure",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "brightness": 2.1,
+    "tint": "#DCCBF6",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "particles_10",
+   "type": "particles",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "particle": "minecraft:reverse_portal",
+    "shape": "sphere",
+    "actor": "TV",
+    "at": [
+     0,
+     1,
+     0
+    ],
+    "size": 1.68,
+    "count": 4,
+    "speed": 0.05
+   }
+  },
+  {
+   "id": "particles_11",
+   "type": "particles",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "particle": "minecraft:portal",
+    "shape": "disc",
+    "actor": "TV",
+    "at": [
+     0,
+     0.2,
+     0
+    ],
+    "size": 1.9599999999999997,
+    "count": 3,
+    "speed": 0.2
+   }
+  },
+  {
+   "id": "particles_12",
+   "type": "particles",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "particle": "minecraft:flame",
+    "shape": "disc",
+    "actor": "ZO",
+    "at": [
+     0,
+     0.2,
+     0
+    ],
+    "size": 1.26,
+    "count": 1.6,
+    "speed": 0.02,
+    "rise": 0.09
+   }
+  },
+  {
+   "id": "particles_13",
+   "type": "particles",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "particle": "minecraft:electric_spark",
+    "shape": "sphere",
+    "actor": "ZO",
+    "at": [
+     0,
+     1,
+     0
+    ],
+    "size": 1.54,
+    "count": 2,
+    "speed": 0.12
+   }
+  },
+  {
+   "id": "particles_14",
+   "type": "particles",
+   "start": 0,
+   "duration": 720,
+   "params": {
+    "particle": "minecraft:ash",
+    "shape": "sphere",
+    "at": [
+     0,
+     206,
+     0
+    ],
+    "size": 22,
+    "count": 20
+   }
+  },
+  {
+   "id": "animation_20",
+   "type": "animation",
+   "start": 0,
+   "duration": 600,
+   "params": {
+    "actor": "TV",
+    "animation": "castf",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_24",
+   "type": "animation",
+   "start": 0,
+   "duration": 600,
+   "params": {
+    "actor": "ZO",
+    "animation": "castf",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_79",
+   "type": "camera",
+   "start": 0,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 0,
+      "y": 203.2,
+      "z": -20,
+      "yaw": 0.0,
+      "pitch": 1.718,
+      "roll": 0.0
+     },
+     {
+      "x": 0,
+      "y": 203.2,
+      "z": -20,
+      "yaw": 0.0,
+      "pitch": 1.718,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "ease_out",
+    "shake": 0.3
+   }
+  },
+  {
+   "id": "rift_15",
+   "type": "rift",
+   "start": 240,
+   "duration": 480,
+   "params": {
+    "at": [
+     -16,
+     197,
+     14
+    ],
+    "height": 17,
+    "width": 3.4,
+    "color": "#8B3DFF",
+    "core": "#F0E0FF",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "rift_16",
+   "type": "rift",
+   "start": 240,
+   "duration": 480,
+   "params": {
+    "at": [
+     14,
+     197,
+     -16
+    ],
+    "height": 19,
+    "width": 3.4,
+    "color": "#FF6A12",
+    "core": "#FFE9B0",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "rift_17",
+   "type": "rift",
+   "start": 240,
+   "duration": 480,
+   "params": {
+    "at": [
+     20,
+     197,
+     16
+    ],
+    "height": 21,
+    "width": 3.4,
+    "color": "#FF6A12",
+    "core": "#FFE9B0",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "rift_18",
+   "type": "rift",
+   "start": 240,
+   "duration": 480,
+   "params": {
+    "at": [
+     -18,
+     197,
+     -18
+    ],
+    "height": 23,
+    "width": 3.4,
+    "color": "#8B3DFF",
+    "core": "#F0E0FF",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "rift_19",
+   "type": "rift",
+   "start": 240,
+   "duration": 480,
+   "params": {
+    "at": [
+     4,
+     197,
+     26
+    ],
+    "height": 25,
+    "width": 3.4,
+    "color": "#FF6A12",
+    "core": "#FFE9B0",
+    "fadeIn": 1
+   }
+  },
+  {
+   "id": "camera_80",
+   "type": "camera",
+   "start": 240,
+   "duration": 52,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 0,
+      "y": 203.2,
+      "z": -20,
+      "yaw": 0.0,
+      "pitch": 1.718,
+      "roll": 0.0
+     },
+     {
+      "x": 0,
+      "y": 204.0,
+      "z": -26,
+      "yaw": 0.0,
+      "pitch": 2.203,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "ease_out",
+    "shake": 0.3
+   }
+  },
+  {
+   "id": "sphere_22",
+   "type": "sphere",
+   "start": 244,
+   "duration": 356,
+   "params": {
+    "at": [
+     -9.6,
+     201.7,
+     0
+    ],
+    "size": 1.2,
+    "sizeTo": 2,
+    "fill": 0.2,
+    "color": "#8B3DFF",
+    "core": "#E9D2FF"
+   }
+  },
+  {
+   "id": "sphere_26",
+   "type": "sphere",
+   "start": 244,
+   "duration": 356,
+   "params": {
+    "at": [
+     9.6,
+     201.7,
+     0
+    ],
+    "size": 1.2,
+    "sizeTo": 2,
+    "fill": 0.2,
+    "color": "#FF6A12",
+    "core": "#FFF0C8"
+   }
+  },
+  {
+   "id": "beam_21",
+   "type": "beam",
+   "start": 248,
+   "duration": 352,
+   "params": {
+    "at": [
+     -9.8,
+     201.7,
+     0
+    ],
+    "to": [
+     0,
+     202.4,
+     0
+    ],
+    "width": 1.7,
+    "color": "#8B3DFF",
+    "core": "#E9D2FF",
+    "grow": 12,
+    "fadeIn": 3
+   }
+  },
+  {
+   "id": "particles_23",
+   "type": "particles",
+   "start": 248,
+   "duration": 332,
+   "params": {
+    "particle": "minecraft:electric_spark",
+    "shape": "sphere",
+    "at": [
+     -9,
+     201.8,
+     0
+    ],
+    "size": 1.2,
+    "count": 10,
+    "speed": 0.3
+   }
+  },
+  {
+   "id": "beam_25",
+   "type": "beam",
+   "start": 248,
+   "duration": 352,
+   "params": {
+    "at": [
+     9.8,
+     201.7,
+     0
+    ],
+    "to": [
+     0,
+     202.4,
+     0
+    ],
+    "width": 1.7,
+    "color": "#FF6A12",
+    "core": "#FFF0C8",
+    "grow": 12,
+    "fadeIn": 3
+   }
+  },
+  {
+   "id": "particles_27",
+   "type": "particles",
+   "start": 248,
+   "duration": 332,
+   "params": {
+    "particle": "minecraft:electric_spark",
+    "shape": "sphere",
+    "at": [
+     9,
+     201.8,
+     0
+    ],
+    "size": 1.2,
+    "count": 10,
+    "speed": 0.3
+   }
+  },
+  {
+   "id": "flash_28",
+   "type": "flash",
+   "start": 260,
+   "duration": 12,
+   "params": {
+    "color": "#FFFFFF",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "sphere_29",
+   "type": "sphere",
+   "start": 260,
+   "duration": 340,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "size": 0.8,
+    "sizeTo": 9,
+    "fill": 0.35,
+    "color": "#FFE6FF",
+    "core": "#FFFFFF",
+    "easing": "ease_in"
+   }
+  },
+  {
+   "id": "glow_30",
+   "type": "glow",
+   "start": 260,
+   "duration": 680,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "size": 22,
+    "color": "#FFE6FF",
+    "intensity": 1
+   }
+  },
+  {
+   "id": "shake_31",
+   "type": "shake",
+   "start": 260,
+   "duration": 32,
+   "params": {
+    "intensity": 2.6
+   }
+  },
+  {
+   "id": "wave_32",
+   "type": "wave",
+   "start": 260,
+   "duration": 36,
+   "params": {
+    "at": [
+     0,
+     200.55,
+     0
+    ],
+    "radius": 26,
+    "height": 3.2,
+    "color": "#FFE6FF"
+   }
+  },
+  {
+   "id": "particles_33",
+   "type": "particles",
+   "start": 260,
+   "duration": 1,
+   "params": {
+    "particle": "minecraft:explosion_emitter",
+    "shape": "sphere",
+    "at": [
+     0,
+     201.0,
+     0
+    ],
+    "size": 3.12,
+    "count": 2.4
+   }
+  },
+  {
+   "id": "particles_34",
+   "type": "particles",
+   "start": 260,
+   "duration": 2,
+   "params": {
+    "particle": "minecraft:explosion",
+    "shape": "sphere",
+    "at": [
+     0,
+     201.2,
+     0
+    ],
+    "size": 7.8,
+    "count": 20.0
+   }
+  },
+  {
+   "id": "particles_35",
+   "type": "particles",
+   "start": 260,
+   "duration": 4,
+   "params": {
+    "particle": "minecraft:lava",
+    "shape": "sphere",
+    "at": [
+     0,
+     200.9,
+     0
+    ],
+    "size": 3.9,
+    "count": 10.0
+   }
+  },
+  {
+   "id": "particles_37",
+   "type": "particles",
+   "start": 260,
+   "duration": 340,
+   "params": {
+    "particle": "minecraft:electric_spark",
+    "shape": "sphere",
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "size": 3,
+    "count": 50,
+    "speed": 1.2
+   }
+  },
+  {
+   "id": "particles_38",
+   "type": "particles",
+   "start": 260,
+   "duration": 340,
+   "params": {
+    "particle": "minecraft:end_rod",
+    "shape": "sphere",
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "size": 2,
+    "count": 16,
+    "speed": 0.6
+   }
+  },
+  {
+   "id": "particles_39",
+   "type": "particles",
+   "start": 260,
+   "duration": 340,
+   "params": {
+    "particle": "minecraft:explosion",
+    "shape": "sphere",
+    "at": [
+     0,
+     201,
+     0
+    ],
+    "size": 6,
+    "count": 1.4
+   }
+  },
+  {
+   "id": "bolt_40",
+   "type": "bolt",
+   "start": 264,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     14.04768476331756,
+     199.4132327606325,
+     21.763677226756545
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "shake_36",
+   "type": "shake",
+   "start": 270,
+   "duration": 330,
+   "params": {
+    "intensity": 1.0
+   }
+  },
+  {
+   "id": "bolt_41",
+   "type": "bolt",
+   "start": 274,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -15.600647784367988,
+     208.8378728493498,
+     -9.971124480412453
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_70",
+   "type": "wave",
+   "start": 280,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_42",
+   "type": "bolt",
+   "start": 285,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -15.570506545061589,
+     206.11535397811997,
+     -13.09059811671153
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "camera_81",
+   "type": "camera",
+   "start": 292,
+   "duration": 60,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -15.5,
+      "y": 202.6,
+      "z": -2.2,
+      "yaw": -81.922,
+      "pitch": 0.732,
+      "roll": 0.0
+     },
+     {
+      "x": -14.6,
+      "y": 202.4,
+      "z": -1.8,
+      "yaw": -82.972,
+      "pitch": -0.779,
+      "roll": 0.0
+     }
+    ],
+    "fov": 54,
+    "easing": "linear",
+    "shake": 0.4
+   }
+  },
+  {
+   "id": "bolt_43",
+   "type": "bolt",
+   "start": 295,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     13.085792755578021,
+     207.22428339693514,
+     -5.469287445854318
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_44",
+   "type": "bolt",
+   "start": 306,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     22.981949337329137,
+     209.89555084515453,
+     3.1068312616076863
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_71",
+   "type": "wave",
+   "start": 312,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_45",
+   "type": "bolt",
+   "start": 316,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     17.968583383884553,
+     201.08876093109802,
+     13.530065959646523
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_46",
+   "type": "bolt",
+   "start": 326,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     14.670734709288082,
+     212.1086027858081,
+     -1.289266071793978
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_47",
+   "type": "bolt",
+   "start": 337,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     14.74804454064916,
+     206.51742879754372,
+     2.6197594357581204
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_72",
+   "type": "wave",
+   "start": 344,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_48",
+   "type": "bolt",
+   "start": 347,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     1.3818060725752601,
+     207.16529148284485,
+     -16.506112476664374
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "camera_82",
+   "type": "camera",
+   "start": 352,
+   "duration": 60,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 15.5,
+      "y": 202.6,
+      "z": 2.2,
+      "yaw": 98.078,
+      "pitch": 0.732,
+      "roll": 0.0
+     },
+     {
+      "x": 14.6,
+      "y": 202.4,
+      "z": 1.8,
+      "yaw": 97.028,
+      "pitch": -0.779,
+      "roll": 0.0
+     }
+    ],
+    "fov": 54,
+    "easing": "linear",
+    "shake": 0.4
+   }
+  },
+  {
+   "id": "bolt_49",
+   "type": "bolt",
+   "start": 358,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     6.456992658411803,
+     210.0988307394591,
+     -11.112974436922572
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_50",
+   "type": "bolt",
+   "start": 368,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     16.992835226713076,
+     211.22570548627118,
+     -12.800553992163447
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_73",
+   "type": "wave",
+   "start": 376,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_51",
+   "type": "bolt",
+   "start": 378,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -23.453367803094245,
+     212.17253170553397,
+     -2.440049720537851
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_52",
+   "type": "bolt",
+   "start": 389,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     9.624527646262392,
+     206.65820518345066,
+     10.339445491202255
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_53",
+   "type": "bolt",
+   "start": 399,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     15.902150409223488,
+     208.1283195842727,
+     -16.438010715980518
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_74",
+   "type": "wave",
+   "start": 408,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_54",
+   "type": "bolt",
+   "start": 410,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     2.2617507744584695,
+     201.12338456587787,
+     -13.914615054685315
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "camera_83",
+   "type": "camera",
+   "start": 412,
+   "duration": 32,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -9.176,
+      "y": 201.48,
+      "z": 1.23,
+      "yaw": 124.0,
+      "pitch": -1.822,
+      "roll": 0.0
+     },
+     {
+      "x": -9.342,
+      "y": 201.48,
+      "z": 1.118,
+      "yaw": 124.0,
+      "pitch": -2.005,
+      "roll": 0.0
+     },
+     {
+      "x": -9.508,
+      "y": 201.48,
+      "z": 1.007,
+      "yaw": 124.0,
+      "pitch": -2.227,
+      "roll": 0.0
+     }
+    ],
+    "fov": 38,
+    "easing": "linear",
+    "shake": 0.5
+   }
+  },
+  {
+   "id": "bolt_55",
+   "type": "bolt",
+   "start": 420,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -10.046810405899555,
+     199.92632930643657,
+     -9.291553069710956
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_56",
+   "type": "bolt",
+   "start": 430,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -8.053003953129368,
+     206.23730520728296,
+     -17.68277674812381
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_75",
+   "type": "wave",
+   "start": 440,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_57",
+   "type": "bolt",
+   "start": 441,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     3.977254114499365,
+     199.85233855044405,
+     -24.03838397876563
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "camera_84",
+   "type": "camera",
+   "start": 444,
+   "duration": 32,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 9.176,
+      "y": 201.48,
+      "z": 1.23,
+      "yaw": -124.0,
+      "pitch": -1.822,
+      "roll": 0.0
+     },
+     {
+      "x": 9.342,
+      "y": 201.48,
+      "z": 1.118,
+      "yaw": -124.0,
+      "pitch": -2.005,
+      "roll": 0.0
+     },
+     {
+      "x": 9.508,
+      "y": 201.48,
+      "z": 1.007,
+      "yaw": -124.0,
+      "pitch": -2.227,
+      "roll": 0.0
+     }
+    ],
+    "fov": 38,
+    "easing": "linear",
+    "shake": 0.5
+   }
+  },
+  {
+   "id": "bolt_58",
+   "type": "bolt",
+   "start": 451,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     4.545905400490248,
+     200.46617909979605,
+     11.741490496052872
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_59",
+   "type": "bolt",
+   "start": 462,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -11.82965351748136,
+     212.41018116986245,
+     3.6843434312736596
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_60",
+   "type": "bolt",
+   "start": 472,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     15.264618569263558,
+     213.6004037751503,
+     6.41703617664339
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_76",
+   "type": "wave",
+   "start": 472,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "camera_85",
+   "type": "camera",
+   "start": 476,
+   "duration": 124,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -21.855,
+      "y": 212.0,
+      "z": -26.046,
+      "yaw": -40.0,
+      "pitch": 14.826,
+      "roll": 0.0
+     },
+     {
+      "x": -16.606,
+      "y": 214.667,
+      "z": -33.064,
+      "yaw": -26.667,
+      "pitch": 17.501,
+      "roll": 0.0
+     },
+     {
+      "x": -9.225,
+      "y": 217.333,
+      "z": -38.922,
+      "yaw": -13.333,
+      "pitch": 19.714,
+      "roll": 0.0
+     },
+     {
+      "x": 0.0,
+      "y": 220.0,
+      "z": -43.0,
+      "yaw": -0.0,
+      "pitch": 21.571,
+      "roll": 0.0
+     },
+     {
+      "x": 10.608,
+      "y": 222.667,
+      "z": -44.76,
+      "yaw": 13.333,
+      "pitch": 23.148,
+      "roll": 0.0
+     },
+     {
+      "x": 21.991,
+      "y": 225.333,
+      "z": -43.788,
+      "yaw": 26.667,
+      "pitch": 24.503,
+      "roll": 0.0
+     },
+     {
+      "x": 33.425,
+      "y": 228.0,
+      "z": -39.834,
+      "yaw": 40.0,
+      "pitch": 25.677,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "linear",
+    "shake": 0.4
+   }
+  },
+  {
+   "id": "bolt_61",
+   "type": "bolt",
+   "start": 482,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -11.640231877910535,
+     203.15778310436895,
+     -9.126760735441318
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "fade_86",
+   "type": "fade",
+   "start": 492,
+   "duration": 100,
+   "params": {
+    "mode": "out",
+    "color": "#FFFFFF",
+    "easing": "ease_in"
+   }
+  },
+  {
+   "id": "bolt_62",
+   "type": "bolt",
+   "start": 493,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -23.27437887912776,
+     206.61627788933006,
+     -1.1560100214613005
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_63",
+   "type": "bolt",
+   "start": 503,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     0.29987052256615104,
+     212.13964966038398,
+     19.322608412026106
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_77",
+   "type": "wave",
+   "start": 504,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_64",
+   "type": "bolt",
+   "start": 514,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     22.366824789902207,
+     212.3913241263405,
+     -10.985475074674522
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_65",
+   "type": "bolt",
+   "start": 524,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     5.3723177416950385,
+     205.24955584723003,
+     17.457458589325743
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_66",
+   "type": "bolt",
+   "start": 534,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -12.795955568592724,
+     209.06733170605884,
+     10.295727516245929
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "wave_78",
+   "type": "wave",
+   "start": 536,
+   "duration": 32,
+   "params": {
+    "at": [
+     0,
+     200.3,
+     0
+    ],
+    "radius": 44,
+    "height": 3,
+    "color": "#FFC8F0"
+   }
+  },
+  {
+   "id": "bolt_67",
+   "type": "bolt",
+   "start": 545,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -13.475978754694426,
+     203.5417011287737,
+     6.536682004728379
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_68",
+   "type": "bolt",
+   "start": 555,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     16.44982159724227,
+     213.09256987826376,
+     15.89852424262363
+    ],
+    "width": 0.2,
+    "color": "#FF8A20",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bolt_69",
+   "type": "bolt",
+   "start": 566,
+   "duration": 8,
+   "params": {
+    "at": [
+     0,
+     202.6,
+     0
+    ],
+    "to": [
+     -10.655116408489869,
+     202.79661756189535,
+     -13.40849577955883
+    ],
+    "width": 0.2,
+    "color": "#B070FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "fade_87",
+   "type": "fade",
+   "start": 592,
+   "duration": 128,
+   "params": {
+    "mode": "hold",
+    "color": "#FFFFFF"
+   }
+  }
+ ],
+ "animations": {
+  "castf": {
+   "length": 5,
+   "loop": true,
+   "bones": {
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -92,
+       -22,
+       0
+      ]
+     },
+     {
+      "t": 2.5,
+      "rot": [
+       -94,
+       -20,
+       0
+      ]
+     },
+     {
+      "t": 5,
+      "rot": [
+       -92,
+       -22,
+       0
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -92,
+       22,
+       0
+      ]
+     },
+     {
+      "t": 2.5,
+      "rot": [
+       -90,
+       24,
+       0
+      ]
+     },
+     {
+      "t": 5,
+      "rot": [
+       -92,
+       22,
+       0
+      ]
+     }
+    ],
+    "body": [
+     {
+      "t": 0,
+      "rot": [
+       14,
+       0,
+       0
+      ]
+     },
+     {
+      "t": 2.5,
+      "rot": [
+       15,
+       0,
+       1
+      ]
+     },
+     {
+      "t": 5,
+      "rot": [
+       14,
+       0,
+       0
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       44,
+       0,
+       4
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -36,
+       0,
+       -4
+      ]
+     }
+    ],
+    "root": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       0
+      ],
+      "pos": [
+       0,
+       -2.5,
+       0
+      ]
+     }
+    ],
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       -4,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

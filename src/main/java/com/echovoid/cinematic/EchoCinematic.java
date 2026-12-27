@@ -31,8 +31,13 @@ public final class EchoCinematic {
         () -> EntityType.Builder.of(CinematicNpc::new, MobCategory.MISC).sized(0.6F, 1.8F).eyeHeight(1.62F)
             .clientTrackingRange(12).updateInterval(1).build("echocinematic:npc"));
 
+    private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
+    /** Реквизит для сцен: оружие в руках NPC. */
+    static { for (String prop : new String[] {"void_blade", "energy_blade", "void_blade_broken", "energy_blade_broken"}) ITEMS.registerSimpleItem(prop, new net.minecraft.world.item.Item.Properties().stacksTo(1)); }
+
     public EchoCinematic(IEventBus modBus, ModContainer container) {
         ENTITIES.register(modBus);
+        ITEMS.register(modBus);
         modBus.addListener(EntityAttributeCreationEvent.class, e -> e.put(NPC.get(), CinematicNpc.createAttributes().build()));
         modBus.addListener(Network::register);
         container.registerConfig(ModConfig.Type.COMMON, Config.COMMON);

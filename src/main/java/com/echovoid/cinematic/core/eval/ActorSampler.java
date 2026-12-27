@@ -86,7 +86,7 @@ public final class ActorSampler {
         s.moving = s.running = false;
         s.lift = 0;
         // Новое действие отменяет удержанную позу предыдущего.
-        if (!a.equals("look") && !a.equals("equip") && !a.equals("appear") && !a.equals("vanish")) s.animation = "";
+        if (!c.bool("keep") && !a.equals("look") && !a.equals("equip") && !a.equals("appear") && !a.equals("vanish")) s.animation = "";
         boolean hold = active || c.bool("hold");
         switch (a) {
             case "walk", "run" -> {
@@ -96,6 +96,7 @@ public final class ActorSampler {
                 s.ground = c.bool("ground");
                 Vec3d dir = path.tangent(e);
                 if (dir != null && Math.hypot(dir.x(), dir.z()) > 1e-5) s.yaw = Vec3d.yawTo(Vec3d.ZERO, dir);
+                if (c.has("at")) s.yaw = Vec3d.yawTo(s.pos, c.vec("at", s.pos)); // бой: шаг в сторону или назад лицом к цели
                 if (!active && c.has("yaw")) s.yaw = (float) c.num("yaw");
                 s.moving = active;
                 s.running = active && a.equals("run");

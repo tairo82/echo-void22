@@ -5,5 +5,9 @@
   "key.echocinematic.point": "Поставить точку (свободная камера)",
   "entity.echocinematic.npc": "NPC",
   "echocinematic.skip": "%s — пропустить",
-  "echocinematic.freecam": "%s — поставить точку (%s) · WASD — полёт · Q/E — наклон · Z/X — зум · Esc — готово"
+  "echocinematic.freecam": "%s — поставить точку (%s) · WASD — полёт · Q/E — наклон · Z/X — зум · Esc — готово",
+  "item.echocinematic.void_blade": "Клинок Пустоты",
+  "item.echocinematic.energy_blade": "Клинок Разрушения",
+  "item.echocinematic.void_blade_broken": "Сломанный клинок Пустоты",
+  "item.echocinematic.energy_blade_broken": "Сломанный клинок Разрушения"
 }

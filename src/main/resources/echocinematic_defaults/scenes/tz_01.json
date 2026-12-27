@@ -1,0 +1,505 @@
+{
+ "scene": "tz_01",
+ "title": "The Final Conflict, часть 1",
+ "duration": 680,
+ "absolute": true,
+ "anchor": [
+  0,
+  236,
+  0
+ ],
+ "actors": [
+  {
+   "id": "T",
+   "name": "T",
+   "skin": "echocinematic:textures/npc/tairo_82.png",
+   "slim": false,
+   "pos": [
+    -7,
+    200,
+    0
+   ],
+   "yaw": -90.0,
+   "scale": 1,
+   "emotion": "neutral"
+  },
+  {
+   "id": "Z",
+   "name": "Z",
+   "skin": "echocinematic:textures/npc/zerion_82.png",
+   "slim": false,
+   "pos": [
+    7,
+    200,
+    0
+   ],
+   "yaw": 90.0,
+   "scale": 1,
+   "emotion": "neutral"
+  }
+ ],
+ "timeline": [
+  {
+   "id": "weather_1",
+   "type": "weather",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "rain": 0,
+    "thunder": 0,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "vignette_2",
+   "type": "vignette",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "intensity": 0.4,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "letterbox_3",
+   "type": "letterbox",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "size": 0.1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_4",
+   "type": "mirage",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:tz_ruins",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "time_5",
+   "type": "time",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "from": 12250,
+    "to": 12250
+   }
+  },
+  {
+   "id": "fog_6",
+   "type": "fog",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "color": "#B98A6A",
+    "near": 40,
+    "far": 150,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_7",
+   "type": "exposure",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "brightness": 1.25,
+    "tint": "#FFE9D2",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_8",
+   "type": "mirage",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:tz_col0",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "mirage_9",
+   "type": "mirage",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:tz_twr0",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "fade_10",
+   "type": "fade",
+   "start": 0,
+   "duration": 240,
+   "params": {
+    "mode": "hold"
+   }
+  },
+  {
+   "id": "fade_11",
+   "type": "fade",
+   "start": 0,
+   "duration": 310,
+   "params": {
+    "mode": "in"
+   }
+  },
+  {
+   "id": "particles_12",
+   "type": "particles",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "particle": "minecraft:white_ash",
+    "shape": "sphere",
+    "at": [
+     0,
+     205,
+     0
+    ],
+    "size": 22,
+    "count": 10
+   }
+  },
+  {
+   "id": "animation_13",
+   "type": "animation",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "actor": "T",
+    "animation": "calm",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_14",
+   "type": "animation",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "actor": "Z",
+    "animation": "calm",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_15",
+   "type": "camera",
+   "start": 0,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -58,
+      "y": 222,
+      "z": -50,
+      "yaw": -40.815,
+      "pitch": 17.203,
+      "roll": 0.0
+     },
+     {
+      "x": -58,
+      "y": 222,
+      "z": -50,
+      "yaw": -40.815,
+      "pitch": 17.203,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "smoke_19",
+   "type": "smoke",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "at": [
+     -20,
+     202,
+     -30
+    ],
+    "count": 0.5,
+    "size": 3,
+    "rise": 0.07
+   }
+  },
+  {
+   "id": "smoke_20",
+   "type": "smoke",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "at": [
+     30,
+     202,
+     8
+    ],
+    "count": 0.5,
+    "size": 3,
+    "rise": 0.07
+   }
+  },
+  {
+   "id": "smoke_21",
+   "type": "smoke",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "at": [
+     22,
+     202,
+     31
+    ],
+    "count": 0.5,
+    "size": 3,
+    "rise": 0.07
+   }
+  },
+  {
+   "id": "smoke_22",
+   "type": "smoke",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "at": [
+     -30,
+     202,
+     18
+    ],
+    "count": 0.5,
+    "size": 3,
+    "rise": 0.07
+   }
+  },
+  {
+   "id": "camera_16",
+   "type": "camera",
+   "start": 240,
+   "duration": 160,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": -58,
+      "y": 222,
+      "z": -50,
+      "yaw": -40.815,
+      "pitch": 17.203,
+      "roll": 0.0
+     },
+     {
+      "x": -46,
+      "y": 217,
+      "z": -40,
+      "yaw": -40.815,
+      "pitch": 13.539,
+      "roll": 0.0
+     },
+     {
+      "x": -36,
+      "y": 212,
+      "z": -24,
+      "yaw": -49.635,
+      "pitch": 10.785,
+      "roll": 0.0
+     }
+    ],
+    "fov": 62,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_17",
+   "type": "camera",
+   "start": 400,
+   "duration": 140,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 44,
+      "y": 205,
+      "z": 34,
+      "yaw": 139.399,
+      "pitch": 3.104,
+      "roll": 0.0
+     },
+     {
+      "x": 34,
+      "y": 204.2,
+      "z": 26,
+      "yaw": 137.291,
+      "pitch": 2.912,
+      "roll": 0.0
+     },
+     {
+      "x": 25,
+      "y": 204.6,
+      "z": 17,
+      "yaw": 132.397,
+      "pitch": 4.772,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_18",
+   "type": "camera",
+   "start": 540,
+   "duration": 140,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 2,
+      "y": 230,
+      "z": -46,
+      "yaw": 2.386,
+      "pitch": 30.235,
+      "roll": 0.0
+     },
+     {
+      "x": 1,
+      "y": 218,
+      "z": -34,
+      "yaw": 1.685,
+      "pitch": 25.741,
+      "roll": 0.0
+     },
+     {
+      "x": 0,
+      "y": 207,
+      "z": -21,
+      "yaw": 0.0,
+      "pitch": 14.931,
+      "roll": 0.0
+     }
+    ],
+    "fov": 54,
+    "easing": "ease_in_out",
+    "fovTo": 46
+   }
+  }
+ ],
+ "animations": {
+  "calm": {
+   "length": 80,
+   "loop": true,
+   "bones": {
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -6,
+       0,
+       7
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       -9,
+       0,
+       9
+      ]
+     },
+     {
+      "t": 80,
+      "rot": [
+       -6,
+       0,
+       7
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       -4,
+       0,
+       -7
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       -7,
+       0,
+       -9
+      ]
+     },
+     {
+      "t": 80,
+      "rot": [
+       -4,
+       0,
+       -7
+      ]
+     }
+    ],
+    "head": [
+     {
+      "t": 0,
+      "rot": [
+       4,
+       0,
+       0
+      ]
+     },
+     {
+      "t": 40,
+      "rot": [
+       6,
+       0,
+       0
+      ]
+     },
+     {
+      "t": 80,
+      "rot": [
+       4,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -62,6 +62,24 @@ public final class EffectSampler {
                 }
                 case GLOW -> f.shapes.add(new Shape(ShapeKind.GLOW, c.vec("at", Vec3d.ZERO), c.num("size"), 0, 0, c.color("color"), 0xFFFFFF,
                     c.num("intensity") * Math.sin(Math.PI * c.progress(t)), age, 0));
+                case BEAM -> {
+                    Vec3d from = c.vec("at", Vec3d.ZERO), to = c.vec("to", from);
+                    double grow = c.num("grow") <= 0 ? 1 : Easing.clamp01(age / c.num("grow"));
+                    f.shapes.add(new Shape(ShapeKind.BEAM, from, c.num("width"), 0, 0, c.color("color"), c.color("core"), c.envelope(t), age, c.id.hashCode(), from.lerp(to, grow), 0, 0));
+                }
+                case BOLT -> f.shapes.add(new Shape(ShapeKind.BOLT, c.vec("at", Vec3d.ZERO), c.num("width"), c.num("spread"), 0, c.color("color"), c.color("core"),
+                    c.envelope(t), age, c.id.hashCode(), c.vec("to", Vec3d.ZERO), 0, 0));
+                case SLASH -> {
+                    Vec3d from = c.vec("at", Vec3d.ZERO);
+                    double p = c.progress(t);
+                    f.shapes.add(new Shape(ShapeKind.SLASH, from.lerp(c.vec("to", from), p), c.num("size"), c.num("width"), (float) c.num("yaw"), c.color("color"), c.color("core"),
+                        c.envelope(t), p, c.id.hashCode(), from, c.num("sweep"), c.num("roll")));
+                }
+                case SPHERE -> {
+                    double p = Easing.byName(c.str("easing")).apply(c.progress(t));
+                    f.shapes.add(new Shape(ShapeKind.SPHERE, c.vec("at", Vec3d.ZERO), c.num("size") + (c.num("sizeTo") - c.num("size")) * p, c.num("fill"), 0,
+                        c.color("color"), c.color("core"), c.envelope(t), age, c.id.hashCode()));
+                }
                 case DIALOGUE, SUBTITLE, TITLE, IMAGE -> text(f, c, t);
                 default -> { }
             }

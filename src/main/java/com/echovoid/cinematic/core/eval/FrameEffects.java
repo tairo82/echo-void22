@@ -26,10 +26,15 @@ public final class FrameEffects {
     public final List<Shape> shapes = new ArrayList<>();
     public final List<Text> texts = new ArrayList<>();
 
-    public enum ShapeKind { RIFT, WAVE, GLOW }
+    public enum ShapeKind { RIFT, WAVE, GLOW, BEAM, BOLT, SLASH, SPHERE }
 
     /** Объёмный эффект в мире: size — высота разлома / радиус волны / размер вспышки. */
-    public record Shape(ShapeKind kind, Vec3d at, double size, double width, float yaw, int color, int core, double alpha, double age, int seed) {}
+    public record Shape(ShapeKind kind, Vec3d at, double size, double width, float yaw, int color, int core, double alpha, double age, int seed,
+                        Vec3d to, double extra, double turn) {
+        public Shape(ShapeKind kind, Vec3d at, double size, double width, float yaw, int color, int core, double alpha, double age, int seed) {
+            this(kind, at, size, width, yaw, color, core, alpha, age, seed, at, 0, 0);
+        }
+    }
 
     public enum TextKind { DIALOGUE, SUBTITLE, TITLE, IMAGE }
 
