@@ -3057,7 +3057,7 @@
    "id": "camera_193",
    "type": "camera",
    "start": 614,
-   "duration": 52,
+   "duration": 31,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -3445,6 +3445,35 @@
    }
   },
   {
+   "id": "camera_194",
+   "type": "camera",
+   "start": 645,
+   "duration": 61,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 33.325,
+      "y": 233,
+      "z": 15.539,
+      "yaw": 115.0,
+      "pitch": 13.754,
+      "roll": 0.0
+     },
+     {
+      "x": 36.911,
+      "y": 231,
+      "z": 7.849,
+      "yaw": 102.005,
+      "pitch": 10.509,
+      "roll": 0.0
+     }
+    ],
+    "fov": 56,
+    "easing": "linear"
+   }
+  },
+  {
    "id": "bolt_161",
    "type": "bolt",
    "start": 658,
@@ -3474,35 +3503,6 @@
    "params": {
     "color": "#D8C8FF",
     "intensity": 0.22
-   }
-  },
-  {
-   "id": "camera_194",
-   "type": "camera",
-   "start": 666,
-   "duration": 40,
-   "params": {
-    "mode": "cinematic",
-    "points": [
-     {
-      "x": 33.325,
-      "y": 233,
-      "z": 15.539,
-      "yaw": 115.0,
-      "pitch": 13.754,
-      "roll": 0.0
-     },
-     {
-      "x": 36.911,
-      "y": 231,
-      "z": 7.849,
-      "yaw": 102.005,
-      "pitch": 10.509,
-      "roll": 0.0
-     }
-    ],
-    "fov": 56,
-    "easing": "linear"
    }
   },
   {

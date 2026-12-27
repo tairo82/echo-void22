@@ -3932,7 +3932,7 @@
     ],
     "ground": false,
     "smooth": false,
-    "easing": "ease_in",
+    "easing": "linear",
     "at": [
      1.25,
      230.0,

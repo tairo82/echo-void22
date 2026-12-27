@@ -4149,32 +4149,32 @@
    "id": "camera_355",
    "type": "camera",
    "start": 572,
-   "duration": 32,
+   "duration": 28,
    "params": {
     "mode": "cinematic",
     "points": [
      {
-      "x": -0.744,
-      "y": 201.68,
-      "z": 8.514,
+      "x": -1.137,
+      "y": 201.78,
+      "z": 8.59,
       "yaw": -100.897,
-      "pitch": 2.481,
+      "pitch": 14.036,
       "roll": 0.0
      },
      {
-      "x": -0.498,
-      "y": 201.68,
-      "z": 8.467,
+      "x": -0.842,
+      "y": 201.78,
+      "z": 8.533,
       "yaw": -100.897,
-      "pitch": 2.707,
+      "pitch": 15.333,
       "roll": 0.0
      },
      {
-      "x": -0.253,
-      "y": 201.68,
-      "z": 8.419,
+      "x": -0.547,
+      "y": 201.78,
+      "z": 8.476,
       "yaw": -100.897,
-      "pitch": 2.977,
+      "pitch": 16.887,
       "roll": 0.0
      }
     ],
@@ -4207,8 +4207,8 @@
   {
    "id": "camera_356",
    "type": "camera",
-   "start": 604,
-   "duration": 24,
+   "start": 600,
+   "duration": 28,
    "params": {
     "mode": "cinematic",
     "points": [
