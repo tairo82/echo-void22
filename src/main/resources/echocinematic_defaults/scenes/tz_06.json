@@ -933,7 +933,7 @@
    "start": 330,
    "duration": 1,
    "params": {
-    "particle": "minecraft:explosion_emitter",
+    "particle": "minecraft:poof",
     "shape": "sphere",
     "at": [
      26,
@@ -1905,7 +1905,7 @@
    "start": 617,
    "duration": 1,
    "params": {
-    "particle": "minecraft:explosion_emitter",
+    "particle": "minecraft:poof",
     "shape": "sphere",
     "at": [
      4.5,

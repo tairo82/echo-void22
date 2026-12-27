@@ -1469,9 +1469,9 @@
       "roll": 0.0
      },
      {
-      "x": 8.656,
+      "x": 8.581,
       "y": 201.65,
-      "z": 6.874,
+      "z": 6.816,
       "yaw": 180.011,
       "pitch": 4.574,
       "roll": 0.0
@@ -1997,17 +1997,17 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 12.104,
+      "x": 12.029,
       "y": 201.45,
-      "z": -3.518,
+      "z": -3.576,
       "yaw": 32.586,
       "pitch": 1.79,
       "roll": 0.0
      },
      {
-      "x": 11.41,
+      "x": 11.408,
       "y": 201.5,
-      "z": -5.98,
+      "z": -5.981,
       "yaw": 35.086,
       "pitch": 2.07,
       "roll": 0.0
@@ -2998,7 +2998,7 @@
    "start": 592,
    "duration": 1,
    "params": {
-    "particle": "minecraft:explosion_emitter",
+    "particle": "minecraft:poof",
     "shape": "sphere",
     "at": [
      22,
