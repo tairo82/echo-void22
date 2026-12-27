@@ -210,7 +210,7 @@
    }
   },
   {
-   "id": "action_21",
+   "id": "action_25",
    "type": "action",
    "start": 0,
    "duration": 420,
@@ -221,7 +221,7 @@
    }
   },
   {
-   "id": "action_22",
+   "id": "action_26",
    "type": "action",
    "start": 0,
    "duration": 420,
@@ -232,7 +232,7 @@
    }
   },
   {
-   "id": "animation_38",
+   "id": "animation_42",
    "type": "animation",
    "start": 0,
    "duration": 720,
@@ -243,7 +243,7 @@
    }
   },
   {
-   "id": "animation_40",
+   "id": "animation_44",
    "type": "animation",
    "start": 0,
    "duration": 720,
@@ -254,7 +254,7 @@
    }
   },
   {
-   "id": "camera_49",
+   "id": "camera_53",
    "type": "camera",
    "start": 0,
    "duration": 240,
@@ -283,7 +283,7 @@
    }
   },
   {
-   "id": "camera_50",
+   "id": "camera_54",
    "type": "camera",
    "start": 240,
    "duration": 60,
@@ -312,7 +312,81 @@
    }
   },
   {
-   "id": "animation_14",
+   "id": "action_14",
+   "type": "action",
+   "start": 264,
+   "duration": 14,
+   "params": {
+    "actor": "tairo",
+    "action": "walk",
+    "points": [
+     [
+      3.36,
+      200.0,
+      0.3
+     ]
+    ],
+    "ground": false,
+    "smooth": false,
+    "easing": "linear",
+    "at": [
+     4.6,
+     200,
+     1.3
+    ],
+    "keep": true
+   }
+  },
+  {
+   "id": "action_15",
+   "type": "action",
+   "start": 264,
+   "duration": 14,
+   "params": {
+    "actor": "zerion",
+    "action": "walk",
+    "points": [
+     [
+      4.24,
+      200.0,
+      1.0
+     ]
+    ],
+    "ground": false,
+    "smooth": false,
+    "easing": "linear",
+    "at": [
+     3,
+     200,
+     0
+    ],
+    "keep": true
+   }
+  },
+  {
+   "id": "animation_16",
+   "type": "animation",
+   "start": 264,
+   "duration": 14,
+   "params": {
+    "actor": "tairo",
+    "animation": "walkc",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_17",
+   "type": "animation",
+   "start": 264,
+   "duration": 14,
+   "params": {
+    "actor": "zerion",
+    "animation": "walkc",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_18",
    "type": "animation",
    "start": 280,
    "duration": 28,
@@ -323,7 +397,7 @@
    }
   },
   {
-   "id": "animation_15",
+   "id": "animation_19",
    "type": "animation",
    "start": 296,
    "duration": 12,
@@ -334,7 +408,7 @@
    }
   },
   {
-   "id": "camera_51",
+   "id": "camera_55",
    "type": "camera",
    "start": 300,
    "duration": 44,
@@ -363,7 +437,7 @@
    }
   },
   {
-   "id": "animation_16",
+   "id": "animation_20",
    "type": "animation",
    "start": 308,
    "duration": 80,
@@ -374,7 +448,7 @@
    }
   },
   {
-   "id": "animation_17",
+   "id": "animation_21",
    "type": "animation",
    "start": 308,
    "duration": 80,
@@ -385,7 +459,7 @@
    }
   },
   {
-   "id": "glow_18",
+   "id": "glow_22",
    "type": "glow",
    "start": 308,
    "duration": 92,
@@ -401,7 +475,7 @@
    }
   },
   {
-   "id": "camera_52",
+   "id": "camera_56",
    "type": "camera",
    "start": 344,
    "duration": 76,
@@ -430,7 +504,7 @@
    }
   },
   {
-   "id": "animation_19",
+   "id": "animation_23",
    "type": "animation",
    "start": 388,
    "duration": 32,
@@ -441,7 +515,7 @@
    }
   },
   {
-   "id": "animation_20",
+   "id": "animation_24",
    "type": "animation",
    "start": 388,
    "duration": 32,
@@ -452,7 +526,7 @@
    }
   },
   {
-   "id": "action_23",
+   "id": "action_27",
    "type": "action",
    "start": 420,
    "duration": 52,
@@ -473,7 +547,7 @@
    }
   },
   {
-   "id": "animation_24",
+   "id": "animation_28",
    "type": "animation",
    "start": 420,
    "duration": 52,
@@ -484,7 +558,7 @@
    }
   },
   {
-   "id": "action_30",
+   "id": "action_34",
    "type": "action",
    "start": 420,
    "duration": 52,
@@ -505,7 +579,7 @@
    }
   },
   {
-   "id": "animation_31",
+   "id": "animation_35",
    "type": "animation",
    "start": 420,
    "duration": 52,
@@ -516,7 +590,7 @@
    }
   },
   {
-   "id": "camera_53",
+   "id": "camera_57",
    "type": "camera",
    "start": 420,
    "duration": 72,
@@ -545,7 +619,7 @@
    }
   },
   {
-   "id": "action_25",
+   "id": "action_29",
    "type": "action",
    "start": 472,
    "duration": 6,
@@ -557,7 +631,7 @@
    }
   },
   {
-   "id": "action_32",
+   "id": "action_36",
    "type": "action",
    "start": 472,
    "duration": 6,
@@ -569,7 +643,7 @@
    }
   },
   {
-   "id": "animation_26",
+   "id": "animation_30",
    "type": "animation",
    "start": 476,
    "duration": 16,
@@ -580,7 +654,7 @@
    }
   },
   {
-   "id": "animation_33",
+   "id": "animation_37",
    "type": "animation",
    "start": 476,
    "duration": 16,
@@ -613,7 +687,7 @@
    }
   },
   {
-   "id": "camera_54",
+   "id": "camera_58",
    "type": "camera",
    "start": 492,
    "duration": 60,
@@ -642,7 +716,7 @@
    }
   },
   {
-   "id": "animation_27",
+   "id": "animation_31",
    "type": "animation",
    "start": 496,
    "duration": 30,
@@ -653,7 +727,7 @@
    }
   },
   {
-   "id": "animation_34",
+   "id": "animation_38",
    "type": "animation",
    "start": 496,
    "duration": 30,
@@ -664,7 +738,7 @@
    }
   },
   {
-   "id": "action_28",
+   "id": "action_32",
    "type": "action",
    "start": 512,
    "duration": 1,
@@ -675,7 +749,7 @@
    }
   },
   {
-   "id": "action_35",
+   "id": "action_39",
    "type": "action",
    "start": 512,
    "duration": 1,
@@ -686,7 +760,7 @@
    }
   },
   {
-   "id": "shake_37",
+   "id": "shake_41",
    "type": "shake",
    "start": 512,
    "duration": 6,
@@ -695,7 +769,7 @@
    }
   },
   {
-   "id": "glow_42",
+   "id": "glow_46",
    "type": "glow",
    "start": 512,
    "duration": 208,
@@ -711,7 +785,7 @@
    }
   },
   {
-   "id": "action_39",
+   "id": "action_43",
    "type": "action",
    "start": 513,
    "duration": 1,
@@ -721,7 +795,7 @@
    }
   },
   {
-   "id": "action_41",
+   "id": "action_45",
    "type": "action",
    "start": 513,
    "duration": 1,
@@ -731,7 +805,7 @@
    }
   },
   {
-   "id": "animation_29",
+   "id": "animation_33",
    "type": "animation",
    "start": 526,
    "duration": 194,
@@ -742,7 +816,7 @@
    }
   },
   {
-   "id": "animation_36",
+   "id": "animation_40",
    "type": "animation",
    "start": 526,
    "duration": 194,
@@ -753,7 +827,7 @@
    }
   },
   {
-   "id": "camera_55",
+   "id": "camera_59",
    "type": "camera",
    "start": 552,
    "duration": 68,
@@ -782,7 +856,7 @@
    }
   },
   {
-   "id": "camera_56",
+   "id": "camera_60",
    "type": "camera",
    "start": 620,
    "duration": 100,
@@ -811,7 +885,7 @@
    }
   },
   {
-   "id": "action_43",
+   "id": "action_47",
    "type": "action",
    "start": 624,
    "duration": 44,
@@ -832,7 +906,7 @@
    }
   },
   {
-   "id": "animation_44",
+   "id": "animation_48",
    "type": "animation",
    "start": 624,
    "duration": 44,
@@ -843,7 +917,7 @@
    }
   },
   {
-   "id": "action_46",
+   "id": "action_50",
    "type": "action",
    "start": 624,
    "duration": 44,
@@ -864,7 +938,7 @@
    }
   },
   {
-   "id": "animation_47",
+   "id": "animation_51",
    "type": "animation",
    "start": 624,
    "duration": 44,
@@ -875,7 +949,7 @@
    }
   },
   {
-   "id": "animation_45",
+   "id": "animation_49",
    "type": "animation",
    "start": 672,
    "duration": 48,
@@ -886,7 +960,7 @@
    }
   },
   {
-   "id": "animation_48",
+   "id": "animation_52",
    "type": "animation",
    "start": 672,
    "duration": 48,
