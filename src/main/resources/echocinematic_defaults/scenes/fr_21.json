@@ -1,0 +1,538 @@
+{
+ "scene": "fr_21",
+ "title": "Осколки Перемирия, часть 21",
+ "duration": 680,
+ "absolute": true,
+ "anchor": [
+  0,
+  236,
+  0
+ ],
+ "actors": [
+  {
+   "id": "tairo",
+   "name": "tairo",
+   "skin": "echocinematic:textures/npc/tairo_82.png",
+   "slim": false,
+   "pos": [
+    12.5,
+    200,
+    -1.0
+   ],
+   "yaw": -90,
+   "scale": 1,
+   "emotion": "neutral"
+  },
+  {
+   "id": "zerion",
+   "name": "zerion",
+   "skin": "echocinematic:textures/npc/zerion_82.png",
+   "slim": false,
+   "pos": [
+    12.5,
+    200,
+    1.2
+   ],
+   "yaw": -90,
+   "scale": 1,
+   "emotion": "neutral"
+  },
+  {
+   "id": "pl0",
+   "name": "pl0",
+   "skin": "echocinematic:textures/npc/tz_none.png",
+   "slim": false,
+   "pos": [
+    9.9,
+    199.65,
+    -0.7
+   ],
+   "yaw": -60,
+   "scale": 1.0,
+   "mainHand": "echocinematic:void_blade"
+  },
+  {
+   "id": "pl1",
+   "name": "pl1",
+   "skin": "echocinematic:textures/npc/tz_none.png",
+   "slim": false,
+   "pos": [
+    9.9,
+    199.65,
+    0.9
+   ],
+   "yaw": -120,
+   "scale": 1.0,
+   "mainHand": "echocinematic:energy_blade"
+  }
+ ],
+ "timeline": [
+  {
+   "id": "weather_1",
+   "type": "weather",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "rain": 0,
+    "thunder": 0,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "vignette_2",
+   "type": "vignette",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "intensity": 0.4,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "letterbox_3",
+   "type": "letterbox",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "size": 0.1,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "mirage_4",
+   "type": "mirage",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "shape": "model",
+    "model": "echocinematic:fr_dawn",
+    "at": [
+     0,
+     200,
+     0
+    ]
+   }
+  },
+  {
+   "id": "time_5",
+   "type": "time",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "from": 23650,
+    "to": 23950
+   }
+  },
+  {
+   "id": "fog_6",
+   "type": "fog",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "color": "#C8B0C4",
+    "near": 60,
+    "far": 190,
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "exposure_7",
+   "type": "exposure",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "brightness": 1.2,
+    "tint": "#FFEFE4",
+    "fadeIn": 0,
+    "fadeOut": 0
+   }
+  },
+  {
+   "id": "particles_8",
+   "type": "particles",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "particle": "minecraft:cherry_leaves",
+    "shape": "sphere",
+    "at": [
+     -6,
+     208,
+     8
+    ],
+    "size": 8,
+    "count": 0.7
+   }
+  },
+  {
+   "id": "particles_9",
+   "type": "particles",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "particle": "minecraft:end_rod",
+    "shape": "sphere",
+    "at": [
+     0,
+     202,
+     0
+    ],
+    "size": 22,
+    "count": 0.8
+   }
+  },
+  {
+   "id": "animation_10",
+   "type": "animation",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "actor": "tairo",
+    "animation": "sitedge",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_11",
+   "type": "animation",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "actor": "zerion",
+    "animation": "sitedge",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_12",
+   "type": "animation",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "actor": "pl0",
+    "animation": "stuck",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_13",
+   "type": "animation",
+   "start": 0,
+   "duration": 680,
+   "params": {
+    "actor": "pl1",
+    "animation": "stuck",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "camera_16",
+   "type": "camera",
+   "start": 0,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 17.6,
+      "y": 201.6,
+      "z": -3.8,
+      "yaw": 52.595,
+      "pitch": 7.103,
+      "roll": 0.0
+     },
+     {
+      "x": 17.6,
+      "y": 201.6,
+      "z": -3.8,
+      "yaw": 52.595,
+      "pitch": 7.103,
+      "roll": 0.0
+     }
+    ],
+    "fov": 50,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_17",
+   "type": "camera",
+   "start": 240,
+   "duration": 68,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 17.6,
+      "y": 201.6,
+      "z": -3.8,
+      "yaw": 52.595,
+      "pitch": 7.103,
+      "roll": 0.0
+     },
+     {
+      "x": 17.2,
+      "y": 201.4,
+      "z": -2.8,
+      "yaw": 58.325,
+      "pitch": 6.2,
+      "roll": 0.0
+     }
+    ],
+    "fov": 50,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "camera_18",
+   "type": "camera",
+   "start": 308,
+   "duration": 64,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 15.0,
+      "y": 201.3,
+      "z": -0.4,
+      "yaw": 57.381,
+      "pitch": 6.725,
+      "roll": 0.0
+     },
+     {
+      "x": 14.7,
+      "y": 201.2,
+      "z": -0.2,
+      "yaw": 57.529,
+      "pitch": 5.476,
+      "roll": 0.0
+     }
+    ],
+    "fov": 44,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "action_14",
+   "type": "action",
+   "start": 312,
+   "duration": 128,
+   "params": {
+    "actor": "zerion",
+    "action": "look",
+    "target": "tairo"
+   }
+  },
+  {
+   "id": "camera_19",
+   "type": "camera",
+   "start": 372,
+   "duration": 68,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 15.0,
+      "y": 201.3,
+      "z": 0.7,
+      "yaw": 124.216,
+      "pitch": 6.604,
+      "roll": 0.0
+     },
+     {
+      "x": 14.7,
+      "y": 201.2,
+      "z": 0.5,
+      "yaw": 124.287,
+      "pitch": 5.364,
+      "roll": 0.0
+     }
+    ],
+    "fov": 44,
+    "easing": "linear"
+   }
+  },
+  {
+   "id": "action_15",
+   "type": "action",
+   "start": 380,
+   "duration": 80,
+   "params": {
+    "actor": "tairo",
+    "action": "look",
+    "target": "zerion"
+   }
+  },
+  {
+   "id": "camera_20",
+   "type": "camera",
+   "start": 440,
+   "duration": 240,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 9.4,
+      "y": 201.5,
+      "z": 0.1,
+      "yaw": -90.0,
+      "pitch": 2.603,
+      "roll": 0.0
+     },
+     {
+      "x": 5.0,
+      "y": 203.4,
+      "z": 0.1,
+      "yaw": -90.0,
+      "pitch": 6.147,
+      "roll": 0.0
+     },
+     {
+      "x": -3.0,
+      "y": 207.5,
+      "z": 0.2,
+      "yaw": -90.249,
+      "pitch": 13.448,
+      "roll": 0.0
+     }
+    ],
+    "fov": 56,
+    "easing": "ease_in_out"
+   }
+  },
+  {
+   "id": "fade_21",
+   "type": "fade",
+   "start": 648,
+   "duration": 32,
+   "params": {
+    "mode": "out"
+   }
+  }
+ ],
+ "animations": {
+  "sitedge": {
+   "length": 90,
+   "loop": true,
+   "bones": {
+    "root": [
+     {
+      "t": 0,
+      "rot": [
+       0,
+       0,
+       0
+      ],
+      "pos": [
+       0,
+       -10,
+       0
+      ]
+     }
+    ],
+    "right_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -62,
+       6,
+       0
+      ]
+     },
+     {
+      "t": 45,
+      "rot": [
+       -50,
+       6,
+       0
+      ]
+     },
+     {
+      "t": 90,
+      "rot": [
+       -62,
+       6,
+       0
+      ]
+     }
+    ],
+    "left_leg": [
+     {
+      "t": 0,
+      "rot": [
+       -50,
+       -6,
+       0
+      ]
+     },
+     {
+      "t": 45,
+      "rot": [
+       -62,
+       -6,
+       0
+      ]
+     },
+     {
+      "t": 90,
+      "rot": [
+       -50,
+       -6,
+       0
+      ]
+     }
+    ],
+    "body": [
+     {
+      "t": 0,
+      "rot": [
+       -4,
+       0,
+       0
+      ]
+     }
+    ],
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       26,
+       0,
+       16
+      ]
+     }
+    ],
+    "left_arm": [
+     {
+      "t": 0,
+      "rot": [
+       26,
+       0,
+       -16
+      ]
+     }
+    ]
+   }
+  },
+  "stuck": {
+   "length": 10,
+   "loop": true,
+   "bones": {
+    "right_arm": [
+     {
+      "t": 0,
+      "rot": [
+       74,
+       0,
+       9
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
