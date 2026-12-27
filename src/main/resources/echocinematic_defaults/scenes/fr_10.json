@@ -1316,9 +1316,9 @@
      201.8,
      0
     ],
-    "size": 0.4,
-    "sizeTo": 2.2,
-    "fill": 0.3,
+    "size": 0.2,
+    "sizeTo": 0.9,
+    "fill": 0.05,
     "color": "#F0F0FF",
     "core": "#FFFFFF"
    }

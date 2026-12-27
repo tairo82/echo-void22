@@ -3286,7 +3286,7 @@
    "id": "camera_173",
    "type": "camera",
    "start": 668,
-   "duration": 56,
+   "duration": 67,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -3320,10 +3320,21 @@
    }
   },
   {
+   "id": "animation_171",
+   "type": "animation",
+   "start": 732,
+   "duration": 32,
+   "params": {
+    "actor": "tairo_void",
+    "animation": "guard",
+    "animSpeed": 1
+   }
+  },
+  {
    "id": "camera_174",
    "type": "camera",
-   "start": 724,
-   "duration": 36,
+   "start": 735,
+   "duration": 25,
    "params": {
     "mode": "cinematic",
     "points": [
@@ -3354,17 +3365,6 @@
     ],
     "fov": 34,
     "easing": "linear"
-   }
-  },
-  {
-   "id": "animation_171",
-   "type": "animation",
-   "start": 732,
-   "duration": 32,
-   "params": {
-    "actor": "tairo_void",
-    "animation": "guard",
-    "animSpeed": 1
    }
   },
   {

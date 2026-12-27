@@ -122,8 +122,8 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "from": 23650,
-    "to": 23950
+    "from": 23600,
+    "to": 23780
    }
   },
   {
@@ -145,7 +145,7 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "brightness": 1.75,
+    "brightness": 1.42,
     "tint": "#FFEFE4",
     "fadeIn": 0,
     "fadeOut": 0

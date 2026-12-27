@@ -119,7 +119,9 @@ public final class Ambience {
             if (!p.pending.isEmpty()) continue;
             for (Map.Entry<BlockPos, BlockState> e : p.original.entrySet()) {
                 BlockState want = p.wanted.get(e.getKey());
-                if (want != e.getValue() && level.hasChunkAt(e.getKey()) && level.getBlockState(e.getKey()) == e.getValue()) p.pending.add(Map.entry(e.getKey(), want));
+                if (want == e.getValue() || !loaded(e.getKey())) continue;
+                BlockState is = level.getBlockState(e.getKey());
+                if (is != want && (is == e.getValue() || is.isAir())) p.pending.add(Map.entry(e.getKey(), want));
             }
         }
         for (Placed p : placed.values()) if (p.pending.isEmpty() && p.settled < 121 && (++p.settled == 30 || p.settled == 120)) redraw(p);
@@ -127,14 +129,19 @@ public final class Ambience {
         for (Placed p : placed.values()) {
             for (int n = p.pending.size(); n > 0 && budget > 0; n--, budget--) {
                 Map.Entry<BlockPos, BlockState> b = p.pending.poll();
-                if (!level.hasChunkAt(b.getKey())) { p.pending.add(b); continue; } // чанк ещё едет с сервера
+                if (!loaded(b.getKey())) { p.pending.add(b); continue; } // чанк ещё едет с сервера
                 BlockState old = level.getBlockState(b.getKey());
                 if (old.hasBlockEntity() || p.onlyAir && !old.isAir()) continue; // сундуки и подобное не подменяем
-                p.original.put(b.getKey(), old);
+                p.original.putIfAbsent(b.getKey(), old);
                 p.wanted.put(b.getKey(), b.getValue());
                 level.setBlock(b.getKey(), b.getValue(), FLAGS);
             }
         }
+    }
+
+    /** ClientLevel.hasChunkAt всегда отвечает «да», поэтому спрашиваем сам кэш: пришёл ли чанк с сервера. */
+    private boolean loaded(BlockPos p) {
+        return level.getChunkSource().getChunk(p.getX() >> 4, p.getZ() >> 4, net.minecraft.world.level.chunk.status.ChunkStatus.FULL, false) != null;
     }
 
     /** Участки мира, собранные до прихода соседних чанков, могут остаться пустыми: просим собрать их ещё раз. */
@@ -190,7 +197,7 @@ public final class Ambience {
     private void undo(Placed p) {
         List<Map.Entry<BlockPos, BlockState>> all = new ArrayList<>(p.original.entrySet());
         Collections.reverse(all);
-        for (Map.Entry<BlockPos, BlockState> e : all) if (level.hasChunkAt(e.getKey())) level.setBlock(e.getKey(), e.getValue(), FLAGS);
+        for (Map.Entry<BlockPos, BlockState> e : all) if (loaded(e.getKey())) level.setBlock(e.getKey(), e.getValue(), FLAGS);
         p.original.clear();
     }
 
