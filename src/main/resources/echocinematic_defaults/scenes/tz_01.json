@@ -10,8 +10,8 @@
  ],
  "actors": [
   {
-   "id": "T",
-   "name": "T",
+   "id": "tairo",
+   "name": "tairo",
    "skin": "echocinematic:textures/npc/tairo_82.png",
    "slim": false,
    "pos": [
@@ -24,8 +24,8 @@
    "emotion": "neutral"
   },
   {
-   "id": "Z",
-   "name": "Z",
+   "id": "zerion",
+   "name": "zerion",
    "skin": "echocinematic:textures/npc/zerion_82.png",
    "slim": false,
    "pos": [
@@ -194,7 +194,7 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "animation": "calm",
     "animSpeed": 1
    }
@@ -205,7 +205,7 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "animation": "calm",
     "animSpeed": 1
    }

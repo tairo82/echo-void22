@@ -10,8 +10,8 @@
  ],
  "actors": [
   {
-   "id": "T",
-   "name": "T",
+   "id": "tairo",
+   "name": "tairo",
    "skin": "echocinematic:textures/npc/tairo_82.png",
    "slim": false,
    "pos": [
@@ -24,8 +24,8 @@
    "emotion": "angry"
   },
   {
-   "id": "Z",
-   "name": "Z",
+   "id": "zerion",
+   "name": "zerion",
    "skin": "echocinematic:textures/npc/zerion_82.png",
    "slim": false,
    "pos": [
@@ -176,7 +176,7 @@
    "start": 0,
    "duration": 840,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "animation": "calm",
     "animSpeed": 1
    }
@@ -187,7 +187,7 @@
    "start": 0,
    "duration": 840,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "animation": "calm",
     "animSpeed": 1
    }
@@ -227,9 +227,9 @@
    "start": 0,
    "duration": 840,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "action": "look",
-    "target": "Z"
+    "target": "zerion"
    }
   },
   {
@@ -238,9 +238,9 @@
    "start": 0,
    "duration": 840,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "action": "look",
-    "target": "T"
+    "target": "tairo"
    }
   },
   {
@@ -315,7 +315,7 @@
    "start": 352,
    "duration": 76,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "animation": "talk",
     "animSpeed": 0.7
    }
@@ -356,7 +356,7 @@
    "start": 456,
    "duration": 60,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "animation": "talk",
     "animSpeed": 0.8
    }
@@ -470,7 +470,7 @@
    "start": 609,
    "duration": 30,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "animation": "draw",
     "animSpeed": 1
    }
@@ -497,7 +497,7 @@
    "start": 618,
    "duration": 1,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "action": "equip",
     "item": "echocinematic:void_blade"
    }
@@ -536,7 +536,7 @@
    "start": 639,
    "duration": 201,
    "params": {
-    "actor": "T",
+    "actor": "tairo",
     "animation": "guard",
     "animSpeed": 1
    }
@@ -547,7 +547,7 @@
    "start": 675,
    "duration": 30,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "animation": "draw",
     "animSpeed": 1
    }
@@ -603,7 +603,7 @@
    "start": 684,
    "duration": 1,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "action": "equip",
     "item": "echocinematic:energy_blade"
    }
@@ -642,7 +642,7 @@
    "start": 705,
    "duration": 135,
    "params": {
-    "actor": "Z",
+    "actor": "zerion",
     "animation": "guard",
     "animSpeed": 1
    }

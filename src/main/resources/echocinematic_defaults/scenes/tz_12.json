@@ -10,8 +10,8 @@
  ],
  "actors": [
   {
-   "id": "TV",
-   "name": "TV",
+   "id": "tairo_void",
+   "name": "tairo_void",
    "skin": "echocinematic:textures/npc/tairo_82_void.png",
    "slim": false,
    "pos": [
@@ -25,8 +25,8 @@
    "mainHand": "echocinematic:void_blade"
   },
   {
-   "id": "ZO",
-   "name": "ZO",
+   "id": "zerion_over",
+   "name": "zerion_over",
    "skin": "echocinematic:textures/npc/zerion_82_over.png",
    "slim": false,
    "pos": [
@@ -163,7 +163,7 @@
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
-    "actor": "TV",
+    "actor": "tairo_void",
     "at": [
      0,
      1,
@@ -182,7 +182,7 @@
    "params": {
     "particle": "minecraft:portal",
     "shape": "disc",
-    "actor": "TV",
+    "actor": "tairo_void",
     "at": [
      0,
      0.2,
@@ -201,7 +201,7 @@
    "params": {
     "particle": "minecraft:flame",
     "shape": "disc",
-    "actor": "ZO",
+    "actor": "zerion_over",
     "at": [
      0,
      0.2,
@@ -221,7 +221,7 @@
    "params": {
     "particle": "minecraft:electric_spark",
     "shape": "sphere",
-    "actor": "ZO",
+    "actor": "zerion_over",
     "at": [
      0,
      1,
@@ -255,7 +255,7 @@
    "start": 0,
    "duration": 600,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "castf",
     "animSpeed": 1
    }
@@ -266,7 +266,7 @@
    "start": 0,
    "duration": 600,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "castf",
     "animSpeed": 1
    }

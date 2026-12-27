@@ -10,8 +10,8 @@
  ],
  "actors": [
   {
-   "id": "TV",
-   "name": "TV",
+   "id": "tairo_void",
+   "name": "tairo_void",
    "skin": "echocinematic:textures/npc/tairo_82_void.png",
    "slim": false,
    "pos": [
@@ -25,8 +25,8 @@
    "mainHand": "echocinematic:void_blade"
   },
   {
-   "id": "ZO",
-   "name": "ZO",
+   "id": "zerion_over",
+   "name": "zerion_over",
    "skin": "echocinematic:textures/npc/zerion_82_over.png",
    "slim": false,
    "pos": [
@@ -131,7 +131,7 @@
    "start": 0,
    "duration": 614,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "guard",
     "animSpeed": 1
    }
@@ -142,7 +142,7 @@
    "start": 0,
    "duration": 614,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "guard",
     "animSpeed": 1
    }
@@ -155,7 +155,7 @@
    "params": {
     "particle": "minecraft:reverse_portal",
     "shape": "sphere",
-    "actor": "TV",
+    "actor": "tairo_void",
     "at": [
      0,
      1,
@@ -174,7 +174,7 @@
    "params": {
     "particle": "minecraft:portal",
     "shape": "disc",
-    "actor": "TV",
+    "actor": "tairo_void",
     "at": [
      0,
      0.2,
@@ -193,7 +193,7 @@
    "params": {
     "particle": "minecraft:flame",
     "shape": "disc",
-    "actor": "ZO",
+    "actor": "zerion_over",
     "at": [
      0,
      0.2,
@@ -213,7 +213,7 @@
    "params": {
     "particle": "minecraft:electric_spark",
     "shape": "sphere",
-    "actor": "ZO",
+    "actor": "zerion_over",
     "at": [
      0,
      1,
@@ -286,7 +286,7 @@
    "start": 0,
    "duration": 292,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "castup",
     "animSpeed": 1
    }
@@ -297,7 +297,7 @@
    "start": 0,
    "duration": 280,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "block",
     "animSpeed": 1
    }
@@ -511,7 +511,7 @@
    "start": 292,
    "duration": 68,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "floaty",
     "animSpeed": 1
    }
@@ -522,7 +522,7 @@
    "start": 292,
    "duration": 28,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "walk",
     "points": [
      [
@@ -688,7 +688,7 @@
    "start": 360,
    "duration": 76,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "castup",
     "animSpeed": 1
    }
@@ -883,7 +883,7 @@
    "start": 387,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "slash_r",
     "animSpeed": 2.2
    }
@@ -968,7 +968,7 @@
    "start": 392,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "slash_l",
     "animSpeed": 2.2
    }
@@ -1139,7 +1139,7 @@
    "start": 396,
    "duration": 6,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "upper",
     "animSpeed": 2.2
    }
@@ -1224,7 +1224,7 @@
    "start": 401,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "slash_r",
     "animSpeed": 2.2
    }
@@ -1309,7 +1309,7 @@
    "start": 406,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "slash_l",
     "animSpeed": 2.2
    }
@@ -1394,7 +1394,7 @@
    "start": 411,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "upper",
     "animSpeed": 2.2
    }
@@ -1479,7 +1479,7 @@
    "start": 416,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "slash_r",
     "animSpeed": 2.2
    }
@@ -1564,7 +1564,7 @@
    "start": 420,
    "duration": 6,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "slash_l",
     "animSpeed": 2.2
    }
@@ -1649,7 +1649,7 @@
    "start": 425,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "upper",
     "animSpeed": 2.2
    }
@@ -1804,7 +1804,7 @@
    "start": 444,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "vanish"
    }
   },
@@ -1855,7 +1855,7 @@
    "start": 445,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "teleport",
     "points": [
      [
@@ -1873,7 +1873,7 @@
    "start": 447,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "appear"
    }
   },
@@ -1901,7 +1901,7 @@
    "start": 448,
    "duration": 3,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "walk",
     "points": [
      [
@@ -1927,7 +1927,7 @@
    "start": 448,
    "duration": 11,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "slash_r",
     "animSpeed": 1.5
    }
@@ -1938,7 +1938,7 @@
    "start": 448,
    "duration": 12,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "block",
     "animSpeed": 1
    }
@@ -2030,7 +2030,7 @@
    "start": 452,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "action": "walk",
     "points": [
      [
@@ -2056,7 +2056,7 @@
    "start": 458,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "vanish"
    }
   },
@@ -2107,7 +2107,7 @@
    "start": 459,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "teleport",
     "points": [
      [
@@ -2125,7 +2125,7 @@
    "start": 461,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "appear"
    }
   },
@@ -2153,7 +2153,7 @@
    "start": 462,
    "duration": 11,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "slash_l",
     "animSpeed": 1.5
    }
@@ -2200,7 +2200,7 @@
    "start": 466,
    "duration": 12,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "hurt",
     "animSpeed": 1
    }
@@ -2284,7 +2284,7 @@
    "start": 466,
    "duration": 9,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "action": "walk",
     "points": [
      [
@@ -2380,7 +2380,7 @@
    "start": 472,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "vanish"
    }
   },
@@ -2431,7 +2431,7 @@
    "start": 473,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "teleport",
     "points": [
      [
@@ -2449,7 +2449,7 @@
    "start": 475,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "appear"
    }
   },
@@ -2477,7 +2477,7 @@
    "start": 476,
    "duration": 3,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "walk",
     "points": [
      [
@@ -2503,7 +2503,7 @@
    "start": 476,
    "duration": 11,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "over",
     "animSpeed": 1.5
    }
@@ -2514,7 +2514,7 @@
    "start": 476,
    "duration": 12,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "block",
     "animSpeed": 1
    }
@@ -2606,7 +2606,7 @@
    "start": 480,
    "duration": 5,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "action": "walk",
     "points": [
      [
@@ -2632,7 +2632,7 @@
    "start": 484,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "vanish"
    }
   },
@@ -2683,7 +2683,7 @@
    "start": 485,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "teleport",
     "points": [
      [
@@ -2701,7 +2701,7 @@
    "start": 487,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "appear"
    }
   },
@@ -2729,7 +2729,7 @@
    "start": 488,
    "duration": 11,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "wide",
     "animSpeed": 1.5
    }
@@ -2776,7 +2776,7 @@
    "start": 492,
    "duration": 12,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "hurt",
     "animSpeed": 1
    }
@@ -2860,7 +2860,7 @@
    "start": 492,
    "duration": 9,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "action": "walk",
     "points": [
      [
@@ -2964,7 +2964,7 @@
    "start": 508,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "vanish"
    }
   },
@@ -3015,7 +3015,7 @@
    "start": 508,
    "duration": 64,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "charge",
     "animSpeed": 1
    }
@@ -3026,7 +3026,7 @@
    "start": 509,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "teleport",
     "points": [
      [
@@ -3044,7 +3044,7 @@
    "start": 511,
    "duration": 1,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "action": "appear"
    }
   },
@@ -3106,7 +3106,7 @@
    "start": 514,
    "duration": 58,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "castf",
     "animSpeed": 1
    }
@@ -3406,7 +3406,7 @@
    "start": 570,
    "duration": 20,
    "params": {
-    "actor": "ZO",
+    "actor": "zerion_over",
     "animation": "burst",
     "animSpeed": 1
    }
@@ -3513,7 +3513,7 @@
    "start": 574,
    "duration": 38,
    "params": {
-    "actor": "TV",
+    "actor": "tairo_void",
     "animation": "block",
     "animSpeed": 1
    }
