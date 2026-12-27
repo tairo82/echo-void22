@@ -21,7 +21,7 @@
    ],
    "yaw": -110.85445803957835,
    "scale": 1,
-   "emotion": "angry",
+   "emotion": "neutral",
    "mainHand": "echocinematic:void_blade"
   },
   {
@@ -36,7 +36,7 @@
    ],
    "yaw": 59.34933204294713,
    "scale": 1,
-   "emotion": "angry",
+   "emotion": "neutral",
    "mainHand": "echocinematic:energy_blade"
   }
  ],
@@ -236,7 +236,7 @@
    "start": 0,
    "duration": 680,
    "params": {
-    "particle": "minecraft:flame",
+    "particle": "minecraft:small_flame",
     "shape": "disc",
     "actor": "zerion_over",
     "at": [
@@ -245,7 +245,7 @@
      0
     ],
     "size": 0.9,
-    "count": 1.6,
+    "count": 1.3,
     "speed": 0.02,
     "rise": 0.09
    }
@@ -295,19 +295,19 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -23.492,
-      "y": 229.0,
-      "z": -8.551,
-      "yaw": -70.0,
-      "pitch": 4.574,
+      "x": -1.633,
+      "y": 227.25,
+      "z": 12.951,
+      "yaw": -175.0,
+      "pitch": 4.399,
       "roll": 0.0
      },
      {
-      "x": -23.492,
-      "y": 229.0,
-      "z": -8.551,
-      "yaw": -70.0,
-      "pitch": 4.574,
+      "x": -1.633,
+      "y": 227.25,
+      "z": 12.951,
+      "yaw": -175.0,
+      "pitch": 4.399,
       "roll": 0.0
      }
     ],
@@ -410,64 +410,72 @@
    "id": "camera_120",
    "type": "camera",
    "start": 240,
-   "duration": 64,
+   "duration": 36,
    "params": {
     "mode": "cinematic",
     "points": [
      {
-      "x": -23.492,
-      "y": 229.0,
-      "z": -8.551,
-      "yaw": -70.0,
-      "pitch": 4.574,
+      "x": -1.633,
+      "y": 227.25,
+      "z": 12.951,
+      "yaw": -175.0,
+      "pitch": 4.399,
       "roll": 0.0
      },
      {
-      "x": -18.302,
-      "y": 229.5,
-      "z": -16.287,
-      "yaw": -48.333,
-      "pitch": 5.826,
+      "x": -0.777,
+      "y": 227.294,
+      "z": 12.425,
+      "yaw": -178.571,
+      "pitch": 4.207,
       "roll": 0.0
      },
      {
-      "x": -10.771,
-      "y": 230.0,
-      "z": -21.447,
-      "yaw": -26.667,
-      "pitch": 7.125,
+      "x": 0.122,
+      "y": 227.793,
+      "z": 11.849,
+      "yaw": -182.143,
+      "pitch": 3.997,
       "roll": 0.0
      },
      {
-      "x": -2.048,
-      "y": 230.5,
-      "z": -23.411,
-      "yaw": -5.0,
-      "pitch": 8.471,
+      "x": 0.948,
+      "y": 228.292,
+      "z": 11.23,
+      "yaw": -185.714,
+      "pitch": 3.766,
       "roll": 0.0
      },
      {
-      "x": 6.596,
-      "y": 231.0,
-      "z": -22.034,
-      "yaw": 16.667,
-      "pitch": 9.866,
+      "x": 1.7,
+      "y": 228.79,
+      "z": 10.574,
+      "yaw": -189.286,
+      "pitch": 3.51,
       "roll": 0.0
      },
      {
-      "x": 13.955,
-      "y": 231.5,
-      "z": -17.649,
-      "yaw": 38.333,
-      "pitch": 11.31,
+      "x": 2.674,
+      "y": 228.665,
+      "z": 10.201,
+      "yaw": -192.857,
+      "pitch": 3.225,
       "roll": 0.0
      },
      {
-      "x": 19.053,
-      "y": 232.0,
-      "z": -11.0,
-      "yaw": 60.0,
-      "pitch": 12.804,
+      "x": 4.757,
+      "y": 227.967,
+      "z": 10.718,
+      "yaw": -196.429,
+      "pitch": 2.905,
+      "roll": 0.0
+     },
+     {
+      "x": 6.761,
+      "y": 227.269,
+      "z": 11.219,
+      "yaw": -200.0,
+      "pitch": 2.545,
       "roll": 0.0
      }
     ],
@@ -867,6 +875,68 @@
    }
   },
   {
+   "id": "camera_121",
+   "type": "camera",
+   "start": 276,
+   "duration": 28,
+   "params": {
+    "mode": "cinematic",
+    "points": [
+     {
+      "x": 9.223,
+      "y": 227.269,
+      "z": -4.33,
+      "yaw": 38.0,
+      "pitch": 2.545,
+      "roll": 0.0
+     },
+     {
+      "x": 11.349,
+      "y": 226.562,
+      "z": -2.444,
+      "yaw": 42.0,
+      "pitch": 2.343,
+      "roll": 0.0
+     },
+     {
+      "x": 13.424,
+      "y": 225.856,
+      "z": -0.545,
+      "yaw": 46.0,
+      "pitch": 2.131,
+      "roll": 0.0
+     },
+     {
+      "x": 14.193,
+      "y": 225.616,
+      "z": 0.394,
+      "yaw": 50.0,
+      "pitch": 1.909,
+      "roll": 0.0
+     },
+     {
+      "x": 11.013,
+      "y": 226.783,
+      "z": -1.923,
+      "yaw": 54.0,
+      "pitch": 1.676,
+      "roll": 0.0
+     },
+     {
+      "x": 7.784,
+      "y": 227.95,
+      "z": -4.239,
+      "yaw": 58.0,
+      "pitch": 1.432,
+      "roll": 0.0
+     }
+    ],
+    "fov": 58,
+    "easing": "linear",
+    "shake": 0.3
+   }
+  },
+  {
    "id": "animation_41",
    "type": "animation",
    "start": 284,
@@ -1137,7 +1207,7 @@
    }
   },
   {
-   "id": "camera_121",
+   "id": "camera_122",
    "type": "camera",
    "start": 304,
    "duration": 42,
@@ -1146,74 +1216,74 @@
     "points": [
      {
       "x": -0.91,
-      "y": 228.55,
+      "y": 228.75,
       "z": 10.833,
       "yaw": -170.0,
-      "pitch": 4.16,
+      "pitch": 5.194,
       "roll": 0.0
      },
      {
       "x": -2.168,
-      "y": 229.556,
+      "y": 229.756,
       "z": 8.034,
       "yaw": -180.0,
-      "pitch": 3.593,
+      "pitch": 4.653,
       "roll": 0.0
      },
      {
       "x": -3.513,
-      "y": 230.563,
+      "y": 230.763,
       "z": 4.909,
       "yaw": -190.0,
-      "pitch": 2.998,
+      "pitch": 4.086,
       "roll": 0.0
      },
      {
       "x": -1.858,
-      "y": 230.866,
+      "y": 231.066,
       "z": 4.269,
       "yaw": -200.0,
-      "pitch": 2.374,
+      "pitch": 3.489,
       "roll": 0.0
      },
      {
       "x": 2.113,
-      "y": 231.484,
+      "y": 231.684,
       "z": 5.773,
       "yaw": -210.0,
-      "pitch": 1.718,
+      "pitch": 2.862,
       "roll": 0.0
      },
      {
       "x": 5.857,
-      "y": 232.102,
+      "y": 232.302,
       "z": 7.059,
       "yaw": -220.0,
-      "pitch": 1.028,
+      "pitch": 2.203,
       "roll": 0.0
      },
      {
       "x": 9.343,
-      "y": 232.72,
+      "y": 232.92,
       "z": 8.173,
       "yaw": -230.0,
-      "pitch": 0.302,
+      "pitch": 1.507,
       "roll": 0.0
      },
      {
       "x": 12.011,
-      "y": 233.175,
+      "y": 233.375,
       "z": 8.625,
       "yaw": -240.0,
-      "pitch": -0.465,
+      "pitch": 0.774,
       "roll": 0.0
      },
      {
       "x": 9.946,
-      "y": 232.003,
+      "y": 232.203,
       "z": 7.078,
       "yaw": -250.0,
-      "pitch": -1.273,
+      "pitch": -0.0,
       "roll": 0.0
      }
     ],
@@ -1763,7 +1833,7 @@
    }
   },
   {
-   "id": "camera_122",
+   "id": "camera_123",
    "type": "camera",
    "start": 346,
    "duration": 42,
@@ -1771,59 +1841,67 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 17.321,
-      "y": 222.0,
-      "z": 10.0,
-      "yaw": 120.0,
-      "pitch": -20.556,
+      "x": -6.703,
+      "y": 231.803,
+      "z": -1.736,
+      "yaw": -55.0,
+      "pitch": -2.291,
       "roll": 0.0
      },
      {
-      "x": 14.305,
-      "y": 222.667,
-      "z": 13.496,
-      "yaw": 133.333,
-      "pitch": -19.16,
+      "x": -10.104,
+      "y": 230.231,
+      "z": -2.374,
+      "yaw": -49.286,
+      "pitch": -1.34,
       "roll": 0.0
      },
      {
-      "x": 10.624,
-      "y": 223.333,
-      "z": 16.153,
-      "yaw": 146.667,
-      "pitch": -17.691,
+      "x": -13.461,
+      "y": 228.658,
+      "z": -2.914,
+      "yaw": -43.571,
+      "pitch": -0.343,
       "roll": 0.0
      },
      {
-      "x": 6.498,
-      "y": 224.0,
-      "z": 17.854,
-      "yaw": 160.0,
-      "pitch": -16.144,
+      "x": -12.242,
+      "y": 228.68,
+      "z": -4.407,
+      "yaw": -37.857,
+      "pitch": 0.703,
       "roll": 0.0
      },
      {
-      "x": 2.167,
-      "y": 224.667,
-      "z": 18.54,
-      "yaw": 173.333,
-      "pitch": -14.517,
+      "x": -5.834,
+      "y": 230.036,
+      "z": -8.693,
+      "yaw": -32.143,
+      "pitch": 1.801,
       "roll": 0.0
      },
      {
-      "x": -2.128,
-      "y": 225.333,
-      "z": 18.209,
-      "yaw": 186.667,
-      "pitch": -12.804,
+      "x": 0.584,
+      "y": 231.391,
+      "z": -12.879,
+      "yaw": -26.429,
+      "pitch": 2.955,
       "roll": 0.0
      },
      {
-      "x": -6.156,
-      "y": 226.0,
-      "z": 16.914,
-      "yaw": 200.0,
-      "pitch": -11.004,
+      "x": 2.948,
+      "y": 231.879,
+      "z": -14.071,
+      "yaw": -20.714,
+      "pitch": 4.167,
+      "roll": 0.0
+     },
+     {
+      "x": 3.826,
+      "y": 232.05,
+      "z": -14.114,
+      "yaw": -15.0,
+      "pitch": 5.44,
       "roll": 0.0
      }
     ],
@@ -2253,7 +2331,7 @@
    }
   },
   {
-   "id": "action_123",
+   "id": "action_124",
    "type": "action",
    "start": 382,
    "duration": 12,
@@ -2279,7 +2357,7 @@
    }
   },
   {
-   "id": "action_124",
+   "id": "action_125",
    "type": "action",
    "start": 382,
    "duration": 12,
@@ -2305,7 +2383,7 @@
    }
   },
   {
-   "id": "camera_209",
+   "id": "camera_210",
    "type": "camera",
    "start": 388,
    "duration": 66,
@@ -2314,98 +2392,98 @@
     "points": [
      {
       "x": 7.914,
-      "y": 231.45,
+      "y": 231.65,
       "z": -2.578,
       "yaw": 100.628,
-      "pitch": 2.291,
+      "pitch": 4.574,
       "roll": 0.0
      },
      {
       "x": 4.92,
-      "y": 231.395,
+      "y": 231.595,
       "z": -1.259,
       "yaw": 86.992,
-      "pitch": 1.691,
+      "pitch": 4.01,
       "roll": 0.0
      },
      {
       "x": 4.651,
-      "y": 231.341,
+      "y": 231.541,
       "z": -2.39,
       "yaw": 73.356,
-      "pitch": 1.073,
+      "pitch": 3.429,
       "roll": 0.0
      },
      {
       "x": 4.129,
-      "y": 231.286,
+      "y": 231.486,
       "z": -3.411,
       "yaw": 59.719,
-      "pitch": 0.436,
+      "pitch": 2.83,
       "roll": 0.0
      },
      {
       "x": 3.392,
-      "y": 231.232,
+      "y": 231.432,
       "z": -4.266,
       "yaw": 46.083,
-      "pitch": -0.221,
+      "pitch": 2.211,
       "roll": 0.0
      },
      {
       "x": 2.487,
-      "y": 231.177,
+      "y": 231.377,
       "z": -4.913,
       "yaw": 32.447,
-      "pitch": -0.899,
+      "pitch": 1.572,
       "roll": 0.0
      },
      {
       "x": 1.471,
-      "y": 231.123,
+      "y": 231.323,
       "z": -5.32,
       "yaw": 18.81,
-      "pitch": -1.597,
+      "pitch": 0.913,
       "roll": 0.0
      },
      {
       "x": 0.405,
-      "y": 231.068,
+      "y": 231.268,
       "z": -5.473,
       "yaw": 5.174,
-      "pitch": -2.318,
+      "pitch": 0.232,
       "roll": 0.0
      },
      {
       "x": -0.65,
-      "y": 231.014,
+      "y": 231.214,
       "z": -5.37,
       "yaw": -8.463,
-      "pitch": -3.062,
+      "pitch": -0.472,
       "roll": 0.0
      },
      {
       "x": -1.635,
-      "y": 230.959,
+      "y": 231.159,
       "z": -5.026,
       "yaw": -22.099,
-      "pitch": -3.83,
+      "pitch": -1.198,
       "roll": 0.0
      },
      {
       "x": -2.495,
-      "y": 230.905,
+      "y": 231.105,
       "z": -4.468,
       "yaw": -35.735,
-      "pitch": -4.622,
+      "pitch": -1.95,
       "roll": 0.0
      },
      {
       "x": -3.188,
-      "y": 230.85,
+      "y": 231.05,
       "z": -3.735,
       "yaw": -49.372,
-      "pitch": -5.44,
+      "pitch": -2.726,
       "roll": 0.0
      }
     ],
@@ -2415,7 +2493,7 @@
    }
   },
   {
-   "id": "animation_125",
+   "id": "animation_126",
    "type": "animation",
    "start": 396,
    "duration": 11,
@@ -2426,7 +2504,7 @@
    }
   },
   {
-   "id": "animation_127",
+   "id": "animation_128",
    "type": "animation",
    "start": 396,
    "duration": 12,
@@ -2437,7 +2515,7 @@
    }
   },
   {
-   "id": "slash_126",
+   "id": "slash_127",
    "type": "slash",
    "start": 398,
    "duration": 5,
@@ -2457,7 +2535,7 @@
    }
   },
   {
-   "id": "glow_130",
+   "id": "glow_131",
    "type": "glow",
    "start": 399,
    "duration": 5,
@@ -2473,7 +2551,7 @@
    }
   },
   {
-   "id": "particles_128",
+   "id": "particles_129",
    "type": "particles",
    "start": 400,
    "duration": 2,
@@ -2491,7 +2569,7 @@
    }
   },
   {
-   "id": "particles_129",
+   "id": "particles_130",
    "type": "particles",
    "start": 400,
    "duration": 2,
@@ -2509,7 +2587,7 @@
    }
   },
   {
-   "id": "shake_131",
+   "id": "shake_132",
    "type": "shake",
    "start": 400,
    "duration": 4,
@@ -2518,7 +2596,7 @@
    }
   },
   {
-   "id": "animation_132",
+   "id": "animation_133",
    "type": "animation",
    "start": 401,
    "duration": 11,
@@ -2529,7 +2607,7 @@
    }
   },
   {
-   "id": "animation_134",
+   "id": "animation_135",
    "type": "animation",
    "start": 401,
    "duration": 12,
@@ -2540,7 +2618,7 @@
    }
   },
   {
-   "id": "slash_133",
+   "id": "slash_134",
    "type": "slash",
    "start": 402,
    "duration": 5,
@@ -2560,7 +2638,7 @@
    }
   },
   {
-   "id": "particles_135",
+   "id": "particles_136",
    "type": "particles",
    "start": 404,
    "duration": 3,
@@ -2578,7 +2656,7 @@
    }
   },
   {
-   "id": "particles_136",
+   "id": "particles_137",
    "type": "particles",
    "start": 404,
    "duration": 2,
@@ -2596,7 +2674,7 @@
    }
   },
   {
-   "id": "glow_137",
+   "id": "glow_138",
    "type": "glow",
    "start": 404,
    "duration": 4,
@@ -2612,7 +2690,7 @@
    }
   },
   {
-   "id": "shake_138",
+   "id": "shake_139",
    "type": "shake",
    "start": 404,
    "duration": 5,
@@ -2621,7 +2699,7 @@
    }
   },
   {
-   "id": "animation_139",
+   "id": "animation_140",
    "type": "animation",
    "start": 405,
    "duration": 11,
@@ -2632,7 +2710,7 @@
    }
   },
   {
-   "id": "animation_141",
+   "id": "animation_142",
    "type": "animation",
    "start": 405,
    "duration": 12,
@@ -2643,7 +2721,7 @@
    }
   },
   {
-   "id": "slash_140",
+   "id": "slash_141",
    "type": "slash",
    "start": 407,
    "duration": 5,
@@ -2663,7 +2741,7 @@
    }
   },
   {
-   "id": "glow_144",
+   "id": "glow_145",
    "type": "glow",
    "start": 408,
    "duration": 5,
@@ -2679,7 +2757,7 @@
    }
   },
   {
-   "id": "particles_142",
+   "id": "particles_143",
    "type": "particles",
    "start": 409,
    "duration": 2,
@@ -2697,7 +2775,7 @@
    }
   },
   {
-   "id": "particles_143",
+   "id": "particles_144",
    "type": "particles",
    "start": 409,
    "duration": 2,
@@ -2715,7 +2793,7 @@
    }
   },
   {
-   "id": "shake_145",
+   "id": "shake_146",
    "type": "shake",
    "start": 409,
    "duration": 4,
@@ -2724,7 +2802,7 @@
    }
   },
   {
-   "id": "animation_146",
+   "id": "animation_147",
    "type": "animation",
    "start": 410,
    "duration": 10,
@@ -2735,7 +2813,7 @@
    }
   },
   {
-   "id": "animation_148",
+   "id": "animation_149",
    "type": "animation",
    "start": 410,
    "duration": 12,
@@ -2746,7 +2824,7 @@
    }
   },
   {
-   "id": "slash_147",
+   "id": "slash_148",
    "type": "slash",
    "start": 411,
    "duration": 5,
@@ -2766,7 +2844,7 @@
    }
   },
   {
-   "id": "particles_149",
+   "id": "particles_150",
    "type": "particles",
    "start": 413,
    "duration": 3,
@@ -2784,7 +2862,7 @@
    }
   },
   {
-   "id": "particles_150",
+   "id": "particles_151",
    "type": "particles",
    "start": 413,
    "duration": 2,
@@ -2802,7 +2880,7 @@
    }
   },
   {
-   "id": "glow_151",
+   "id": "glow_152",
    "type": "glow",
    "start": 413,
    "duration": 4,
@@ -2818,7 +2896,7 @@
    }
   },
   {
-   "id": "shake_152",
+   "id": "shake_153",
    "type": "shake",
    "start": 413,
    "duration": 5,
@@ -2827,7 +2905,7 @@
    }
   },
   {
-   "id": "animation_153",
+   "id": "animation_154",
    "type": "animation",
    "start": 414,
    "duration": 11,
@@ -2838,7 +2916,7 @@
    }
   },
   {
-   "id": "animation_155",
+   "id": "animation_156",
    "type": "animation",
    "start": 414,
    "duration": 12,
@@ -2849,7 +2927,7 @@
    }
   },
   {
-   "id": "slash_154",
+   "id": "slash_155",
    "type": "slash",
    "start": 415,
    "duration": 6,
@@ -2869,7 +2947,7 @@
    }
   },
   {
-   "id": "glow_158",
+   "id": "glow_159",
    "type": "glow",
    "start": 417,
    "duration": 5,
@@ -2885,7 +2963,7 @@
    }
   },
   {
-   "id": "particles_156",
+   "id": "particles_157",
    "type": "particles",
    "start": 418,
    "duration": 2,
@@ -2903,7 +2981,7 @@
    }
   },
   {
-   "id": "particles_157",
+   "id": "particles_158",
    "type": "particles",
    "start": 418,
    "duration": 2,
@@ -2921,7 +2999,7 @@
    }
   },
   {
-   "id": "shake_159",
+   "id": "shake_160",
    "type": "shake",
    "start": 418,
    "duration": 4,
@@ -2930,7 +3008,7 @@
    }
   },
   {
-   "id": "animation_160",
+   "id": "animation_161",
    "type": "animation",
    "start": 418,
    "duration": 11,
@@ -2941,7 +3019,7 @@
    }
   },
   {
-   "id": "animation_162",
+   "id": "animation_163",
    "type": "animation",
    "start": 418,
    "duration": 12,
@@ -2952,7 +3030,7 @@
    }
   },
   {
-   "id": "slash_161",
+   "id": "slash_162",
    "type": "slash",
    "start": 420,
    "duration": 5,
@@ -2972,7 +3050,7 @@
    }
   },
   {
-   "id": "glow_165",
+   "id": "glow_166",
    "type": "glow",
    "start": 421,
    "duration": 5,
@@ -2988,7 +3066,7 @@
    }
   },
   {
-   "id": "particles_163",
+   "id": "particles_164",
    "type": "particles",
    "start": 422,
    "duration": 2,
@@ -3006,7 +3084,7 @@
    }
   },
   {
-   "id": "particles_164",
+   "id": "particles_165",
    "type": "particles",
    "start": 422,
    "duration": 2,
@@ -3024,7 +3102,7 @@
    }
   },
   {
-   "id": "shake_166",
+   "id": "shake_167",
    "type": "shake",
    "start": 422,
    "duration": 4,
@@ -3033,7 +3111,7 @@
    }
   },
   {
-   "id": "animation_167",
+   "id": "animation_168",
    "type": "animation",
    "start": 423,
    "duration": 11,
@@ -3044,7 +3122,7 @@
    }
   },
   {
-   "id": "animation_169",
+   "id": "animation_170",
    "type": "animation",
    "start": 423,
    "duration": 12,
@@ -3055,7 +3133,7 @@
    }
   },
   {
-   "id": "slash_168",
+   "id": "slash_169",
    "type": "slash",
    "start": 424,
    "duration": 5,
@@ -3075,7 +3153,7 @@
    }
   },
   {
-   "id": "particles_170",
+   "id": "particles_171",
    "type": "particles",
    "start": 426,
    "duration": 3,
@@ -3093,7 +3171,7 @@
    }
   },
   {
-   "id": "particles_171",
+   "id": "particles_172",
    "type": "particles",
    "start": 426,
    "duration": 2,
@@ -3111,7 +3189,7 @@
    }
   },
   {
-   "id": "glow_172",
+   "id": "glow_173",
    "type": "glow",
    "start": 426,
    "duration": 4,
@@ -3127,7 +3205,7 @@
    }
   },
   {
-   "id": "shake_173",
+   "id": "shake_174",
    "type": "shake",
    "start": 426,
    "duration": 5,
@@ -3136,7 +3214,7 @@
    }
   },
   {
-   "id": "animation_174",
+   "id": "animation_175",
    "type": "animation",
    "start": 427,
    "duration": 11,
@@ -3147,7 +3225,7 @@
    }
   },
   {
-   "id": "animation_176",
+   "id": "animation_177",
    "type": "animation",
    "start": 427,
    "duration": 12,
@@ -3158,7 +3236,7 @@
    }
   },
   {
-   "id": "slash_175",
+   "id": "slash_176",
    "type": "slash",
    "start": 429,
    "duration": 5,
@@ -3178,7 +3256,7 @@
    }
   },
   {
-   "id": "glow_179",
+   "id": "glow_180",
    "type": "glow",
    "start": 430,
    "duration": 5,
@@ -3194,7 +3272,7 @@
    }
   },
   {
-   "id": "particles_177",
+   "id": "particles_178",
    "type": "particles",
    "start": 431,
    "duration": 2,
@@ -3212,7 +3290,7 @@
    }
   },
   {
-   "id": "particles_178",
+   "id": "particles_179",
    "type": "particles",
    "start": 431,
    "duration": 2,
@@ -3230,7 +3308,7 @@
    }
   },
   {
-   "id": "shake_180",
+   "id": "shake_181",
    "type": "shake",
    "start": 431,
    "duration": 4,
@@ -3239,7 +3317,7 @@
    }
   },
   {
-   "id": "animation_181",
+   "id": "animation_182",
    "type": "animation",
    "start": 432,
    "duration": 10,
@@ -3250,7 +3328,7 @@
    }
   },
   {
-   "id": "animation_183",
+   "id": "animation_184",
    "type": "animation",
    "start": 432,
    "duration": 12,
@@ -3261,7 +3339,7 @@
    }
   },
   {
-   "id": "slash_182",
+   "id": "slash_183",
    "type": "slash",
    "start": 433,
    "duration": 5,
@@ -3281,7 +3359,7 @@
    }
   },
   {
-   "id": "particles_184",
+   "id": "particles_185",
    "type": "particles",
    "start": 435,
    "duration": 3,
@@ -3299,7 +3377,7 @@
    }
   },
   {
-   "id": "particles_185",
+   "id": "particles_186",
    "type": "particles",
    "start": 435,
    "duration": 2,
@@ -3317,7 +3395,7 @@
    }
   },
   {
-   "id": "glow_186",
+   "id": "glow_187",
    "type": "glow",
    "start": 435,
    "duration": 4,
@@ -3333,7 +3411,7 @@
    }
   },
   {
-   "id": "shake_187",
+   "id": "shake_188",
    "type": "shake",
    "start": 435,
    "duration": 5,
@@ -3342,7 +3420,7 @@
    }
   },
   {
-   "id": "animation_188",
+   "id": "animation_189",
    "type": "animation",
    "start": 436,
    "duration": 11,
@@ -3353,7 +3431,7 @@
    }
   },
   {
-   "id": "animation_190",
+   "id": "animation_191",
    "type": "animation",
    "start": 436,
    "duration": 12,
@@ -3364,7 +3442,7 @@
    }
   },
   {
-   "id": "slash_189",
+   "id": "slash_190",
    "type": "slash",
    "start": 437,
    "duration": 6,
@@ -3384,7 +3462,7 @@
    }
   },
   {
-   "id": "glow_193",
+   "id": "glow_194",
    "type": "glow",
    "start": 439,
    "duration": 5,
@@ -3400,7 +3478,7 @@
    }
   },
   {
-   "id": "particles_191",
+   "id": "particles_192",
    "type": "particles",
    "start": 440,
    "duration": 2,
@@ -3418,7 +3496,7 @@
    }
   },
   {
-   "id": "particles_192",
+   "id": "particles_193",
    "type": "particles",
    "start": 440,
    "duration": 2,
@@ -3436,7 +3514,7 @@
    }
   },
   {
-   "id": "shake_194",
+   "id": "shake_195",
    "type": "shake",
    "start": 440,
    "duration": 4,
@@ -3445,7 +3523,7 @@
    }
   },
   {
-   "id": "animation_195",
+   "id": "animation_196",
    "type": "animation",
    "start": 440,
    "duration": 11,
@@ -3456,7 +3534,7 @@
    }
   },
   {
-   "id": "animation_197",
+   "id": "animation_198",
    "type": "animation",
    "start": 440,
    "duration": 12,
@@ -3467,7 +3545,7 @@
    }
   },
   {
-   "id": "slash_196",
+   "id": "slash_197",
    "type": "slash",
    "start": 442,
    "duration": 5,
@@ -3487,7 +3565,7 @@
    }
   },
   {
-   "id": "glow_200",
+   "id": "glow_201",
    "type": "glow",
    "start": 443,
    "duration": 5,
@@ -3503,7 +3581,7 @@
    }
   },
   {
-   "id": "particles_198",
+   "id": "particles_199",
    "type": "particles",
    "start": 444,
    "duration": 2,
@@ -3521,7 +3599,7 @@
    }
   },
   {
-   "id": "particles_199",
+   "id": "particles_200",
    "type": "particles",
    "start": 444,
    "duration": 2,
@@ -3539,7 +3617,7 @@
    }
   },
   {
-   "id": "shake_201",
+   "id": "shake_202",
    "type": "shake",
    "start": 444,
    "duration": 4,
@@ -3548,7 +3626,7 @@
    }
   },
   {
-   "id": "animation_202",
+   "id": "animation_203",
    "type": "animation",
    "start": 445,
    "duration": 11,
@@ -3559,7 +3637,7 @@
    }
   },
   {
-   "id": "animation_204",
+   "id": "animation_205",
    "type": "animation",
    "start": 445,
    "duration": 12,
@@ -3570,7 +3648,7 @@
    }
   },
   {
-   "id": "slash_203",
+   "id": "slash_204",
    "type": "slash",
    "start": 446,
    "duration": 5,
@@ -3590,7 +3668,7 @@
    }
   },
   {
-   "id": "particles_205",
+   "id": "particles_206",
    "type": "particles",
    "start": 448,
    "duration": 3,
@@ -3608,7 +3686,7 @@
    }
   },
   {
-   "id": "particles_206",
+   "id": "particles_207",
    "type": "particles",
    "start": 448,
    "duration": 2,
@@ -3626,7 +3704,7 @@
    }
   },
   {
-   "id": "glow_207",
+   "id": "glow_208",
    "type": "glow",
    "start": 448,
    "duration": 4,
@@ -3642,7 +3720,7 @@
    }
   },
   {
-   "id": "shake_208",
+   "id": "shake_209",
    "type": "shake",
    "start": 448,
    "duration": 5,
@@ -3651,7 +3729,7 @@
    }
   },
   {
-   "id": "animation_210",
+   "id": "animation_211",
    "type": "animation",
    "start": 454,
    "duration": 13,
@@ -3662,7 +3740,7 @@
    }
   },
   {
-   "id": "camera_229",
+   "id": "camera_231",
    "type": "camera",
    "start": 454,
    "duration": 26,
@@ -3670,19 +3748,19 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -9.4,
-      "y": 230.5,
-      "z": -9,
-      "yaw": -46.397,
-      "pitch": -0.494,
+      "x": -7.084,
+      "y": 233,
+      "z": -9.606,
+      "yaw": -32.975,
+      "pitch": 11.031,
       "roll": 0.0
      },
      {
-      "x": -13,
-      "y": 216,
-      "z": -13,
-      "yaw": -36.027,
-      "pitch": 27.233,
+      "x": -13.266,
+      "y": 217,
+      "z": -14.267,
+      "yaw": -32.668,
+      "pitch": 28.766,
       "roll": 0.0
      }
     ],
@@ -3692,7 +3770,7 @@
    }
   },
   {
-   "id": "slash_211",
+   "id": "slash_212",
    "type": "slash",
    "start": 458,
    "duration": 5,
@@ -3712,7 +3790,7 @@
    }
   },
   {
-   "id": "glow_216",
+   "id": "glow_217",
    "type": "glow",
    "start": 459,
    "duration": 5,
@@ -3728,7 +3806,7 @@
    }
   },
   {
-   "id": "animation_212",
+   "id": "animation_213",
    "type": "animation",
    "start": 460,
    "duration": 12,
@@ -3739,7 +3817,7 @@
    }
   },
   {
-   "id": "particles_213",
+   "id": "particles_214",
    "type": "particles",
    "start": 460,
    "duration": 2,
@@ -3757,7 +3835,7 @@
    }
   },
   {
-   "id": "particles_214",
+   "id": "particles_215",
    "type": "particles",
    "start": 460,
    "duration": 2,
@@ -3775,7 +3853,7 @@
    }
   },
   {
-   "id": "particles_215",
+   "id": "particles_216",
    "type": "particles",
    "start": 460,
    "duration": 2,
@@ -3793,7 +3871,7 @@
    }
   },
   {
-   "id": "flash_217",
+   "id": "flash_218",
    "type": "flash",
    "start": 460,
    "duration": 3,
@@ -3803,7 +3881,7 @@
    }
   },
   {
-   "id": "shake_218",
+   "id": "shake_219",
    "type": "shake",
    "start": 460,
    "duration": 7,
@@ -3812,7 +3890,7 @@
    }
   },
   {
-   "id": "action_219",
+   "id": "action_220",
    "type": "action",
    "start": 460,
    "duration": 9,
@@ -3838,7 +3916,7 @@
    }
   },
   {
-   "id": "action_220",
+   "id": "action_221",
    "type": "action",
    "start": 461,
    "duration": 21,
@@ -3864,7 +3942,7 @@
    }
   },
   {
-   "id": "animation_221",
+   "id": "animation_222",
    "type": "animation",
    "start": 461,
    "duration": 21,
@@ -3875,7 +3953,7 @@
    }
   },
   {
-   "id": "camera_230",
+   "id": "camera_232",
    "type": "camera",
    "start": 480,
    "duration": 36,
@@ -3883,18 +3961,18 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -14,
+      "x": -11.373,
       "y": 202.6,
-      "z": -12,
-      "yaw": -34.992,
+      "z": -13.396,
+      "yaw": -20.992,
       "pitch": 6.543,
       "roll": 0.0
      },
      {
-      "x": -17,
+      "x": -13.558,
       "y": 204.6,
-      "z": -15,
-      "yaw": -37.569,
+      "z": -17.033,
+      "yaw": -23.569,
       "pitch": 11.04,
       "roll": 0.0
      }
@@ -3905,7 +3983,7 @@
    }
   },
   {
-   "id": "shake_222",
+   "id": "shake_223",
    "type": "shake",
    "start": 482,
    "duration": 26,
@@ -3914,7 +3992,7 @@
    }
   },
   {
-   "id": "wave_223",
+   "id": "wave_224",
    "type": "wave",
    "start": 482,
    "duration": 29,
@@ -3930,7 +4008,7 @@
    }
   },
   {
-   "id": "particles_224",
+   "id": "particles_225",
    "type": "particles",
    "start": 482,
    "duration": 1,
@@ -3943,11 +4021,11 @@
      -2
     ],
     "size": 1.68,
-    "count": 1.92
+    "count": 0.8
    }
   },
   {
-   "id": "particles_225",
+   "id": "particles_226",
    "type": "particles",
    "start": 482,
    "duration": 2,
@@ -3960,11 +4038,29 @@
      -2
     ],
     "size": 4.2,
-    "count": 16.0
+    "count": 3.5200000000000005
    }
   },
   {
-   "id": "smoke_226",
+   "id": "particles_227",
+   "type": "particles",
+   "start": 482,
+   "duration": 3,
+   "params": {
+    "particle": "minecraft:witch",
+    "shape": "sphere",
+    "at": [
+     -7,
+     200.6,
+     -2
+    ],
+    "size": 2.8000000000000003,
+    "count": 25.6,
+    "speed": 0.35
+   }
+  },
+  {
+   "id": "smoke_228",
    "type": "smoke",
    "start": 482,
    "duration": 51,
@@ -3974,13 +4070,13 @@
      200,
      -2
     ],
-    "count": 8.0,
-    "size": 4.8999999999999995,
-    "rise": 0.06
+    "count": 2.08,
+    "size": 6.3,
+    "rise": 0.07
    }
   },
   {
-   "id": "particles_227",
+   "id": "particles_229",
    "type": "particles",
    "start": 482,
    "duration": 4,
@@ -3997,7 +4093,7 @@
    }
   },
   {
-   "id": "animation_228",
+   "id": "animation_230",
    "type": "animation",
    "start": 482,
    "duration": 70,
@@ -4008,7 +4104,7 @@
    }
   },
   {
-   "id": "action_231",
+   "id": "action_233",
    "type": "action",
    "start": 508,
    "duration": 36,
@@ -4034,7 +4130,7 @@
    }
   },
   {
-   "id": "animation_232",
+   "id": "animation_234",
    "type": "animation",
    "start": 508,
    "duration": 32,
@@ -4045,7 +4141,7 @@
    }
   },
   {
-   "id": "camera_235",
+   "id": "camera_237",
    "type": "camera",
    "start": 516,
    "duration": 48,
@@ -4074,7 +4170,7 @@
    }
   },
   {
-   "id": "animation_233",
+   "id": "animation_235",
    "type": "animation",
    "start": 544,
    "duration": 136,
@@ -4085,7 +4181,7 @@
    }
   },
   {
-   "id": "animation_234",
+   "id": "animation_236",
    "type": "animation",
    "start": 552,
    "duration": 128,
@@ -4096,7 +4192,7 @@
    }
   },
   {
-   "id": "camera_236",
+   "id": "camera_238",
    "type": "camera",
    "start": 564,
    "duration": 36,
@@ -4104,26 +4200,26 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -4.404,
+      "x": -4.42,
       "y": 201.48,
-      "z": -2.139,
-      "yaw": 86.931,
+      "z": -2.32,
+      "yaw": 82.931,
       "pitch": -1.542,
       "roll": 0.0
      },
      {
-      "x": -4.653,
+      "x": -4.668,
       "y": 201.48,
-      "z": -2.126,
-      "yaw": 86.931,
+      "z": -2.289,
+      "yaw": 82.931,
       "pitch": -1.706,
       "roll": 0.0
      },
      {
-      "x": -4.903,
+      "x": -4.916,
       "y": 201.48,
-      "z": -2.112,
-      "yaw": 86.931,
+      "z": -2.258,
+      "yaw": 82.931,
       "pitch": -1.909,
       "roll": 0.0
      }
@@ -4133,7 +4229,7 @@
    }
   },
   {
-   "id": "camera_237",
+   "id": "camera_239",
    "type": "camera",
    "start": 600,
    "duration": 36,
@@ -4141,26 +4237,26 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 5.818,
+      "x": 5.42,
       "y": 201.58,
-      "z": 0.587,
-      "yaw": -57.069,
+      "z": 2.32,
+      "yaw": -97.069,
       "pitch": 0.661,
       "roll": 0.0
      },
      {
-      "x": 6.028,
+      "x": 5.668,
       "y": 201.58,
-      "z": 0.722,
-      "yaw": -57.069,
+      "z": 2.289,
+      "yaw": -97.069,
       "pitch": 0.731,
       "roll": 0.0
      },
      {
-      "x": 6.237,
+      "x": 5.916,
       "y": 201.58,
-      "z": 0.858,
-      "yaw": -57.069,
+      "z": 2.258,
+      "yaw": -97.069,
       "pitch": 0.818,
       "roll": 0.0
      }
@@ -4170,7 +4266,7 @@
    }
   },
   {
-   "id": "camera_238",
+   "id": "camera_240",
    "type": "camera",
    "start": 636,
    "duration": 44,
@@ -4178,19 +4274,19 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 0,
-      "y": 202,
-      "z": -22,
-      "yaw": 0.0,
-      "pitch": -1.042,
+      "x": -5.322,
+      "y": 202.8,
+      "z": -21.347,
+      "yaw": -14.0,
+      "pitch": 1.042,
       "roll": 0.0
      },
      {
-      "x": 0,
-      "y": 201.4,
-      "z": -17,
-      "yaw": 0.0,
-      "pitch": -4.038,
+      "x": -4.113,
+      "y": 202.2,
+      "z": -16.495,
+      "yaw": -14.0,
+      "pitch": -1.348,
       "roll": 0.0
      }
     ],

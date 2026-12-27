@@ -22,7 +22,7 @@ jobs:
         env: { LIBGL_ALWAYS_SOFTWARE: "1", ALSOFT_DRIVERS: "null", MOVIE: "${{ matrix.scene }} 10 640 360 draft 1" }
         run: |
           mkdir -p run-client
-          printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\ngamma:1.0\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
+          printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:10\nsimulationDistance:10\ngraphicsMode:1\nao:true\ngamma:1.0\nrenderClouds:"false"\nguiScale:0\nlang:ru_ru\nenableVsync:false\nmaxFps:120\nentityDistanceScaling:2.0\n' > run-client/options.txt
           timeout 330m xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runSmokeClient --stacktrace
       - name: report
         if: always()
