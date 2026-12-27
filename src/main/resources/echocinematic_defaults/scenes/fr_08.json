@@ -40,8 +40,8 @@
    "mainHand": "echocinematic:energy_blade"
   },
   {
-   "id": "flyT",
-   "name": "flyT",
+   "id": "flyt",
+   "name": "flyt",
    "skin": "echocinematic:textures/npc/tz_none.png",
    "slim": false,
    "pos": [
@@ -55,8 +55,8 @@
    "hidden": true
   },
   {
-   "id": "flyZ",
-   "name": "flyZ",
+   "id": "flyz",
+   "name": "flyz",
    "skin": "echocinematic:textures/npc/tz_none.png",
    "slim": false,
    "pos": [
@@ -7356,7 +7356,7 @@
    "start": 766,
    "duration": 1,
    "params": {
-    "actor": "flyT",
+    "actor": "flyt",
     "action": "appear"
    }
   },
@@ -7377,7 +7377,7 @@
    "start": 766,
    "duration": 24,
    "params": {
-    "actor": "flyT",
+    "actor": "flyt",
     "action": "walk",
     "points": [
      [
@@ -7416,7 +7416,7 @@
    "start": 766,
    "duration": 34,
    "params": {
-    "actor": "flyT",
+    "actor": "flyt",
     "animation": "spin",
     "animSpeed": 1.8
    }
@@ -7427,7 +7427,7 @@
    "start": 766,
    "duration": 1,
    "params": {
-    "actor": "flyZ",
+    "actor": "flyz",
     "action": "appear"
    }
   },
@@ -7448,7 +7448,7 @@
    "start": 766,
    "duration": 24,
    "params": {
-    "actor": "flyZ",
+    "actor": "flyz",
     "action": "walk",
     "points": [
      [
@@ -7487,7 +7487,7 @@
    "start": 766,
    "duration": 34,
    "params": {
-    "actor": "flyZ",
+    "actor": "flyz",
     "animation": "spin",
     "animSpeed": 1.8
    }

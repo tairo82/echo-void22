@@ -40,8 +40,8 @@
    "mainHand": "echocinematic:energy_blade"
   },
   {
-   "id": "D",
-   "name": "D",
+   "id": "devourer",
+   "name": "devourer",
    "skin": "echocinematic:textures/npc/fr_devourer.png",
    "slim": false,
    "pos": [
@@ -1185,7 +1185,7 @@
    "start": 0,
    "duration": 760,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "animation": "dv_idle",
     "animSpeed": 1
    }
@@ -1216,7 +1216,7 @@
    "params": {
     "particle": "minecraft:flame",
     "shape": "sphere",
-    "actor": "D",
+    "actor": "devourer",
     "at": [
      0,
      6.6499999999999995,

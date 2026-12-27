@@ -39,8 +39,8 @@
    "emotion": "neutral"
   },
   {
-   "id": "D",
-   "name": "D",
+   "id": "devourer",
+   "name": "devourer",
    "skin": "echocinematic:textures/npc/fr_devourer.png",
    "slim": false,
    "pos": [
@@ -274,7 +274,7 @@
    "params": {
     "particle": "minecraft:flame",
     "shape": "sphere",
-    "actor": "D",
+    "actor": "devourer",
     "at": [
      0,
      6.6499999999999995,
@@ -291,7 +291,7 @@
    "start": 0,
    "duration": 314,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "animation": "dv_slam",
     "animSpeed": 0.2
    }
@@ -429,7 +429,7 @@
    "start": 314,
    "duration": 130,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "animation": "dv_hold",
     "animSpeed": 1
    }
@@ -1352,7 +1352,7 @@
    "start": 444,
    "duration": 40,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "animation": "dv_slam",
     "animSpeed": 1.35
    }
@@ -1528,7 +1528,7 @@
    "start": 492,
    "duration": 56,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "animation": "dv_roar",
     "animSpeed": 1
    }
@@ -1644,7 +1644,7 @@
    "start": 560,
    "duration": 72,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "action": "walk",
     "points": [
      [
@@ -1807,7 +1807,7 @@
    "start": 632,
    "duration": 56,
    "params": {
-    "actor": "D",
+    "actor": "devourer",
     "animation": "dv_slam",
     "animSpeed": 1.1
    }
