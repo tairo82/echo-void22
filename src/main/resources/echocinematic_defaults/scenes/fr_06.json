@@ -660,11 +660,11 @@
     "actor": "tairo_void",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 1.2,
-    "count": 4,
+    "size": 1.25,
+    "count": 1.6,
     "speed": 0.05
    }
   },
@@ -679,12 +679,12 @@
     "actor": "tairo_void",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
     "size": 1.4,
-    "count": 3,
-    "speed": 0.2
+    "count": 1.4,
+    "speed": 0.15
    }
   },
   {
@@ -3030,13 +3030,13 @@
     "actor": "zerion_over",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
-    "size": 1.08,
-    "count": 1.3,
-    "speed": 0.02,
-    "rise": 0.09
+    "size": 1.2,
+    "count": 0.4,
+    "speed": 0.01,
+    "rise": 0.05
    }
   },
   {
@@ -3050,12 +3050,12 @@
     "actor": "zerion_over",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 1.32,
-    "count": 2,
-    "speed": 0.12
+    "size": 1.44,
+    "count": 1.1,
+    "speed": 0.1
    }
   },
   {

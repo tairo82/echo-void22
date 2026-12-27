@@ -66,7 +66,7 @@
    "duration": 560,
    "params": {
     "shape": "model",
-    "model": "echocinematic:fr_homeT",
+    "model": "echocinematic:fr_home_t",
     "at": [
      0,
      200,
@@ -364,8 +364,8 @@
      200.35,
      -2.7
     ],
-    "size": 0.16,
-    "sizeTo": 0.16,
+    "size": 0.08,
+    "sizeTo": 0.08,
     "fill": 0.9,
     "color": "#30C0FF",
     "core": "#FFFFFF"
@@ -472,7 +472,7 @@
     ],
     "size": 1.6,
     "color": "#30C0FF",
-    "intensity": 0.9
+    "intensity": 0.35
    }
   },
   {

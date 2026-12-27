@@ -182,8 +182,8 @@
      201,
      0
     ],
-    "size": 1.2,
-    "count": 26
+    "size": 26,
+    "count": 1.2
    }
   },
   {
@@ -219,11 +219,11 @@
     "actor": "tairo_void",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 0.96,
-    "count": 4,
+    "size": 1.0,
+    "count": 1.6,
     "speed": 0.05
    }
   },
@@ -238,12 +238,12 @@
     "actor": "tairo_void",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
     "size": 1.1199999999999999,
-    "count": 3,
-    "speed": 0.2
+    "count": 1.4,
+    "speed": 0.15
    }
   },
   {
@@ -257,13 +257,13 @@
     "actor": "zerion_over",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
-    "size": 0.9,
-    "count": 1.3,
-    "speed": 0.02,
-    "rise": 0.09
+    "size": 1.0,
+    "count": 0.4,
+    "speed": 0.01,
+    "rise": 0.05
    }
   },
   {
@@ -277,12 +277,12 @@
     "actor": "zerion_over",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 1.1,
-    "count": 2,
-    "speed": 0.12
+    "size": 1.2,
+    "count": 1.1,
+    "speed": 0.1
    }
   },
   {
@@ -1098,31 +1098,23 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -4.131,
-      "y": 201.58,
-      "z": -8.587,
-      "yaw": -161.519,
-      "pitch": 1.762,
+      "x": -6.6,
+      "y": 201.3,
+      "z": -14.6,
+      "yaw": -38.047,
+      "pitch": -2.94,
       "roll": 0.0
      },
      {
-      "x": -4.086,
-      "y": 201.58,
-      "z": -9.272,
-      "yaw": -161.513,
-      "pitch": 1.992,
-      "roll": 0.0
-     },
-     {
-      "x": -4.034,
-      "y": 201.58,
-      "z": -9.903,
-      "yaw": -161.507,
-      "pitch": 2.291,
+      "x": -6.2,
+      "y": 201.2,
+      "z": -14.2,
+      "yaw": -36.431,
+      "pitch": -4.382,
       "roll": 0.0
      }
     ],
-    "fov": 40,
+    "fov": 48,
     "easing": "linear",
     "shake": 0.6
    }
@@ -1597,20 +1589,20 @@
       "x": -3.4,
       "y": 200.7,
       "z": -21.4,
-      "yaw": 43.264,
-      "pitch": -0.0,
+      "yaw": 46.975,
+      "pitch": 1.396,
       "roll": 0.0
      },
      {
-      "x": -3.9,
+      "x": -2.9,
       "y": 200.7,
-      "z": -21.0,
-      "yaw": 44.029,
-      "pitch": -1.373,
+      "z": -20.4,
+      "yaw": 64.058,
+      "pitch": -0.0,
       "roll": 0.0
      }
     ],
-    "fov": 52,
+    "fov": 54,
     "easing": "linear"
    }
   },
@@ -1662,7 +1654,7 @@
    "id": "animation_77",
    "type": "animation",
    "start": 532,
-   "duration": 80,
+   "duration": 112,
    "params": {
     "actor": "tairo_void",
     "animation": "kneelp",
@@ -1678,23 +1670,23 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -5.0,
-      "y": 201.6,
-      "z": -16.2,
-      "yaw": 155.225,
-      "pitch": 22.737,
+      "x": -3.6,
+      "y": 201.7,
+      "z": -18.6,
+      "yaw": 109.654,
+      "pitch": 23.617,
       "roll": 0.0
      },
      {
-      "x": -5.4,
-      "y": 201.4,
-      "z": -16.6,
-      "yaw": 160.821,
-      "pitch": 22.326,
+      "x": -3.9,
+      "y": 201.5,
+      "z": -18.9,
+      "yaw": 107.745,
+      "pitch": 22.737,
       "roll": 0.0
      }
     ],
-    "fov": 46,
+    "fov": 50,
     "easing": "linear"
    }
   },
@@ -1747,17 +1739,6 @@
    }
   },
   {
-   "id": "animation_78",
-   "type": "animation",
-   "start": 608,
-   "duration": 92,
-   "params": {
-    "actor": "tairo_void",
-    "animation": "givedown",
-    "animSpeed": 1
-   }
-  },
-  {
    "id": "animation_73",
    "type": "animation",
    "start": 620,
@@ -1765,6 +1746,17 @@
    "params": {
     "actor": "devourer",
     "animation": "dv_idle",
+    "animSpeed": 1
+   }
+  },
+  {
+   "id": "animation_78",
+   "type": "animation",
+   "start": 642,
+   "duration": 58,
+   "params": {
+    "actor": "tairo_void",
+    "animation": "givedown",
     "animSpeed": 1
    }
   },
@@ -2134,13 +2126,13 @@
     "actor": "zerion_over",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
-    "size": 0.9,
-    "count": 1.3,
-    "speed": 0.02,
-    "rise": 0.09
+    "size": 1.0,
+    "count": 0.4,
+    "speed": 0.01,
+    "rise": 0.05
    }
   },
   {
@@ -2154,12 +2146,12 @@
     "actor": "zerion_over",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 1.1,
-    "count": 2,
-    "speed": 0.12
+    "size": 1.2,
+    "count": 1.1,
+    "speed": 0.1
    }
   },
   {
@@ -3763,8 +3755,8 @@
       ],
       "pos": [
        0,
-       -10,
-       8
+       2.4,
+       0
       ]
      },
      {
@@ -3776,8 +3768,8 @@
       ],
       "pos": [
        0,
-       -9.8,
-       8
+       2.6,
+       0
       ]
      },
      {
@@ -3789,8 +3781,8 @@
       ],
       "pos": [
        0,
-       -10,
-       8
+       2.4,
+       0
       ]
      }
     ],
@@ -4056,21 +4048,21 @@
       ],
       "pos": [
        0,
-       -10,
-       8
+       2.4,
+       0
       ]
      },
      {
       "t": 12,
       "rot": [
-       -20,
+       -24,
        0,
        0
       ],
       "pos": [
        0,
-       -7,
-       3
+       -6,
+       0
       ]
      },
      {

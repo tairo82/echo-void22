@@ -21,8 +21,7 @@
    ],
    "yaw": -90.0,
    "scale": 1,
-   "emotion": "neutral",
-   "mainHand": "echocinematic:void_blade"
+   "emotion": "neutral"
   },
   {
    "id": "zerion",
@@ -36,8 +35,7 @@
    ],
    "yaw": 129.0938588862295,
    "scale": 1,
-   "emotion": "neutral",
-   "mainHand": "echocinematic:energy_blade"
+   "emotion": "neutral"
   },
   {
    "id": "pl0",
@@ -149,7 +147,7 @@
    "start": 0,
    "duration": 720,
    "params": {
-    "brightness": 1.2,
+    "brightness": 1.75,
     "tint": "#FFEFE4",
     "fadeIn": 0,
     "fadeOut": 0
@@ -212,7 +210,7 @@
    }
   },
   {
-   "id": "action_20",
+   "id": "action_21",
    "type": "action",
    "start": 0,
    "duration": 420,
@@ -223,7 +221,7 @@
    }
   },
   {
-   "id": "action_21",
+   "id": "action_22",
    "type": "action",
    "start": 0,
    "duration": 420,
@@ -234,7 +232,7 @@
    }
   },
   {
-   "id": "animation_37",
+   "id": "animation_38",
    "type": "animation",
    "start": 0,
    "duration": 720,
@@ -245,7 +243,7 @@
    }
   },
   {
-   "id": "animation_39",
+   "id": "animation_40",
    "type": "animation",
    "start": 0,
    "duration": 720,
@@ -314,7 +312,7 @@
    }
   },
   {
-   "id": "animation_12",
+   "id": "animation_14",
    "type": "animation",
    "start": 280,
    "duration": 28,
@@ -325,7 +323,7 @@
    }
   },
   {
-   "id": "animation_13",
+   "id": "animation_15",
    "type": "animation",
    "start": 296,
    "duration": 12,
@@ -365,7 +363,7 @@
    }
   },
   {
-   "id": "animation_14",
+   "id": "animation_16",
    "type": "animation",
    "start": 308,
    "duration": 80,
@@ -376,7 +374,7 @@
    }
   },
   {
-   "id": "animation_15",
+   "id": "animation_17",
    "type": "animation",
    "start": 308,
    "duration": 80,
@@ -387,7 +385,7 @@
    }
   },
   {
-   "id": "glow_16",
+   "id": "glow_18",
    "type": "glow",
    "start": 308,
    "duration": 92,
@@ -400,23 +398,6 @@
     "size": 1.4,
     "color": "#FFE8C0",
     "intensity": 0.7
-   }
-  },
-  {
-   "id": "particles_17",
-   "type": "particles",
-   "start": 308,
-   "duration": 20,
-   "params": {
-    "particle": "minecraft:happy_villager",
-    "shape": "sphere",
-    "at": [
-     3.8,
-     201.6,
-     0.65
-    ],
-    "size": 0.8,
-    "count": 3
    }
   },
   {
@@ -449,7 +430,7 @@
    }
   },
   {
-   "id": "animation_18",
+   "id": "animation_19",
    "type": "animation",
    "start": 388,
    "duration": 32,
@@ -460,7 +441,7 @@
    }
   },
   {
-   "id": "animation_19",
+   "id": "animation_20",
    "type": "animation",
    "start": 388,
    "duration": 32,
@@ -471,7 +452,7 @@
    }
   },
   {
-   "id": "action_22",
+   "id": "action_23",
    "type": "action",
    "start": 420,
    "duration": 52,
@@ -492,7 +473,7 @@
    }
   },
   {
-   "id": "animation_23",
+   "id": "animation_24",
    "type": "animation",
    "start": 420,
    "duration": 52,
@@ -503,7 +484,7 @@
    }
   },
   {
-   "id": "action_29",
+   "id": "action_30",
    "type": "action",
    "start": 420,
    "duration": 52,
@@ -524,7 +505,7 @@
    }
   },
   {
-   "id": "animation_30",
+   "id": "animation_31",
    "type": "animation",
    "start": 420,
    "duration": 52,
@@ -564,7 +545,7 @@
    }
   },
   {
-   "id": "action_24",
+   "id": "action_25",
    "type": "action",
    "start": 472,
    "duration": 6,
@@ -576,7 +557,7 @@
    }
   },
   {
-   "id": "action_31",
+   "id": "action_32",
    "type": "action",
    "start": 472,
    "duration": 6,
@@ -588,7 +569,7 @@
    }
   },
   {
-   "id": "animation_25",
+   "id": "animation_26",
    "type": "animation",
    "start": 476,
    "duration": 16,
@@ -599,7 +580,7 @@
    }
   },
   {
-   "id": "animation_32",
+   "id": "animation_33",
    "type": "animation",
    "start": 476,
    "duration": 16,
@@ -607,6 +588,28 @@
     "actor": "zerion",
     "animation": "calm",
     "animSpeed": 1
+   }
+  },
+  {
+   "id": "action_12",
+   "type": "action",
+   "start": 481,
+   "duration": 1,
+   "params": {
+    "actor": "tairo",
+    "action": "equip",
+    "item": "echocinematic:void_blade"
+   }
+  },
+  {
+   "id": "action_13",
+   "type": "action",
+   "start": 481,
+   "duration": 1,
+   "params": {
+    "actor": "zerion",
+    "action": "equip",
+    "item": "echocinematic:energy_blade"
    }
   },
   {
@@ -639,7 +642,7 @@
    }
   },
   {
-   "id": "animation_26",
+   "id": "animation_27",
    "type": "animation",
    "start": 496,
    "duration": 30,
@@ -650,7 +653,7 @@
    }
   },
   {
-   "id": "animation_33",
+   "id": "animation_34",
    "type": "animation",
    "start": 496,
    "duration": 30,
@@ -661,7 +664,7 @@
    }
   },
   {
-   "id": "action_27",
+   "id": "action_28",
    "type": "action",
    "start": 512,
    "duration": 1,
@@ -672,7 +675,7 @@
    }
   },
   {
-   "id": "action_34",
+   "id": "action_35",
    "type": "action",
    "start": 512,
    "duration": 1,
@@ -683,30 +686,12 @@
    }
   },
   {
-   "id": "shake_36",
+   "id": "shake_37",
    "type": "shake",
    "start": 512,
    "duration": 6,
    "params": {
     "intensity": 0.3
-   }
-  },
-  {
-   "id": "particles_41",
-   "type": "particles",
-   "start": 512,
-   "duration": 12,
-   "params": {
-    "particle": "minecraft:end_rod",
-    "shape": "sphere",
-    "at": [
-     9.9,
-     200.6,
-     0.1
-    ],
-    "size": 0.5,
-    "count": 8,
-    "speed": 0.1
    }
   },
   {
@@ -726,7 +711,7 @@
    }
   },
   {
-   "id": "action_38",
+   "id": "action_39",
    "type": "action",
    "start": 513,
    "duration": 1,
@@ -736,7 +721,7 @@
    }
   },
   {
-   "id": "action_40",
+   "id": "action_41",
    "type": "action",
    "start": 513,
    "duration": 1,
@@ -746,7 +731,7 @@
    }
   },
   {
-   "id": "animation_28",
+   "id": "animation_29",
    "type": "animation",
    "start": 526,
    "duration": 194,
@@ -757,7 +742,7 @@
    }
   },
   {
-   "id": "animation_35",
+   "id": "animation_36",
    "type": "animation",
    "start": 526,
    "duration": 194,
@@ -776,18 +761,18 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": 7.149,
+      "x": 7.0,
       "y": 200.5,
-      "z": -1.11,
-      "yaw": -76.0,
+      "z": 0.1,
+      "yaw": -90.0,
       "pitch": -6.843,
       "roll": 0.0
      },
      {
-      "x": 6.566,
+      "x": 6.4,
       "y": 200.6,
-      "z": -1.255,
-      "yaw": -76.0,
+      "z": 0.1,
+      "yaw": -90.0,
       "pitch": -6.116,
       "roll": 0.0
      }

@@ -1076,8 +1076,8 @@
      201,
      0
     ],
-    "size": 1.2,
-    "count": 26
+    "size": 26,
+    "count": 1.2
    }
   },
   {
@@ -1113,11 +1113,11 @@
     "actor": "tairo_void",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 1.2,
-    "count": 4,
+    "size": 1.25,
+    "count": 1.6,
     "speed": 0.05
    }
   },
@@ -1132,12 +1132,12 @@
     "actor": "tairo_void",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
     "size": 1.4,
-    "count": 3,
-    "speed": 0.2
+    "count": 1.4,
+    "speed": 0.15
    }
   },
   {
@@ -1151,13 +1151,13 @@
     "actor": "zerion_over",
     "at": [
      0,
-     0.2,
+     0.1,
      0
     ],
-    "size": 0.9,
-    "count": 1.3,
-    "speed": 0.02,
-    "rise": 0.09
+    "size": 1.0,
+    "count": 0.4,
+    "speed": 0.01,
+    "rise": 0.05
    }
   },
   {
@@ -1171,12 +1171,12 @@
     "actor": "zerion_over",
     "at": [
      0,
-     1,
+     0.8,
      0
     ],
-    "size": 1.1,
-    "count": 2,
-    "speed": 0.12
+    "size": 1.2,
+    "count": 1.1,
+    "speed": 0.1
    }
   },
   {
@@ -1943,7 +1943,7 @@
    }
   },
   {
-   "id": "camera_828",
+   "id": "camera_827",
    "type": "camera",
    "start": 0,
    "duration": 240,
@@ -2059,7 +2059,7 @@
    }
   },
   {
-   "id": "camera_829",
+   "id": "camera_828",
    "type": "camera",
    "start": 240,
    "duration": 92,
@@ -2731,7 +2731,7 @@
    "start": 266,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -4.668047375568539,
@@ -2739,7 +2739,7 @@
      4.18667045518958
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -3006,7 +3006,7 @@
    "start": 272,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      4.831293694889167,
@@ -3014,7 +3014,7 @@
      -4.029723457701141
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -3271,7 +3271,7 @@
    "start": 278,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.339832002506746,
@@ -3279,7 +3279,7 @@
      1.3417381950298968
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -3546,7 +3546,7 @@
    "start": 284,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.496445102448882,
@@ -3554,7 +3554,7 @@
      0.2012788980150122
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -3821,7 +3821,7 @@
    "start": 290,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -4.456149743583635,
@@ -3829,7 +3829,7 @@
      -4.372935976262781
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -4096,7 +4096,7 @@
    "start": 296,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.282649263097685,
@@ -4104,7 +4104,7 @@
      -1.5590243929632401
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -4371,7 +4371,7 @@
    "start": 303,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.49298273685506,
@@ -4379,7 +4379,7 @@
      0.2827499918130103
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -4646,7 +4646,7 @@
    "start": 309,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.481859285158754,
@@ -4654,7 +4654,7 @@
      0.45439527248337375
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -4921,7 +4921,7 @@
    "start": 315,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.498504493980096,
@@ -4929,7 +4929,7 @@
      0.13056236857773673
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -5196,7 +5196,7 @@
    "start": 321,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.305555408826975,
@@ -5204,7 +5204,7 @@
      1.47609608099745
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -5481,7 +5481,7 @@
    "start": 328,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.495962962792037,
@@ -5489,7 +5489,7 @@
      0.2144899216778166
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -5741,7 +5741,7 @@
    }
   },
   {
-   "id": "camera_830",
+   "id": "camera_829",
    "type": "camera",
    "start": 332,
    "duration": 44,
@@ -5842,7 +5842,7 @@
    "start": 334,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.648372511232357,
@@ -5850,7 +5850,7 @@
      2.9972127038844674
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -6107,7 +6107,7 @@
    "start": 340,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -5.220509380107313,
@@ -6115,7 +6115,7 @@
      3.598485350864062
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -6382,7 +6382,7 @@
    "start": 346,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.551284931054644,
@@ -6390,7 +6390,7 @@
      -3.1488555863889753
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -6657,7 +6657,7 @@
    "start": 352,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -5.903846906705579,
@@ -6665,7 +6665,7 @@
      -2.5378626347601796
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -6932,7 +6932,7 @@
    "start": 358,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.396699123081971,
@@ -6940,7 +6940,7 @@
      -1.0802587309036107
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -7207,7 +7207,7 @@
    "start": 365,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.116894671757059,
@@ -7215,7 +7215,7 @@
      -2.05441744770662
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -7482,7 +7482,7 @@
    "start": 371,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.579933350719472,
@@ -7490,7 +7490,7 @@
      -3.1051951891434646
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -7752,7 +7752,7 @@
    }
   },
   {
-   "id": "camera_831",
+   "id": "camera_830",
    "type": "camera",
    "start": 376,
    "duration": 48,
@@ -7843,7 +7843,7 @@
    "start": 377,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -5.611264090891187,
@@ -7851,7 +7851,7 @@
      3.056425665332136
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -8118,7 +8118,7 @@
    "start": 383,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.948565622632825,
@@ -8126,7 +8126,7 @@
      2.445868358976717
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -8403,7 +8403,7 @@
    "start": 390,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.300405403320555,
@@ -8411,7 +8411,7 @@
      1.4951723643520267
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -8625,7 +8625,7 @@
    "start": 396,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.638478472399284,
@@ -8633,7 +8633,7 @@
      3.013158819599239
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -8837,7 +8837,7 @@
    "start": 402,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -4.791204751241245,
@@ -8845,7 +8845,7 @@
      -4.069432962179044
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -9059,7 +9059,7 @@
    "start": 408,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.5421906058148425,
@@ -9067,7 +9067,7 @@
      -3.162535099903469
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -9348,7 +9348,7 @@
    "start": 414,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -6.077081321363161,
@@ -9356,7 +9356,7 @@
      2.1546258904320323
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -9394,7 +9394,7 @@
    "start": 420,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.2471682904306585,
@@ -9402,7 +9402,7 @@
      -1.6787964783518967
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -9488,7 +9488,7 @@
    }
   },
   {
-   "id": "camera_832",
+   "id": "camera_831",
    "type": "camera",
    "start": 424,
    "duration": 64,
@@ -9970,7 +9970,7 @@
    "start": 456,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.822947341949744,
@@ -9978,7 +9978,7 @@
      2.8999999999999995
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -10256,7 +10256,7 @@
    "start": 468,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.243057770090072,
@@ -10264,7 +10264,7 @@
      -3.7281681361819277
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -11219,7 +11219,7 @@
    "start": 480,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      1.8071594304681964,
@@ -11227,7 +11227,7 @@
      5.711884967470806
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -11255,7 +11255,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      10.0,
@@ -11272,7 +11272,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      7.661290921161425,
@@ -11289,7 +11289,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      1.7390757157340928,
@@ -11306,7 +11306,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -4.996577922728242,
@@ -11323,7 +11323,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -9.395123130988791,
@@ -11340,7 +11340,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -9.39917638659938,
@@ -11357,7 +11357,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -5.006841812420944,
@@ -11374,7 +11374,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      1.7274020423609773,
@@ -11391,7 +11391,7 @@
    "start": 481,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      7.653667729288123,
@@ -11656,7 +11656,7 @@
    }
   },
   {
-   "id": "camera_833",
+   "id": "camera_832",
    "type": "camera",
    "start": 488,
    "duration": 28,
@@ -11733,7 +11733,7 @@
    "start": 492,
    "duration": 2,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      6.6,
@@ -11741,7 +11741,7 @@
      0.0
     ],
     "size": 0.5,
-    "count": 14,
+    "count": 16,
     "speed": 0.05
    }
   },
@@ -11801,7 +11801,7 @@
    }
   },
   {
-   "id": "camera_834",
+   "id": "camera_833",
    "type": "camera",
    "start": 516,
    "duration": 32,
@@ -12191,7 +12191,7 @@
    "start": 540,
    "duration": 4,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -3,
@@ -12224,7 +12224,7 @@
    }
   },
   {
-   "id": "camera_835",
+   "id": "camera_834",
    "type": "camera",
    "start": 548,
    "duration": 40,
@@ -12578,7 +12578,7 @@
    }
   },
   {
-   "id": "camera_836",
+   "id": "camera_835",
    "type": "camera",
    "start": 588,
    "duration": 88,
@@ -13773,7 +13773,7 @@
    }
   },
   {
-   "id": "camera_837",
+   "id": "camera_836",
    "type": "camera",
    "start": 676,
    "duration": 84,
@@ -13913,14 +13913,14 @@
      0
     ],
     "size": 1,
-    "sizeTo": 22,
-    "fill": 0.15,
+    "sizeTo": 17,
+    "fill": 0.05,
     "color": "#9B50FF",
     "core": "#0A0418"
    }
   },
   {
-   "id": "flash_815",
+   "id": "flash_814",
    "type": "flash",
    "start": 680,
    "duration": 10,
@@ -13930,7 +13930,7 @@
    }
   },
   {
-   "id": "bolt_816",
+   "id": "bolt_815",
    "type": "bolt",
    "start": 680,
    "duration": 14,
@@ -14216,7 +14216,7 @@
    }
   },
   {
-   "id": "bolt_817",
+   "id": "bolt_816",
    "type": "bolt",
    "start": 681,
    "duration": 14,
@@ -14238,7 +14238,7 @@
    }
   },
   {
-   "id": "bolt_818",
+   "id": "bolt_817",
    "type": "bolt",
    "start": 681,
    "duration": 14,
@@ -14276,25 +14276,7 @@
    }
   },
   {
-   "id": "sphere_814",
-   "type": "sphere",
-   "start": 682,
-   "duration": 28,
-   "params": {
-    "at": [
-     0,
-     201.4,
-     0
-    ],
-    "size": 1,
-    "sizeTo": 24,
-    "fill": 0,
-    "color": "#30C0FF",
-    "core": "#FFFFFF"
-   }
-  },
-  {
-   "id": "bolt_819",
+   "id": "bolt_818",
    "type": "bolt",
    "start": 682,
    "duration": 14,
@@ -14316,7 +14298,7 @@
    }
   },
   {
-   "id": "bolt_820",
+   "id": "bolt_819",
    "type": "bolt",
    "start": 682,
    "duration": 14,
@@ -15802,7 +15784,7 @@
    }
   },
   {
-   "id": "bolt_821",
+   "id": "bolt_820",
    "type": "bolt",
    "start": 683,
    "duration": 14,
@@ -15824,7 +15806,7 @@
    }
   },
   {
-   "id": "bolt_822",
+   "id": "bolt_821",
    "type": "bolt",
    "start": 684,
    "duration": 14,
@@ -15846,7 +15828,7 @@
    }
   },
   {
-   "id": "bolt_823",
+   "id": "bolt_822",
    "type": "bolt",
    "start": 684,
    "duration": 14,
@@ -15868,7 +15850,7 @@
    }
   },
   {
-   "id": "bolt_824",
+   "id": "bolt_823",
    "type": "bolt",
    "start": 685,
    "duration": 14,
@@ -15890,7 +15872,7 @@
    }
   },
   {
-   "id": "bolt_825",
+   "id": "bolt_824",
    "type": "bolt",
    "start": 685,
    "duration": 14,
@@ -15912,7 +15894,7 @@
    }
   },
   {
-   "id": "bolt_826",
+   "id": "bolt_825",
    "type": "bolt",
    "start": 686,
    "duration": 14,
@@ -15934,7 +15916,7 @@
    }
   },
   {
-   "id": "bolt_827",
+   "id": "bolt_826",
    "type": "bolt",
    "start": 687,
    "duration": 14,
@@ -15961,7 +15943,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      16.8,
@@ -15978,7 +15960,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      21.50035267106669,
@@ -15995,7 +15977,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      14.545855327620032,
@@ -16012,7 +15994,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      15.730721072522002,
@@ -16029,7 +16011,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      8.388322287149059,
@@ -16046,7 +16028,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.739741724177225,
@@ -16063,7 +16045,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -0.020221704962770995,
@@ -16080,7 +16062,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -5.791500508499825,
@@ -16097,7 +16079,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -8.423339191299807,
@@ -16114,7 +16096,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -15.768590358281548,
@@ -16131,7 +16113,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -14.56604892028948,
@@ -16148,7 +16130,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -21.514170214365357,
@@ -16165,7 +16147,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -16.799951319362904,
@@ -16182,7 +16164,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -21.486410526474476,
@@ -16199,7 +16181,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -14.525577437152437,
@@ -16216,7 +16198,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -15.692760622295339,
@@ -16233,7 +16215,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -8.353256770037229,
@@ -16250,7 +16232,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      -5.687949676249391,
@@ -16267,7 +16249,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      0.06066499769718432,
@@ -16284,7 +16266,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      5.843225729258784,
@@ -16301,7 +16283,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      8.45830727955552,
@@ -16318,7 +16300,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      15.806368260109585,
@@ -16335,7 +16317,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      14.586158098132573,
@@ -16352,7 +16334,7 @@
    "start": 697,
    "duration": 3,
    "params": {
-    "particle": "minecraft:large_smoke",
+    "particle": "minecraft:smoke",
     "shape": "sphere",
     "at": [
      21.527863076293478,

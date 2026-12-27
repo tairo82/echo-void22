@@ -152,31 +152,13 @@
      201.6,
      0
     ],
-    "count": 0.25,
-    "size": 0.4,
+    "count": 0.1,
+    "size": 0.2,
     "rise": 0.09
    }
   },
   {
-   "id": "particles_11",
-   "type": "particles",
-   "start": 0,
-   "duration": 1160,
-   "params": {
-    "particle": "minecraft:flame",
-    "shape": "sphere",
-    "at": [
-     0,
-     200.6,
-     0
-    ],
-    "size": 0.4,
-    "count": 0.8,
-    "rise": 0.03
-   }
-  },
-  {
-   "id": "particles_13",
+   "id": "particles_12",
    "type": "particles",
    "start": 0,
    "duration": 1160,
@@ -193,7 +175,7 @@
    }
   },
   {
-   "id": "animation_17",
+   "id": "animation_16",
    "type": "animation",
    "start": 0,
    "duration": 868,
@@ -204,7 +186,7 @@
    }
   },
   {
-   "id": "animation_18",
+   "id": "animation_17",
    "type": "animation",
    "start": 0,
    "duration": 868,
@@ -215,7 +197,7 @@
    }
   },
   {
-   "id": "action_19",
+   "id": "action_18",
    "type": "action",
    "start": 0,
    "duration": 328,
@@ -230,7 +212,7 @@
    }
   },
   {
-   "id": "action_20",
+   "id": "action_19",
    "type": "action",
    "start": 0,
    "duration": 308,
@@ -245,7 +227,7 @@
    }
   },
   {
-   "id": "camera_53",
+   "id": "camera_50",
    "type": "camera",
    "start": 0,
    "duration": 240,
@@ -274,7 +256,7 @@
    }
   },
   {
-   "id": "glow_12",
+   "id": "glow_11",
    "type": "glow",
    "start": 240,
    "duration": 920,
@@ -290,7 +272,7 @@
    }
   },
   {
-   "id": "rift_14",
+   "id": "rift_13",
    "type": "rift",
    "start": 240,
    "duration": 920,
@@ -307,7 +289,7 @@
    }
   },
   {
-   "id": "camera_54",
+   "id": "camera_51",
    "type": "camera",
    "start": 240,
    "duration": 72,
@@ -336,7 +318,7 @@
    }
   },
   {
-   "id": "action_21",
+   "id": "action_20",
    "type": "action",
    "start": 308,
    "duration": 852,
@@ -347,7 +329,7 @@
    }
   },
   {
-   "id": "camera_55",
+   "id": "camera_52",
    "type": "camera",
    "start": 312,
    "duration": 74,
@@ -384,7 +366,7 @@
    }
   },
   {
-   "id": "shake_15",
+   "id": "shake_14",
    "type": "shake",
    "start": 340,
    "duration": 20,
@@ -393,7 +375,7 @@
    }
   },
   {
-   "id": "action_22",
+   "id": "action_21",
    "type": "action",
    "start": 368,
    "duration": 792,
@@ -404,7 +386,7 @@
    }
   },
   {
-   "id": "camera_56",
+   "id": "camera_53",
    "type": "camera",
    "start": 386,
    "duration": 56,
@@ -441,7 +423,7 @@
    }
   },
   {
-   "id": "camera_57",
+   "id": "camera_54",
    "type": "camera",
    "start": 442,
    "duration": 50,
@@ -470,25 +452,43 @@
    }
   },
   {
-   "id": "sphere_23",
+   "id": "sphere_22",
    "type": "sphere",
    "start": 488,
-   "duration": 52,
+   "duration": 30,
    "params": {
     "at": [
-     -1.9,
-     201.25,
-     1.5
+     -1.75,
+     201.15,
+     1.35
     ],
-    "size": 0.13,
-    "sizeTo": 0.13,
+    "size": 0.07,
+    "sizeTo": 0.07,
     "fill": 0.9,
     "color": "#30C0FF",
     "core": "#FFFFFF"
    }
   },
   {
-   "id": "camera_58",
+   "id": "sphere_23",
+   "type": "sphere",
+   "start": 488,
+   "duration": 30,
+   "params": {
+    "at": [
+     1.75,
+     201.15,
+     1.25
+    ],
+    "size": 0.07,
+    "sizeTo": 0.07,
+    "fill": 0.9,
+    "color": "#9B50FF",
+    "core": "#FFFFFF"
+   }
+  },
+  {
+   "id": "camera_55",
    "type": "camera",
    "start": 492,
    "duration": 52,
@@ -496,82 +496,64 @@
     "mode": "cinematic",
     "points": [
      {
-      "x": -0.9,
-      "y": 201.6,
-      "z": -0.9,
-      "yaw": 22.62,
-      "pitch": 8.746,
+      "x": -0.3,
+      "y": 201.5,
+      "z": -1.3,
+      "yaw": 14.534,
+      "pitch": 9.165,
       "roll": 0.0
      },
      {
-      "x": -1.0,
-      "y": 201.5,
-      "z": -0.6,
-      "yaw": 23.199,
-      "pitch": 7.481,
+      "x": -0.5,
+      "y": 201.4,
+      "z": -0.7,
+      "yaw": 25.463,
+      "pitch": 7.349,
       "roll": 0.0
      }
     ],
-    "fov": 44,
+    "fov": 48,
     "easing": "linear"
    }
   },
   {
    "id": "sphere_24",
    "type": "sphere",
-   "start": 504,
-   "duration": 36,
+   "start": 518,
+   "duration": 26,
    "params": {
     "at": [
-     1.9,
-     201.25,
-     1.4
+     -1.75,
+     201.15,
+     1.35
     ],
-    "size": 0.13,
-    "sizeTo": 0.13,
+    "size": 0.09,
+    "sizeTo": 0.09,
     "fill": 0.9,
-    "color": "#9B50FF",
-    "core": "#FFFFFF"
+    "color": "#FF2A18",
+    "core": "#400808"
    }
   },
   {
    "id": "sphere_25",
    "type": "sphere",
-   "start": 540,
-   "duration": 160,
+   "start": 518,
+   "duration": 26,
    "params": {
     "at": [
-     -1.9,
-     201.25,
-     1.5
+     1.75,
+     201.15,
+     1.25
     ],
-    "size": 0.13,
-    "sizeTo": 0.13,
+    "size": 0.09,
+    "sizeTo": 0.09,
     "fill": 0.9,
     "color": "#FF2A18",
     "core": "#400808"
    }
   },
   {
-   "id": "sphere_26",
-   "type": "sphere",
-   "start": 540,
-   "duration": 160,
-   "params": {
-    "at": [
-     1.9,
-     201.25,
-     1.4
-    ],
-    "size": 0.13,
-    "sizeTo": 0.13,
-    "fill": 0.9,
-    "color": "#FF2A18",
-    "core": "#400808"
-   }
-  },
-  {
-   "id": "camera_59",
+   "id": "camera_56",
    "type": "camera",
    "start": 544,
    "duration": 76,
@@ -608,7 +590,7 @@
    }
   },
   {
-   "id": "camera_60",
+   "id": "camera_57",
    "type": "camera",
    "start": 620,
    "duration": 72,
@@ -645,7 +627,7 @@
    }
   },
   {
-   "id": "camera_61",
+   "id": "camera_58",
    "type": "camera",
    "start": 692,
    "duration": 72,
@@ -674,7 +656,7 @@
    }
   },
   {
-   "id": "shake_16",
+   "id": "shake_15",
    "type": "shake",
    "start": 740,
    "duration": 20,
@@ -683,7 +665,7 @@
    }
   },
   {
-   "id": "camera_62",
+   "id": "camera_59",
    "type": "camera",
    "start": 764,
    "duration": 100,
@@ -720,7 +702,7 @@
    }
   },
   {
-   "id": "camera_63",
+   "id": "camera_60",
    "type": "camera",
    "start": 864,
    "duration": 96,
@@ -749,7 +731,7 @@
    }
   },
   {
-   "id": "animation_27",
+   "id": "animation_26",
    "type": "animation",
    "start": 868,
    "duration": 32,
@@ -760,7 +742,7 @@
    }
   },
   {
-   "id": "animation_28",
+   "id": "animation_27",
    "type": "animation",
    "start": 884,
    "duration": 28,
@@ -771,7 +753,7 @@
    }
   },
   {
-   "id": "action_29",
+   "id": "action_28",
    "type": "action",
    "start": 900,
    "duration": 32,
@@ -797,7 +779,7 @@
    }
   },
   {
-   "id": "animation_31",
+   "id": "animation_30",
    "type": "animation",
    "start": 900,
    "duration": 32,
@@ -808,7 +790,7 @@
    }
   },
   {
-   "id": "action_30",
+   "id": "action_29",
    "type": "action",
    "start": 908,
    "duration": 28,
@@ -834,7 +816,7 @@
    }
   },
   {
-   "id": "animation_32",
+   "id": "animation_31",
    "type": "animation",
    "start": 912,
    "duration": 24,
@@ -845,7 +827,7 @@
    }
   },
   {
-   "id": "animation_33",
+   "id": "animation_32",
    "type": "animation",
    "start": 934,
    "duration": 38,
@@ -856,7 +838,7 @@
    }
   },
   {
-   "id": "animation_34",
+   "id": "animation_33",
    "type": "animation",
    "start": 938,
    "duration": 30,
@@ -867,7 +849,7 @@
    }
   },
   {
-   "id": "camera_64",
+   "id": "camera_61",
    "type": "camera",
    "start": 960,
    "duration": 40,
@@ -896,7 +878,7 @@
    }
   },
   {
-   "id": "animation_35",
+   "id": "animation_34",
    "type": "animation",
    "start": 968,
    "duration": 16,
@@ -907,7 +889,7 @@
    }
   },
   {
-   "id": "animation_36",
+   "id": "animation_35",
    "type": "animation",
    "start": 972,
    "duration": 12,
@@ -918,7 +900,7 @@
    }
   },
   {
-   "id": "glow_41",
+   "id": "glow_40",
    "type": "glow",
    "start": 979,
    "duration": 5,
@@ -934,7 +916,7 @@
    }
   },
   {
-   "id": "particles_39",
+   "id": "particles_38",
    "type": "particles",
    "start": 980,
    "duration": 2,
@@ -952,7 +934,7 @@
    }
   },
   {
-   "id": "particles_40",
+   "id": "particles_39",
    "type": "particles",
    "start": 980,
    "duration": 2,
@@ -970,43 +952,7 @@
    }
   },
   {
-   "id": "sphere_42",
-   "type": "sphere",
-   "start": 980,
-   "duration": 24,
-   "params": {
-    "at": [
-     0,
-     201.9,
-     2.9
-    ],
-    "size": 0.1,
-    "sizeTo": 3,
-    "fill": 0.1,
-    "color": "#C8B0FF",
-    "core": "#FFFFFF"
-   }
-  },
-  {
-   "id": "particles_43",
-   "type": "particles",
-   "start": 980,
-   "duration": 100,
-   "params": {
-    "particle": "minecraft:end_rod",
-    "shape": "sphere",
-    "at": [
-     0,
-     201.9,
-     2.9
-    ],
-    "size": 0.5,
-    "count": 1.2,
-    "speed": 0.04
-   }
-  },
-  {
-   "id": "glow_44",
+   "id": "glow_41",
    "type": "glow",
    "start": 980,
    "duration": 100,
@@ -1016,13 +962,13 @@
      201.9,
      2.9
     ],
-    "size": 1.8,
+    "size": 0.8,
     "color": "#B8C0FF",
-    "intensity": 0.8
+    "intensity": 0.6
    }
   },
   {
-   "id": "animation_37",
+   "id": "animation_36",
    "type": "animation",
    "start": 984,
    "duration": 104,
@@ -1033,7 +979,7 @@
    }
   },
   {
-   "id": "animation_38",
+   "id": "animation_37",
    "type": "animation",
    "start": 984,
    "duration": 104,
@@ -1044,7 +990,7 @@
    }
   },
   {
-   "id": "camera_65",
+   "id": "camera_62",
    "type": "camera",
    "start": 1000,
    "duration": 48,
@@ -1081,7 +1027,7 @@
    }
   },
   {
-   "id": "camera_66",
+   "id": "camera_63",
    "type": "camera",
    "start": 1048,
    "duration": 40,
@@ -1110,7 +1056,7 @@
    }
   },
   {
-   "id": "animation_45",
+   "id": "animation_42",
    "type": "animation",
    "start": 1084,
    "duration": 30,
@@ -1121,7 +1067,7 @@
    }
   },
   {
-   "id": "camera_67",
+   "id": "camera_64",
    "type": "camera",
    "start": 1088,
    "duration": 72,
@@ -1150,7 +1096,7 @@
    }
   },
   {
-   "id": "action_46",
+   "id": "action_43",
    "type": "action",
    "start": 1092,
    "duration": 1,
@@ -1161,7 +1107,7 @@
    }
   },
   {
-   "id": "flash_48",
+   "id": "flash_45",
    "type": "flash",
    "start": 1092,
    "duration": 4,
@@ -1171,7 +1117,7 @@
    }
   },
   {
-   "id": "animation_49",
+   "id": "animation_46",
    "type": "animation",
    "start": 1092,
    "duration": 30,
@@ -1182,7 +1128,7 @@
    }
   },
   {
-   "id": "action_50",
+   "id": "action_47",
    "type": "action",
    "start": 1100,
    "duration": 1,
@@ -1193,7 +1139,7 @@
    }
   },
   {
-   "id": "flash_52",
+   "id": "flash_49",
    "type": "flash",
    "start": 1100,
    "duration": 4,
@@ -1203,7 +1149,7 @@
    }
   },
   {
-   "id": "animation_47",
+   "id": "animation_44",
    "type": "animation",
    "start": 1114,
    "duration": 46,
@@ -1214,7 +1160,7 @@
    }
   },
   {
-   "id": "animation_51",
+   "id": "animation_48",
    "type": "animation",
    "start": 1122,
    "duration": 38,

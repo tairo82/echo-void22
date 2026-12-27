@@ -44,6 +44,7 @@ public final class Ambience {
         final Map<BlockPos, BlockState> wanted = new HashMap<>();
         String signature;
         boolean onlyAir;
+        int settled;
     }
 
     public Ambience(ClientSession session) { this.session = session; }
@@ -121,6 +122,7 @@ public final class Ambience {
                 if (want != e.getValue() && level.hasChunkAt(e.getKey()) && level.getBlockState(e.getKey()) == e.getValue()) p.pending.add(Map.entry(e.getKey(), want));
             }
         }
+        for (Placed p : placed.values()) if (p.pending.isEmpty() && p.settled < 121 && (++p.settled == 30 || p.settled == 120)) redraw(p);
         int budget = BLOCKS_PER_TICK;
         for (Placed p : placed.values()) {
             for (int n = p.pending.size(); n > 0 && budget > 0; n--, budget--) {
@@ -133,6 +135,18 @@ public final class Ambience {
                 level.setBlock(b.getKey(), b.getValue(), FLAGS);
             }
         }
+    }
+
+    /** Участки мира, собранные до прихода соседних чанков, могут остаться пустыми: просим собрать их ещё раз. */
+    private void redraw(Placed p) {
+        Set<net.minecraft.core.SectionPos> sections = new HashSet<>();
+        int missing = 0;
+        for (Map.Entry<BlockPos, BlockState> e : p.wanted.entrySet()) {
+            sections.add(net.minecraft.core.SectionPos.of(e.getKey()));
+            if (level.getBlockState(e.getKey()) != e.getValue()) missing++;
+        }
+        for (net.minecraft.core.SectionPos q : sections) Minecraft.getInstance().levelRenderer.setSectionDirty(q.x(), q.y(), q.z());
+        if (p.wanted.size() > 1000) EchoCinematic.LOG.info("Декорация собрана: блоков {}, участков {}, не на месте {}", p.wanted.size(), sections.size(), missing);
     }
 
     private Placed plan(Clip c) {
