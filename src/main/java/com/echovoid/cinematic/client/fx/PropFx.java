@@ -94,6 +94,7 @@ public final class PropFx {
     private static void hand(Minecraft mc, Prop p, PoseStack pose, MultiBufferSource buffers, int light) {
         if (model == null) model = new PlayerModel<>(mc.getEntityModels().bakeLayer(ModelLayers.PLAYER), false);
         float side = p.left() ? 1 : -1;
+        pose.mulPose(Axis.ZP.rotationDegrees(180)); // модель перевёрнута: её верх — это −Y
         pose.mulPose(Axis.XP.rotationDegrees(-90)); // рука модели висит вниз, а нам нужна вытянутая вперёд
         pose.translate(-side / 16F, -9 / 16F, 0);    // начало координат — в кулаке
         ResourceLocation skin = Skins.resolve(p.skin());
