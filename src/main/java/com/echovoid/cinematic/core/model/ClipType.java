@@ -6,7 +6,8 @@ import java.util.*;
 /** Все типы клипов со схемой параметров: единственный источник правды для редактора, валидатора и документации. */
 public enum ClipType {
     CAMERA(Track.CAMERA, "Камера", 100,
-        of("mode", "cinematic", "Тип камеры", "static", "follow", "cinematic", "orbit", "first_person", "drone", "tracking"),
+        of("mode", "cinematic", "Тип камеры", "static", "follow", "cinematic", "orbit", "first_person", "drone", "tracking", "keyed"),
+        json("keys", "Для keyed: [[тик от начала клипа, x, y, z, yaw, pitch, roll, fov], ...]"),
         points("Точки пути: {x,y,z,yaw,pitch,roll,fov} или [x,y,z]"),
         actor("target", "NPC, за которым следует или на которого смотрит камера"),
         vec("lookAt", "Точка, на которую смотрит камера"),
@@ -116,6 +117,13 @@ public enum ClipType {
     SPHERE(Track.EFFECT, "Энергосфера", 40, vec("at", "Центр"), num("size", 1, "Начальный радиус"), num("sizeTo", 4, "Конечный радиус"),
         num("fill", 0.3, "Непрозрачность оболочки 0..1"), color("color", "#8B5CF6", "Цвет свечения"), color("core", "#0A0418", "Цвет оболочки"),
         of("easing", "ease_out", "Кривая роста", "linear", "ease_in", "ease_out", "ease_in_out"), num("fadeIn", 2, "Появление"), num("fadeOut", 8, "Угасание")),
+    HAND(Track.EFFECT, "Рука от первого лица", 100, of("side", "right", "Рука", "right", "left"),
+        text("skin", "", "Скин руки (к нему можно положить файл _glow)"), text("item", "", "Предмет в руке"),
+        json("keys", "[[тик, вправо, вверх, вперёд, тангаж, рыскание, крен], ...] относительно камеры"),
+        num("glow", 0, "Свечение узора в начале 0..1"), num("glowTo", -1, "Свечение в конце (-1 — без изменения)"), bool("linear", false, "Без сглаживания")),
+    ITEM(Track.EFFECT, "Летящий предмет или блок", 60, text("item", "minecraft:oak_log", "Предмет"),
+        json("keys", "[[тик, x, y, z, поворот x, y, z, размер], ...]"), num("crack", 0, "Трещины в начале 0..10"), num("crackTo", 0, "Трещины в конце"),
+        bool("camera", false, "Координаты относительно камеры: вправо, вверх, вперёд"), bool("bright", false, "Светится сам"), bool("linear", false, "Без сглаживания")),
     MIRAGE(Track.EFFECT, "Мираж-декорация", 200,
         of("shape", "monolith", "Форма", "monolith", "island", "arch", "blocks", "model"), vec("at", "Основание"),
         num("size", 8, "Размер"), text("block", "minecraft:obsidian", "Основной блок"), text("accent", "minecraft:crying_obsidian", "Акцентный блок"),

@@ -24,6 +24,11 @@ public final class FrameEffects {
     public long dayTime = -1;
 
     public final List<Shape> shapes = new ArrayList<>();
+    public final List<Prop> props = new ArrayList<>();
+
+    /** Рука от первого лица или предмет: v = положение, углы и размер. */
+    public record Prop(boolean hand, boolean left, boolean camera, String item, String skin, double[] v, int crack, boolean bright, double glow) {}
+
     public final List<Text> texts = new ArrayList<>();
 
     public enum ShapeKind { RIFT, WAVE, GLOW, BEAM, BOLT, SLASH, SPHERE }

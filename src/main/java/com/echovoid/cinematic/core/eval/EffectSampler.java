@@ -9,6 +9,7 @@ import java.util.*;
 public final class EffectSampler {
     private final Scene scene;
     private final List<Clip> clips;
+    private final Map<Clip, Keys> keys = new IdentityHashMap<>();
 
     public EffectSampler(Scene scene) {
         this.scene = scene;
@@ -79,6 +80,16 @@ public final class EffectSampler {
                     double p = Easing.byName(c.str("easing")).apply(c.progress(t));
                     f.shapes.add(new Shape(ShapeKind.SPHERE, c.vec("at", Vec3d.ZERO), c.num("size") + (c.num("sizeTo") - c.num("size")) * p, c.num("fill"), 0,
                         c.color("color"), c.color("core"), c.envelope(t), age, c.id.hashCode()));
+                }
+                case HAND, ITEM -> {
+                    boolean hand = c.type == ClipType.HAND;
+                    Keys k = keys.computeIfAbsent(c, x -> new Keys(x.params.get("keys"), hand ? 6 : 7));
+                    if (k.isEmpty()) continue;
+                    double[] v = k.at(age, c.bool("linear"));
+                    double p = c.progress(t);
+                    f.props.add(hand ? new Prop(true, c.str("side").equals("left"), true, c.str("item"), c.str("skin"), v, 0, false,
+                            mix(c.num("glow"), c.num("glowTo") < 0 ? c.num("glow") : c.num("glowTo"), p))
+                        : new Prop(false, false, c.bool("camera"), c.str("item"), "", v, (int) Math.round(mix(c.num("crack"), c.num("crackTo"), p)), c.bool("bright"), 0));
                 }
                 case DIALOGUE, SUBTITLE, TITLE, IMAGE -> text(f, c, t);
                 default -> { }

@@ -88,7 +88,10 @@ public final class ClientEntry {
         bus.addListener(RenderLevelStageEvent.class, e -> {
             ClientSession s = ClientSession.current;
             if (s == null) return;
-            if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_PARTICLES) WorldFx.render(s, e.getModelViewMatrix(), e.getCamera());
+            if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_PARTICLES) {
+                WorldFx.render(s, e.getModelViewMatrix(), e.getCamera());
+                PropFx.render(s, e.getModelViewMatrix(), e.getCamera(), true);
+            } else if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_ENTITIES) PropFx.render(s, e.getModelViewMatrix(), e.getCamera(), false);
             else if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_LEVEL) PostFx.render(s);
         });
         bus.addListener(RenderGuiEvent.Pre.class, e -> {

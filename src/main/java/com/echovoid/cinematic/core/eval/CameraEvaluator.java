@@ -12,6 +12,8 @@ public final class CameraEvaluator {
     private final List<Clip> shakes = new ArrayList<>();
     private final Map<Clip, Track3> tracks = new IdentityHashMap<>();
 
+    private final Map<Clip, Keys> keyed = new IdentityHashMap<>();
+
     private record Track3(List<Json.PathPoint> points, Path path) {}
 
     public CameraEvaluator(Scene scene) {
@@ -82,6 +84,17 @@ public final class CameraEvaluator {
                 look = feet != null ? feet.add(0, 1.4, 0) : center;
                 if (c.bool("collide")) pos = targets.clear(look, pos);
                 aim = true;
+            }
+            case "keyed" -> {
+                Keys k = keyed.computeIfAbsent(c, x -> new Keys(x.params.get("keys"), 7));
+                if (k.isEmpty()) return WIDE;
+                double[] v = k.at(t - c.start, false);
+                pos = new Vec3d(v[0], v[1], v[2]);
+                yaw = (float) v[3];
+                pitch = (float) v[4];
+                roll = (float) v[5];
+                if (v[6] > 0) fov = (float) v[6];
+                aim = false;
             }
             case "first_person" -> {
                 if (feet == null) return WIDE;

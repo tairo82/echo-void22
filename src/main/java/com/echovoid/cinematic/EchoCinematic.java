@@ -33,7 +33,7 @@ public final class EchoCinematic {
 
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
     /** Реквизит для сцен: оружие в руках NPC. */
-    static { for (String prop : new String[] {"void_blade", "energy_blade", "void_blade_broken", "energy_blade_broken"}) ITEMS.registerSimpleItem(prop, new net.minecraft.world.item.Item.Properties().stacksTo(1)); }
+    static { for (String prop : new String[] {"void_blade", "energy_blade", "void_blade_broken", "energy_blade_broken", "tuning_fork", "tuning_fork_on", "craft_panel", "echo_crystal"}) ITEMS.registerSimpleItem(prop, new net.minecraft.world.item.Item.Properties().stacksTo(1)); }
 
     public EchoCinematic(IEventBus modBus, ModContainer container) {
         ENTITIES.register(modBus);
