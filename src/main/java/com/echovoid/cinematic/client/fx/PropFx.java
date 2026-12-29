@@ -29,6 +29,11 @@ public final class PropFx {
 
     private PropFx() {}
 
+    /** Свои 3D-модели (меч, камертон) крупнее обычных предметов — в руке их уменьшаем, чтобы не закрывали кадр. */
+    private static float heldScale(String id) {
+        return id.contains("void_blade") || id.contains("tuning_fork") ? 0.62F : 0.85F;
+    }
+
     private static ItemStack stack(String id) {
         return STACKS.computeIfAbsent(id, s -> {
             ResourceLocation r = s.isBlank() ? null : ResourceLocation.tryParse(s);
@@ -113,6 +118,8 @@ public final class PropFx {
         pose.mulPose(Axis.XP.rotationDegrees(-90));
         pose.mulPose(Axis.YP.rotationDegrees(180));
         pose.translate(side / -16F, 0.125F, -0.625F);
+        float held = heldScale(p.item());
+        pose.scale(held, held, held);
         ItemDisplayContext ctx = p.left() ? ItemDisplayContext.THIRD_PERSON_LEFT_HAND : ItemDisplayContext.THIRD_PERSON_RIGHT_HAND;
         ItemStack st = stack(p.item());
         mc.getItemRenderer().render(st, ctx, p.left(), pose, buffers, light, OverlayTexture.NO_OVERLAY, mc.getItemRenderer().getModel(st, mc.level, null, 0));

@@ -125,6 +125,7 @@ public final class Ambience {
             }
         }
         for (Placed p : placed.values()) if (p.pending.isEmpty() && p.settled < 121 && (++p.settled == 30 || p.settled == 120)) redraw(p);
+        for (Placed p : placed.values()) if (p.pending.isEmpty() && (p.settled == 40 || p.settled == 65 || p.settled == 90 || p.settled == 118)) relight(p, p.settled < 118);
         int budget = BLOCKS_PER_TICK;
         for (Placed p : placed.values()) {
             for (int n = p.pending.size(); n > 0 && budget > 0; n--, budget--) {
@@ -154,6 +155,32 @@ public final class Ambience {
         }
         for (net.minecraft.core.SectionPos q : sections) Minecraft.getInstance().levelRenderer.setSectionDirty(q.x(), q.y(), q.z());
         if (p.wanted.size() > 1000) EchoCinematic.LOG.info("Декорация собрана: блоков {}, участков {}, не на месте {}", p.wanted.size(), sections.size(), missing);
+    }
+
+    /**
+     * Свет чанка с сервера может прийти позже блоков декорации и затереть посчитанный — тогда целый участок остаётся чёрным.
+     * Над самым верхним блоком столба небо обязано светить на 15; где это не так, участок ставим заново, и свет считается ещё раз.
+     */
+    private void relight(Placed p, boolean fix) {
+        Map<Long, BlockPos> top = new HashMap<>();
+        for (Map.Entry<BlockPos, BlockState> e : p.wanted.entrySet()) if (!e.getValue().isAir())
+            top.merge(net.minecraft.world.level.ChunkPos.asLong(e.getKey().getX(), e.getKey().getZ()), e.getKey(), (x, y) -> x.getY() > y.getY() ? x : y);
+        Set<net.minecraft.core.SectionPos> bad = new HashSet<>();
+        int columns = 0;
+        for (BlockPos q : top.values()) {
+            BlockPos up = q.above();
+            if (level.getBrightness(net.minecraft.world.level.LightLayer.SKY, up) < 15) {
+                columns++;
+                bad.add(net.minecraft.core.SectionPos.of(q));
+            }
+        }
+        if (p.wanted.size() > 1000) EchoCinematic.LOG.info("Декорация: столбов без света {} из {}, участков {}", columns, top.size(), bad.size());
+        if (!fix || bad.isEmpty()) return;
+        for (Map.Entry<BlockPos, BlockState> e : p.wanted.entrySet()) {
+            if (e.getValue().isAir() || !bad.contains(net.minecraft.core.SectionPos.of(e.getKey()))) continue;
+            level.setBlock(e.getKey(), Blocks.AIR.defaultBlockState(), FLAGS);
+            p.pending.add(Map.entry(e.getKey(), e.getValue()));
+        }
     }
 
     private Placed plan(Clip c) {
