@@ -9,5 +9,9 @@
   "item.echocinematic.void_blade": "Клинок Пустоты",
   "item.echocinematic.energy_blade": "Клинок Разрушения",
   "item.echocinematic.void_blade_broken": "Сломанный клинок Пустоты",
-  "item.echocinematic.energy_blade_broken": "Сломанный клинок Разрушения"
+  "item.echocinematic.energy_blade_broken": "Сломанный клинок Разрушения",
+  "item.echocinematic.tuning_fork": "Камертон Пустоты",
+  "item.echocinematic.tuning_fork_on": "Настроенный Камертон Пустоты",
+  "item.echocinematic.craft_panel": "Панель крафта",
+  "item.echocinematic.echo_crystal": "Кристалл Эха"
 }

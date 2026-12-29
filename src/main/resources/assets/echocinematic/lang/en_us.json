@@ -9,5 +9,9 @@
   "item.echocinematic.void_blade": "Void Blade",
   "item.echocinematic.energy_blade": "Destruction Blade",
   "item.echocinematic.void_blade_broken": "Broken Void Blade",
-  "item.echocinematic.energy_blade_broken": "Broken Destruction Blade"
+  "item.echocinematic.energy_blade_broken": "Broken Destruction Blade",
+  "item.echocinematic.tuning_fork": "Void Tuning Fork",
+  "item.echocinematic.tuning_fork_on": "Tuned Void Fork",
+  "item.echocinematic.craft_panel": "Crafting Panel",
+  "item.echocinematic.echo_crystal": "Echo Crystal"
 }
